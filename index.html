@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Imagery in Transit — an ontology and knowledge graph of 意象 in twenty Tang poems</title>
+<meta name="description" content="Which images of 20 Tang poems survive into English, and what happens to the ones that do not. Ontology, data, SPARQL queries.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f5f2eb;
+  --ink:#1c1b18;        /* primary */
+  --mute:#76726a;       /* neutral */
+  --rule:#cfc9bc;       /* neutral */
+  --seal:#b23a1c;       /* accent: used for the one thing that matters in a section */
+  --serif:"Newsreader","Songti SC","Noto Serif SC",Georgia,serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --u:8px;              /* baseline unit; line-height is always a multiple */
+}
+@media (prefers-color-scheme:dark){
+  :root{--paper:#161513;--ink:#ece8de;--mute:#968f82;--rule:#3a3732;--seal:#e0674a}
+}
+*{box-sizing:border-box;margin:0}
+html{background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:18px;line-height:calc(var(--u)*3);-webkit-text-size-adjust:100%}
+body{padding:0 calc(var(--u)*4)}
+a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--seal)}
+code,.m{font-family:var(--mono);font-size:13px;letter-spacing:0}
+.wrap{max-width:1120px;margin:0 auto}
+
+/* 12-column grid; every block states its own span */
+.g{display:grid;grid-template-columns:repeat(12,1fr);column-gap:calc(var(--u)*3)}
+section{padding:calc(var(--u)*12) 0 0}
+.lab{grid-column:1/3;font-family:var(--mono);font-size:12px;color:var(--mute);padding-top:6px}
+.lab b{font-weight:400;color:var(--seal)}
+h2{font-weight:400;font-size:34px;line-height:calc(var(--u)*5);letter-spacing:-.01em}
+p+p{margin-top:calc(var(--u)*3)}
+.mute{color:var(--mute)}
+
+/* masthead */
+header{padding-top:calc(var(--u)*5)}
+.top{display:flex;justify-content:space-between;font-family:var(--mono);font-size:12px;color:var(--mute);border-bottom:1px solid var(--ink);padding-bottom:var(--u)}
+h1{grid-column:1/11;font-weight:400;font-size:clamp(64px,13vw,168px);line-height:.9;letter-spacing:-.04em;margin-top:calc(var(--u)*10)}
+h1 i{font-style:italic;color:var(--seal)}
+.zh{grid-column:1/4;font-size:22px;line-height:calc(var(--u)*4);margin-top:calc(var(--u)*6);letter-spacing:.2em}
+.lede{grid-column:6/12;font-size:24px;line-height:calc(var(--u)*4);margin-top:calc(var(--u)*6)}
+
+/* numbers as typography, not tiles */
+.nums{grid-column:3/13;display:flex;flex-wrap:wrap;gap:calc(var(--u)*3) calc(var(--u)*8);border-top:1px solid var(--rule);padding-top:calc(var(--u)*3)}
+.nums div{font-family:var(--mono);font-size:12px;color:var(--mute)}
+.nums strong{display:block;font-family:var(--serif);font-weight:400;font-size:64px;line-height:calc(var(--u)*8);letter-spacing:-.03em;color:var(--ink)}
+
+/* 01 question */
+.q{grid-column:3/10;font-size:30px;line-height:calc(var(--u)*5);letter-spacing:-.005em}
+.q em{color:var(--seal)}
+.side{grid-column:10/13;font-size:15px;line-height:calc(var(--u)*3);color:var(--mute);padding-top:calc(var(--u)*1)}
+.ex{grid-column:3/13;margin-top:calc(var(--u)*8);border-top:1px solid var(--rule)}
+.ex .row{display:grid;grid-template-columns:repeat(10,1fr);column-gap:calc(var(--u)*3);padding:calc(var(--u)*2) 0;border-bottom:1px solid var(--rule)}
+.ex .row>span:nth-child(1){grid-column:1/3;font-family:var(--mono);font-size:12px;color:var(--mute);padding-top:4px}
+.ex .row>span:nth-child(2){grid-column:3/6;font-size:26px;line-height:calc(var(--u)*4)}
+.ex .row>span:nth-child(3){grid-column:6/11}
+
+/* 02 model figure */
+figure{grid-column:1/13;margin-top:calc(var(--u)*6)}
+figure svg{display:block;width:100%;height:auto;color:var(--ink)}
+figure text{font-family:var(--mono);font-size:12px;fill:currentColor}
+figure .t{font-family:var(--serif);font-size:18px}
+figure .a{fill:var(--seal)}
+figcaption{margin-top:calc(var(--u)*2);font-size:15px;color:var(--mute);max-width:640px;margin-left:calc(100%/12*2)}
+.model-text{grid-column:3/8}
+.model-text2{grid-column:8/13;font-size:15px;color:var(--mute);padding-top:calc(var(--u)*1)}
+
+/* 03 outcomes: bars carry the data */
+.out-h{grid-column:3/7}
+.out-h p{font-size:15px;color:var(--mute);margin-top:calc(var(--u)*2)}
+.bars{grid-column:7/13;padding-top:6px}
+.bar{display:grid;grid-template-columns:96px 1fr 40px;align-items:center;column-gap:12px;height:calc(var(--u)*4)}
+.bar span:first-child{font-family:var(--mono);font-size:12px;color:var(--mute)}
+.bar i{display:block;height:8px;background:var(--ink)}
+.bar.keep i{background:var(--rule)}
+.bar span:last-child{font-family:var(--mono);font-size:12px;text-align:right}
+.bar.hl span:last-child{color:var(--seal)}
+.bars hr{border:0;border-top:1px solid var(--rule);margin:var(--u) 0}
+.bars .foot{font-family:var(--mono);font-size:12px;color:var(--mute);margin-top:calc(var(--u)*2)}
+.bars .foot b{color:var(--seal);font-weight:400}
+
+/* 04 vocabularies: a ruled list */
+.vocab{grid-column:3/13;margin-top:calc(var(--u)*5)}
+.vocab dl{display:grid;grid-template-columns:150px 1fr;column-gap:calc(var(--u)*3)}
+.vocab dt,.vocab dd{padding:calc(var(--u)*1.5) 0;border-top:1px solid var(--rule)}
+.vocab dt{font-family:var(--mono);font-size:13px}
+.vocab dd{font-size:17px}
+.vocab dd span{color:var(--mute)}
+.vocab dl>*:nth-last-child(-n+2){border-bottom:1px solid var(--rule)}
+
+/* 05 queries: index, set small and tight */
+.qs{grid-column:3/13;margin-top:calc(var(--u)*5);columns:2;column-gap:calc(var(--u)*6)}
+.qs li{list-style:none;display:grid;grid-template-columns:40px 1fr;break-inside:avoid;padding:calc(var(--u)*1) 0;border-top:1px solid var(--rule);font-size:16px;line-height:calc(var(--u)*3)}
+.qs li span{font-family:var(--mono);font-size:12px;color:var(--mute);padding-top:3px}
+.qs li.n span,.qs li.n{color:var(--mute)}
+pre{grid-column:3/13;margin-top:calc(var(--u)*5);font-family:var(--mono);font-size:13px;line-height:calc(var(--u)*3);border-left:0;border-top:1px solid var(--ink);padding-top:calc(var(--u)*2);overflow-x:auto;white-space:pre}
+pre .c{color:var(--mute)}
+
+/* 06 limits: two unequal columns, numerals hang in the margin */
+.lim{grid-column:3/13;margin-top:calc(var(--u)*5);counter-reset:l}
+.lim li{list-style:none;position:relative;padding:calc(var(--u)*2) 0 calc(var(--u)*2) 0;border-top:1px solid var(--rule);display:grid;grid-template-columns:3fr 4fr;column-gap:calc(var(--u)*3)}
+.lim li::before{counter-increment:l;content:counter(l,decimal-leading-zero);position:absolute;left:calc(var(--u)*-8);top:calc(var(--u)*2 + 4px);font-family:var(--mono);font-size:12px;color:var(--mute)}
+.lim li b{font-weight:600}
+.lim li span{color:var(--mute);font-size:16px}
+
+footer{margin-top:calc(var(--u)*16);padding:calc(var(--u)*3) 0 calc(var(--u)*6);border-top:1px solid var(--ink);font-family:var(--mono);font-size:12px;color:var(--mute);display:grid;grid-template-columns:repeat(12,1fr);column-gap:calc(var(--u)*3);row-gap:var(--u)}
+footer div:nth-child(1){grid-column:1/5}
+footer div:nth-child(2){grid-column:5/9}
+footer div:nth-child(3){grid-column:9/13}
+
+@media (max-width:820px){
+  body{padding:0 calc(var(--u)*2)}
+  .g>*{grid-column:1/-1 !important}
+  h1{font-size:22vw}
+  .lede{margin-top:calc(var(--u)*3)}
+  .q{font-size:24px;line-height:calc(var(--u)*4)}
+  .qs{columns:1}
+  .lim li{grid-template-columns:1fr}
+  .lim li::before{position:static;display:block}
+  .ex .row{display:block}
+  .lab{margin-bottom:var(--u)}
+  figcaption{margin-left:0}
+  .out-h,.model-text{margin-bottom:calc(var(--u)*3)}
+  footer div{grid-column:1/-1 !important}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="top"><span>KRKE — Knowledge Representation and Extraction</span><span>Ontology v1.0 · 20 poems</span></div>
+  <div class="g">
+    <h1>Trace<i>Imagery</i></h1>
+    <p class="lede">An ontology and knowledge graph that records which images appear in twenty Tang poems, how each is realised in English, and what the translation does to it.</p>
+    <div class="nums" style="margin-top:calc(var(--u)*10)">
+      <div><strong>20</strong>poems, one translation each</div>
+      <div><strong>140</strong>images</div>
+      <div><strong>179</strong>image renderings</div>
+      <div><strong>339</strong>realizations</div>
+      <div><strong>17</strong>SPARQL queries</div>
+    </div>
+  </div>
+</header>
+
+<section id="question" class="g">
+  <div class="lab"><b>01</b> Question</div>
+  <p class="q">A poem is mostly images, and a translator cannot keep all of them. <em>Which ones survive, which are replaced, which disappear,</em> and what does the reader of the English lose or gain?</p>
+  <p class="side">The graph does not score translations. It makes each decision a queryable fact, so that a claim about a translation can be checked against the line it concerns.</p>
+  <div class="ex">
+    <div class="row"><span>Retained</span><span>月 → moon</span><span class="mute">Same referent, same modality. The default, and the most common outcome.</span></div>
+    <div class="row"><span>Substituted</span><span>a different image</span><span class="mute">The English names another thing in the same place of the line.</span></div>
+    <div class="row"><span>Omitted</span><span>no target realization</span><span class="mute">The image is in the Chinese and nowhere in the English.</span></div>
+    <div class="row"><span>Added</span><span>no source realization</span><span class="mute">The English brings an image the Chinese does not have.</span></div>
+  </div>
+</section>
+
+<section id="model" class="g">
+  <div class="lab"><b>02</b> Model</div>
+  <h2 class="model-text">One node decides: the image rendering</h2>
+  <p class="model-text2">An image is a thing in the poem. It is realised once in a Chinese line and, if it survives, once in an English line. The rendering ties the two together and carries the outcome.</p>
+  <figure>
+    <svg viewBox="0 0 960 330" role="img" aria-label="An ImageRendering points to one Image, to a source ImageRealization in a Chinese line and to a target ImageRealization in an English line, and carries the outcome.">
+      <defs><marker id="ar" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="currentColor"/></marker></defs>
+
+      <rect x="380" y="16" width="200" height="40" fill="none" stroke="currentColor"/>
+      <text x="480" y="41" text-anchor="middle">Image</text>
+      <line x1="480" y1="136" x2="480" y2="58" stroke="currentColor" marker-end="url(#ar)"/>
+      <text x="492" y="100">image</text>
+
+      <rect x="380" y="136" width="200" height="40" fill="none" stroke="var(--seal)" stroke-width="2"/>
+      <text x="480" y="161" text-anchor="middle" class="a">ImageRendering</text>
+
+      <rect x="20" y="136" width="210" height="40" fill="none" stroke="currentColor"/>
+      <text x="125" y="161" text-anchor="middle">ImageRealization</text>
+      <line x1="378" y1="156" x2="232" y2="156" stroke="currentColor" marker-end="url(#ar)"/>
+      <text x="305" y="146" text-anchor="middle">sourceRealization</text>
+      <text x="305" y="176" text-anchor="middle" class="a" style="font-size:11px">none if Added</text>
+
+      <rect x="730" y="136" width="210" height="40" fill="none" stroke="currentColor"/>
+      <text x="835" y="161" text-anchor="middle">ImageRealization</text>
+      <line x1="582" y1="156" x2="728" y2="156" stroke="currentColor" marker-end="url(#ar)"/>
+      <text x="655" y="146" text-anchor="middle">targetRealization</text>
+      <text x="655" y="176" text-anchor="middle" class="a" style="font-size:11px">none if Omitted</text>
+
+      <text x="20" y="206">modality · tone · referent · presence</text>
+      <text x="940" y="206" text-anchor="end">modality · tone · referent · presence</text>
+
+      <line x1="125" y1="260" x2="125" y2="216" stroke="currentColor" stroke-dasharray="3 3"/>
+      <line x1="835" y1="260" x2="835" y2="216" stroke="currentColor" stroke-dasharray="3 3"/>
+      <text x="137" y="244">occurs in</text>
+      <text x="847" y="244">occurs in</text>
+
+      <line x1="20" y1="262" x2="290" y2="262" stroke="currentColor"/>
+      <text x="20" y="286" style="font-family:var(--serif);font-size:18px">Line · SourceText · 中文</text>
+      <line x1="670" y1="262" x2="940" y2="262" stroke="currentColor"/>
+      <text x="940" y="286" text-anchor="end" style="font-family:var(--serif);font-size:18px">Line · Translation · English</text>
+
+      <text x="480" y="206" text-anchor="middle" class="a">outcome</text>
+      <text x="480" y="226" text-anchor="middle">Retained · Substituted · Omitted</text>
+      <text x="480" y="244" text-anchor="middle">Added · Explicated · Generalized</text>
+      <text x="480" y="262" text-anchor="middle">Specified</text>
+      <text x="480" y="296" text-anchor="middle" style="fill:var(--mute)">symbolismLost · symbolismExplained</text>
+    </svg>
+    <figcaption>Modality, tone and presence are not stored on the rendering. They are read off the two realizations, so a shift is whatever differs between left and right.</figcaption>
+  </figure>
+</section>
+
+<section id="outcomes" class="g">
+  <div class="lab"><b>03</b> Result</div>
+  <div class="out-h">
+    <h2>Most images stay. The rest are the finding.</h2>
+    <p>Outcome of the 179 image renderings in the final annotation, all 20 poems. Seventy-five were changed in some way. The categories are the project’s own derivation and were tested on four pilot poems before the rest were annotated.</p>
+  </div>
+  <div class="bars" role="img" aria-label="Outcomes of 179 image renderings: Retained 104, Substituted 23, Explicated 13, Generalized 12, Added 10, Omitted 9, Specified 8.">
+    <div class="bar keep"><span>Retained</span><i style="width:100%"></i><span>104</span></div>
+    <hr>
+    <div class="bar hl"><span>Substituted</span><i style="width:22.1%"></i><span>23</span></div>
+    <div class="bar"><span>Explicated</span><i style="width:12.5%"></i><span>13</span></div>
+    <div class="bar"><span>Generalized</span><i style="width:11.5%"></i><span>12</span></div>
+    <div class="bar"><span>Added</span><i style="width:9.6%"></i><span>10</span></div>
+    <div class="bar"><span>Omitted</span><i style="width:8.7%"></i><span>9</span></div>
+    <div class="bar"><span>Specified</span><i style="width:7.7%"></i><span>8</span></div>
+    <p class="foot">Presence of realizations: Perceived 273 · Imagined 48 · Remembered 18</p>
+  </div>
+</section>
+
+<section id="vocab" class="g">
+  <div class="lab"><b>04</b> Vocabulary</div>
+  <h2 style="grid-column:3/10">Eleven controlled vocabularies, no free text where a value can be chosen</h2>
+  <div class="vocab">
+    <dl>
+      <dt>Modality</dt><dd>Visual, Auditory, Tactile, Olfactory, Gustatory <span>— which sense the image appeals to</span></dd>
+      <dt>Tone</dt><dd>Lonely, Nostalgic, Desolate, Serene, Lofty, Joyful, Anxious, Grieving, Puzzled <span>— nine values, provisional</span></dd>
+      <dt>Presence</dt><dd>Perceived, Remembered, Imagined <span>— is the speaker seeing it, recalling it, or supposing it</span></dd>
+      <dt>Referent</dt><dd>Natural, Social, Artifact, Human body or mind, Person figure, Fictional <span>— what kind of thing the image points to</span></dd>
+      <dt>Outcome</dt><dd>The seven values in the chart above</dd>
+      <dt>Annotation method</dt><dd>Manual, LLMDrafted, HumanVerified <span>— recorded on every annotation, with the annotator</span></dd>
+    </dl>
+  </div>
+</section>
+
+<section id="queries" class="g">
+  <div class="lab"><b>05</b> Queries</div>
+  <h2 style="grid-column:3/10">Competency questions are files</h2>
+  <ul class="qs" style="padding:0">
+    <li><span>A1</span>Which images does each poem lose?</li>
+    <li><span>A2</span>Which images are substituted, and by what?</li>
+    <li><span>A3</span>Which images does the English add?</li>
+    <li><span>A4</span>How many English words render each image?</li>
+    <li><span>B1</span>Where does the sensory modality shift?</li>
+    <li><span>B2</span>Where does the tone shift?</li>
+    <li><span>B3</span>Connotation against context</li>
+    <li><span>B5</span>Perceived, remembered or imagined: does it change?</li>
+    <li><span>C1</span>Where is symbolism lost?</li>
+    <li><span>C2</span>Where is symbolism explained instead?</li>
+    <li><span>D1</span>Where is a juxtaposition broken?</li>
+    <li><span>D2</span>Where does an emotional turn go missing?</li>
+    <li><span>E3</span>Which poems change the most images?</li>
+    <li class="n"><span>N1–4</span>Negative queries: each must return nothing on valid data</li>
+  </ul>
+  <pre><span class="c"># python3 test/run_queries.py</span>
+PREFIX : &lt;https://imagery-trace.github.io/KRKE/imagery#&gt;
+
+SELECT ?image ?outcome WHERE {
+  ?r a :ImageRendering ; :image ?image ; :outcome ?outcome .
+  FILTER (?outcome = :Omitted)
+}</pre>
+</section>
+
+<section id="limits" class="g">
+  <div class="lab"><b>06</b> Limits</div>
+  <h2 style="grid-column:3/11">What the data cannot yet claim</h2>
+  <ol class="lim" style="padding:0">
+    <li><b>One translation per poem.</b><span>Translators differ between poems, so a pattern across poems may be a pattern across people.</span></li>
+    <li><b>Translators partly unconfirmed.</b><span>Thirteen attributions to Witter Bynner are tentative and five are unidentified. The basis is recorded per poem.</span></li>
+    <li><b>Four poems verified less strictly.</b><span>The pilot poems were merged from several annotators and carry the annotator “ALL”. The other sixteen carry “A+B+C”.</span></li>
+    <li><b>No shapes yet.</b><span>Consistency rests on disjointness axioms and a CSV validator. There are no SHACL shapes and no axioms beyond domain, range and one functional property.</span></li>
+    <li><b>English texts are not published.</b><span>The translations are third-party and partly in copyright. The graph holds ids, judgements and quotations of at most eight words.</span></li>
+  </ol>
+</section>
+
+<footer>
+  <div>Ontology<br><a href="ontology/imagery.ttl">ontology/imagery.ttl</a></div>
+  <div>Data<br><a href="data/imagery-data.ttl">data/imagery-data.ttl</a> · 7,038 triples</div>
+  <div>Source<br><a href="https://github.com/imagery-trace/KRKE">github.com/imagery-trace/KRKE</a></div>
+</footer>
+
+</div>
+</body>
+</html>
