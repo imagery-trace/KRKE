@@ -1,9 +1,11 @@
-# Imagery in Tang Poems and Their English Translations
+# Imagery Trace
+
+Imagery in Tang poems and their English translations.
 
 An ontology and knowledge graph for the course *Knowledge Representation and Extraction*.
 It models **images (意象)** in Tang poems as language-neutral concepts, records how each image is expressed in the Chinese source and in its English translation (one translation per poem, from cn-poetry.com), and records **what happens to each image in translation** (retained, substituted, omitted, added, explained). Questions such as "which images are omitted in each poem?" can then be asked in SPARQL.
 
-Status: draft v0.1. The ontology and queries are in place. The pilot set of 20 poems is chosen and their Chinese text, line structure and translation sources are in `data/`; all 20 poems are annotated (140 images, 179 image renderings; the final tables are built from the annotators' work, kept in the working repository). Invented test data stays in `test/`.
+Status: draft v0.1. The ontology and queries are in place. The pilot set of 20 poems is chosen and their Chinese text, line structure and translation sources are in `data/`; all 20 poems are annotated (140 images, 179 image renderings; the final tables are built from the annotators' work in `extraction/`). Invented test data stays in `test/`.
 
 ## Repository contents
 
@@ -13,9 +15,11 @@ Status: draft v0.1. The ontology and queries are in place. The pilot set of 20 p
 | `data/` | The ABox as CSV files (one per ontology class), `check_data.py` (validator), `csv_to_rdf.py` (converter) and the generated `imagery-data.ttl`. Poems, Chinese lines and translation sources are filled; annotation tables are empty. See `data/README.md`. |
 | `queries/` | One SPARQL file per competency question (`A1`, `B1`, ...) and per negative competency question (`N1`-`N4`). Each file has a header with the question, purpose, graph pattern and expected result. |
 | `test/` | Invented test data, deliberately wrong data, a catalog for offline import resolution, a test runner and the stored results. See "Tests" below. |
+| `case-notes/` | One note per annotated poem: which passages, which decisions, and why. Start from `_TEMPLATE.md`. |
 | `docs/imagery-theory-synthesis.md` | Which parts of the imagery theory become labels, and where each label comes from. |
 | `docs/competency-questions.md` | The competency questions, the pilot poems and open design points. |
-| `extraction/codebook.md` | The annotation codebook (v0.3). The rest of the extraction material (prompts, raw output, logs, the script that fetches the English texts) stays in the working repository and is not included here. |
+| `extraction/` | Prompts, raw LLM output and evaluation of the extraction step, the script that fetches the English texts, the annotation codebook (`codebook.md`) and the pilot log. See "Extraction workflow". |
+| `sources/` | Local copies of the source articles and books (PDF). Git-ignored: they are copyrighted and must not be published. |
 | `CHANGELOG.md` | What changed in each version. |
 
 ## Opening the ontology
@@ -23,8 +27,6 @@ Status: draft v0.1. The ontology and queries are in place. The pilot set of 20 p
 Open `ontology/imagery.ttl` in [Protégé](https://protege.stanford.edu/). To open the test data, open `test/example-test-data.ttl`; the file `test/catalog-v001.xml` lets Protégé resolve the import of the ontology locally, so keep the folder structure unchanged.
 
 ## Extraction workflow
-
-The workflow below was carried out in the working repository. Its folders (`extraction/prompts/`, `extraction/raw/`, the fetch script and the logs) are not part of this repository.
 
 1. **Collect**: the Chinese text is in `data/lines.csv`; `python3 extraction/fetch_translations.py` saves the English texts into `extraction/source-translations/` (local only, git-ignored).
 2. **Draft**: an LLM proposes image realizations, labels and renderings from the ontology and a few worked examples. Keep the prompt in `extraction/prompts/` and the raw output in `extraction/raw/`.
