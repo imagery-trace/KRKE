@@ -255,6 +255,7 @@ An added word that only modifies the head word of a source image is not Added: s
 
 - If the poem **opens with the feeling**, there is no first-appearance turn; only a change of quality counts.
 - Normally a poem has one turn. A second one is allowed only for another change of quality; mark each such line. Do not mark a turn on every line.
+- **Empty and `false` differ.** In a poem with a turn only the turn line is marked `true` and the other lines stay empty. A poem judged to have **no** turn has `false` on every line (江雪, 早发白帝城, 鸟鸣涧, 咏柳, 竹里馆, 秋夕). Two of these are open to dispute: 竹里馆 (人不知 → 明月来相照 can be read as a change of quality) and 秋夕 (the longing of L4 is implied, never stated). By the rule above neither is a turn; a reviewer may decide otherwise.
 - Always add `turn_description`, one sentence, on the turn line. Mention a preparing line (静夜思 L3) or a later focus shift (商山早行 L7) there. Leave the column empty on the other lines.
 
 **Line renderings** (`line_renderings.csv`): one row for each source line that is **Juxtaposed** or has an **emotional turn**. `target_line_id` is the aligned English line from `translation_lines.csv`.

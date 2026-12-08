@@ -6981,6 +6981,7 @@ line:niaomingjian_en_L4 a :Line ;
     :text "They don't stop calling in the"@en .
 
 line:niaomingjian_zh_L2 a :Line ;
+    :hasEmotionalTurn false ;
     :lineNumber 2 ;
     :text "夜静春山空"@zh .
 
@@ -7139,6 +7140,7 @@ line:yongliu_en_L4 a :Line ;
     :text "The vernal winds past February, sharp"@en .
 
 line:yongliu_zh_L3 a :Line ;
+    :hasEmotionalTurn false ;
     :lineNumber 3 ;
     :text "不知细叶谁裁出"@zh .
 
@@ -7178,10 +7180,12 @@ line:zaofabaidicheng_en_L4 a :Line ;
     :text "I’ve skiffed past myriads of mountains"@en .
 
 line:zaofabaidicheng_zh_L2 a :Line ;
+    :hasEmotionalTurn false ;
     :lineNumber 2 ;
     :text "千里江陵一日还"@zh .
 
 line:zaofabaidicheng_zh_L3 a :Line ;
+    :hasEmotionalTurn false ;
     :lineNumber 3 ;
     :text "两岸猿声啼不住"@zh .
 
@@ -7191,10 +7195,12 @@ line:zhulikuan_en_L3 a :Line ;
     :text "Too softly for anyone to hear"@en .
 
 line:zhulikuan_zh_L1 a :Line ;
+    :hasEmotionalTurn false ;
     :lineNumber 1 ;
     :text "独坐幽篁里"@zh .
 
 line:zhulikuan_zh_L4 a :Line ;
+    :hasEmotionalTurn false ;
     :lineNumber 4 ;
     :text "明月来相照"@zh .
 
@@ -7424,16 +7430,19 @@ line:niaomingjian_en_L1 a :Line ;
 
 line:niaomingjian_zh_L3 a :Line ;
     :connectionMode :Connected ;
+    :hasEmotionalTurn false ;
     :lineNumber 3 ;
     :text "月出惊山鸟"@zh .
 
 line:niaomingjian_zh_L4 a :Line ;
     :connectionMode :Connected ;
+    :hasEmotionalTurn false ;
     :lineNumber 4 ;
     :text "时鸣春涧中"@zh .
 
 line:qiuxi_zh_L2 a :Line ;
     :connectionMode :Connected ;
+    :hasEmotionalTurn false ;
     :lineNumber 2 ;
     :text "轻罗小扇扑流萤"@zh .
 
@@ -7527,16 +7536,19 @@ line:yeyujibei_zh_L3 a :Line ;
 
 line:yongliu_zh_L1 a :Line ;
     :connectionMode :Connected ;
+    :hasEmotionalTurn false ;
     :lineNumber 1 ;
     :text "碧玉妆成一树高"@zh .
 
 line:yongliu_zh_L2 a :Line ;
     :connectionMode :Connected ;
+    :hasEmotionalTurn false ;
     :lineNumber 2 ;
     :text "万条垂下绿丝绦"@zh .
 
 line:yongliu_zh_L4 a :Line ;
     :connectionMode :Connected ;
+    :hasEmotionalTurn false ;
     :lineNumber 4 ;
     :text "二月春风似剪刀"@zh .
 
@@ -7552,11 +7564,13 @@ line:yueyeyishedi_zh_L1 a :Line ;
 
 line:zaofabaidicheng_zh_L1 a :Line ;
     :connectionMode :Connected ;
+    :hasEmotionalTurn false ;
     :lineNumber 1 ;
     :text "朝辞白帝彩云间"@zh .
 
 line:zaofabaidicheng_zh_L4 a :Line ;
     :connectionMode :Connected ;
+    :hasEmotionalTurn false ;
     :lineNumber 4 ;
     :text "轻舟已过万重山"@zh .
 
@@ -7642,26 +7656,31 @@ line:jiangxue_en_L4 a :Line ;
 
 line:jiangxue_zh_L1 a :Line ;
     :connectionMode :Juxtaposed ;
+    :hasEmotionalTurn false ;
     :lineNumber 1 ;
     :text "千山鸟飞绝"@zh .
 
 line:jiangxue_zh_L2 a :Line ;
     :connectionMode :Juxtaposed ;
+    :hasEmotionalTurn false ;
     :lineNumber 2 ;
     :text "万径人踪灭"@zh .
 
 line:jiangxue_zh_L3 a :Line ;
     :connectionMode :Juxtaposed ;
+    :hasEmotionalTurn false ;
     :lineNumber 3 ;
     :text "孤舟蓑笠翁"@zh .
 
 line:jiangxue_zh_L4 a :Line ;
     :connectionMode :Juxtaposed ;
+    :hasEmotionalTurn false ;
     :lineNumber 4 ;
     :text "独钓寒江雪"@zh .
 
 line:niaomingjian_zh_L1 a :Line ;
     :connectionMode :Juxtaposed ;
+    :hasEmotionalTurn false ;
     :lineNumber 1 ;
     :text "人闲桂花落"@zh .
 
@@ -7672,16 +7691,19 @@ line:qiuxi_en_L4 a :Line ;
 
 line:qiuxi_zh_L1 a :Line ;
     :connectionMode :Connected ;
+    :hasEmotionalTurn false ;
     :lineNumber 1 ;
     :text "银烛秋光冷画屏"@zh .
 
 line:qiuxi_zh_L3 a :Line ;
     :connectionMode :Connected ;
+    :hasEmotionalTurn false ;
     :lineNumber 3 ;
     :text "天阶夜色凉如水"@zh .
 
 line:qiuxi_zh_L4 a :Line ;
     :connectionMode :Juxtaposed ;
+    :hasEmotionalTurn false ;
     :lineNumber 4 ;
     :text "卧看牵牛织女星"@zh .
 
@@ -7726,11 +7748,13 @@ line:yueyeyishedi_zh_L4 a :Line ;
 
 line:zhulikuan_zh_L2 a :Line ;
     :connectionMode :Juxtaposed ;
+    :hasEmotionalTurn false ;
     :lineNumber 2 ;
     :text "弹琴复长啸"@zh .
 
 line:zhulikuan_zh_L3 a :Line ;
     :connectionMode :Juxtaposed ;
+    :hasEmotionalTurn false ;
     :lineNumber 3 ;
     :text "深林人不知"@zh .
 
