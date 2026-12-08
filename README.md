@@ -39,6 +39,7 @@ Open `ontology/imagery.ttl` in [Protégé](https://protege.stanford.edu/). To op
 ```bash
 python3 test/run_queries.py       # queries against the ontology and invented test data
 python3 test/run_data_checks.py    # CSV validator and CSV-to-Turtle converter
+python3 test/run_shacl.py          # SHACL shapes on the data (needs: pip install pyshacl)
 ```
 
 The runner needs `rdflib`. It runs every query in `queries/`:

@@ -1,0 +1,138 @@
+@prefix :        <https://imagery-trace.github.io/KRKE/imagery#> .
+@prefix sh:      <http://www.w3.org/ns/shacl#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+# =====================================================================
+# SHACL shapes for the Imagery Trace data.
+# They state what a valid annotation looks like, so that rules the CSV
+# validator enforces (data/check_data.py) also hold in the graph itself.
+# The four negative competency queries N1-N4 are the same rules written
+# as SPARQL; here they fail validation instead of returning rows.
+# Run:  python3 test/run_shacl.py
+# =====================================================================
+
+<https://imagery-trace.github.io/KRKE/imagery/shapes> a owl:Ontology ;
+    rdfs:label "Imagery Trace shapes"@en ;
+    owl:imports <http://www.w3.org/ns/shacl#> .
+
+:PrefixDeclarations sh:declare
+    [ sh:prefix "" ; sh:namespace "https://imagery-trace.github.io/KRKE/imagery#"^^xsd:anyURI ] .
+
+# ---------- image rendering -----------------------------------------
+
+:ImageRenderingShape a sh:NodeShape ;
+    sh:targetClass :ImageRendering ;
+    sh:property [ sh:path :outcome ; sh:minCount 1 ; sh:maxCount 1 ; sh:class :RenderingOutcome ;
+        sh:message "An image rendering needs exactly one outcome (N4)." ] ;
+    sh:property [ sh:path :inTranslation ; sh:minCount 1 ; sh:maxCount 1 ; sh:class :Translation ;
+        sh:message "An image rendering belongs to exactly one translation." ] ;
+    sh:property [ sh:path :sourceRealization ; sh:maxCount 1 ; sh:class :ImageRealization ] ;
+    sh:property [ sh:path :targetRealization ; sh:maxCount 1 ; sh:class :ImageRealization ] ;
+    sh:property [ sh:path :symbolismLost ; sh:maxCount 1 ; sh:datatype xsd:boolean ] ;
+    sh:property [ sh:path :symbolismExplained ; sh:maxCount 1 ; sh:datatype xsd:boolean ] ;
+    sh:property [ sh:path :annotationMethod ; sh:minCount 1 ; sh:maxCount 1 ; sh:class :AnnotationMethod ] ;
+    sh:property [ sh:path :annotator ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+    sh:sparql [
+        sh:message "Neither a source nor a target realization (N3)." ;
+        sh:prefixes :PrefixDeclarations ;
+        sh:select """SELECT $this WHERE {
+            FILTER NOT EXISTS { $this :sourceRealization ?s }
+            FILTER NOT EXISTS { $this :targetRealization ?t } }""" ] ;
+    sh:sparql [
+        sh:message "Omitted, but it has a target realization (N1)." ;
+        sh:prefixes :PrefixDeclarations ;
+        sh:select """SELECT $this WHERE { $this :outcome :Omitted ; :targetRealization ?t }""" ] ;
+    sh:sparql [
+        sh:message "Added, but it has a source realization (N2)." ;
+        sh:prefixes :PrefixDeclarations ;
+        sh:select """SELECT $this WHERE { $this :outcome :Added ; :sourceRealization ?s }""" ] ;
+    sh:sparql [
+        sh:message "Every outcome other than Omitted and Added needs both a source and a target realization." ;
+        sh:prefixes :PrefixDeclarations ;
+        sh:select """SELECT $this WHERE {
+            $this :outcome ?o .
+            FILTER (?o NOT IN (:Omitted, :Added))
+            FILTER ( NOT EXISTS { $this :sourceRealization ?s } || NOT EXISTS { $this :targetRealization ?t } ) }""" ] ;
+    sh:sparql [
+        sh:message "Source and target realization are realizations of different images." ;
+        sh:prefixes :PrefixDeclarations ;
+        sh:select """SELECT $this WHERE {
+            $this :sourceRealization ?s ; :targetRealization ?t .
+            ?s :realizesImage ?i1 . ?t :realizesImage ?i2 . FILTER (?i1 != ?i2) }""" ] ;
+    sh:sparql [
+        sh:message "The target realization lies in a line that is not part of this rendering's translation." ;
+        sh:prefixes :PrefixDeclarations ;
+        sh:select """SELECT $this WHERE {
+            $this :targetRealization ?t ; :inTranslation ?tr .
+            ?t :inLine ?l .
+            FILTER NOT EXISTS { ?tr :hasLine ?l } }""" ] ;
+    sh:sparql [
+        sh:message "The source realization lies in a line that is not part of the poem's Chinese text." ;
+        sh:prefixes :PrefixDeclarations ;
+        sh:select """SELECT $this WHERE {
+            $this :sourceRealization ?s ; :inTranslation ?tr .
+            ?tr :translationOf ?poem . ?s :inLine ?l .
+            FILTER NOT EXISTS { ?poem :hasText ?txt . ?txt a :SourceText ; :hasLine ?l } }""" ] .
+
+# ---------- image realization ---------------------------------------
+
+:ImageRealizationShape a sh:NodeShape ;
+    sh:targetClass :ImageRealization ;
+    sh:property [ sh:path :realizesImage ; sh:minCount 1 ; sh:maxCount 1 ; sh:class :Image ] ;
+    sh:property [ sh:path :inLine ; sh:minCount 1 ; sh:maxCount 1 ; sh:class :Line ] ;
+    sh:property [ sh:path :surfaceForm ; sh:minCount 1 ] ;
+    sh:property [ sh:path :presence ; sh:maxCount 1 ; sh:class :Presence ] ;
+    sh:property [ sh:path :sensoryModality ; sh:maxCount 1 ; sh:class :SensoryModality ] ;
+    sh:property [ sh:path :contextualTone ; sh:maxCount 1 ; sh:class :Tone ] ;
+    sh:property [ sh:path :annotationMethod ; sh:minCount 1 ; sh:maxCount 1 ; sh:class :AnnotationMethod ] ;
+    sh:property [ sh:path :annotator ; sh:minCount 1 ; sh:datatype xsd:string ] .
+
+# ---------- image ---------------------------------------------------
+
+:ImageShape a sh:NodeShape ;
+    sh:targetClass :Image ;
+    sh:property [ sh:path :referentCategory ; sh:minCount 1 ; sh:maxCount 1 ; sh:class :ReferentCategory ] ;
+    sh:property [ sh:path :symbolism ; sh:maxCount 1 ; sh:class :SymbolismType ] ;
+    sh:property [ sh:path :conventionalConnotation ; sh:maxCount 1 ; sh:class :Tone ] .
+
+# ---------- lines ---------------------------------------------------
+
+:LineShape a sh:NodeShape ;
+    sh:targetClass :Line ;
+    sh:property [ sh:path :lineNumber ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 1 ] ;
+    sh:property [ sh:path :text ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path :hasEmotionalTurn ; sh:maxCount 1 ; sh:datatype xsd:boolean ] ;
+    sh:property [ sh:path :hasParallelism ; sh:maxCount 1 ; sh:datatype xsd:boolean ] .
+
+:LineRenderingShape a sh:NodeShape ;
+    sh:targetClass :LineRendering ;
+    sh:property [ sh:path :inTranslation ; sh:minCount 1 ; sh:maxCount 1 ; sh:class :Translation ] ;
+    sh:property [ sh:path :sourceLine ; sh:minCount 1 ; sh:maxCount 1 ; sh:class :Line ] ;
+    sh:property [ sh:path :targetLine ; sh:minCount 1 ; sh:maxCount 1 ; sh:class :Line ] ;
+    sh:property [ sh:path :juxtapositionBroken ; sh:maxCount 1 ; sh:datatype xsd:boolean ] ;
+    sh:property [ sh:path :turnLost ; sh:maxCount 1 ; sh:datatype xsd:boolean ] ;
+    sh:property [ sh:path :parallelismLost ; sh:maxCount 1 ; sh:datatype xsd:boolean ] ;
+    sh:property [ sh:path :annotationMethod ; sh:minCount 1 ; sh:maxCount 1 ; sh:class :AnnotationMethod ] ;
+    sh:property [ sh:path :annotator ; sh:minCount 1 ; sh:datatype xsd:string ] .
+
+# ---------- poems and texts -----------------------------------------
+
+:PoemShape a sh:NodeShape ;
+    sh:targetClass :Poem ;
+    sh:property [ sh:path :hasText ; sh:minCount 1 ; sh:class :Text ] .
+
+:TranslationShape a sh:NodeShape ;
+    sh:targetClass :Translation ;
+    sh:property [ sh:path :translationOf ; sh:minCount 1 ; sh:maxCount 1 ; sh:class :Poem ] ;
+    sh:property [ sh:path :hasLine ; sh:minCount 1 ; sh:class :Line ] ;
+    sh:property [ sh:path dcterms:source ; sh:minCount 1 ; sh:maxCount 1 ;
+        sh:message "A translation records where it was taken from." ] ;
+    sh:property [ sh:path dcterms:license ; sh:minCount 1 ;
+        sh:message "A translation records the licence the source states." ] .
+
+:SourceTextShape a sh:NodeShape ;
+    sh:targetClass :SourceText ;
+    sh:property [ sh:path :hasLine ; sh:minCount 1 ; sh:class :Line ] .
