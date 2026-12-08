@@ -1,0 +1,340 @@
+realization_id,text_id,line_id,image_id,surface_form,lang,sensory_modality,presence,presentation_mode,contextual_tone,annotation_method,annotator,note
+denggao_zh_L1_feng_wind,denggao_zh,denggao_zh_L1,feng_wind,风急,zh,Tactile,Perceived,,Desolate,HumanVerified,A+B+C,
+denggao_en_L1_feng_wind,denggao_en,denggao_en_L1,feng_wind,sharp gale,en,Tactile,Perceived,,Desolate,HumanVerified,A+B+C,
+denggao_zh_L1_tian,denggao_zh,denggao_zh_L1,tian,天高,zh,Visual,Perceived,,Lofty,HumanVerified,A+B+C,alt Desolate
+denggao_en_L1_tian,denggao_en,denggao_en_L1,tian,wide sky,en,Visual,Perceived,,Lofty,HumanVerified,A+B+C,
+denggao_zh_L1_yuan,denggao_zh,denggao_zh_L1,yuan,猿啸,zh,Auditory,Perceived,,Grieving,HumanVerified,A+B+C,"open decision 2: sound in the verb 啸, kept in surface form; 哀 is a feeling, not an image"
+denggao_en_L1_yuan,denggao_en,denggao_en_L1,yuan,apes are whimpering,en,Auditory,Perceived,,Grieving,HumanVerified,A+B+C,
+denggao_zh_L2_zhu_islet,denggao_zh,denggao_zh_L2,zhu_islet,渚,zh,Visual,Perceived,,Desolate,HumanVerified,A+B+C,alt Serene
+denggao_en_L2_zhu_islet,denggao_en,denggao_en_L2,zhu_islet,clear lake,en,Visual,Perceived,,,HumanVerified,A+B+C,
+denggao_zh_L2_sha,denggao_zh,denggao_zh_L2,sha,沙,zh,Visual,Perceived,,Desolate,HumanVerified,A+B+C,
+denggao_en_L2_sha,denggao_en,denggao_en_L2,sha,white sand,en,Visual,Perceived,,,HumanVerified,A+B+C,
+denggao_zh_L2_niao,denggao_zh,denggao_zh_L2,niao,鸟,zh,Visual,Perceived,,,HumanVerified,A+B+C,飞回 = circling
+denggao_en_L2_niao,denggao_en,denggao_en_L2,niao,Birds,en,Visual,Perceived,,,HumanVerified,A+B+C,"flying homeward: a return home, not circling"
+denggao_zh_L3_luomu,denggao_zh,denggao_zh_L3,luomu,落木,zh,Visual,Perceived,,Desolate,HumanVerified,A+B+C,label is the whole word: 木 alone is a tree. 萧萧 adds sound; alt Synesthetic
+denggao_en_L3_luomu,denggao_en,denggao_en_L3,luomu,Leaves,en,Visual,Perceived,,,HumanVerified,A+B+C,"the waterfall simile suggests abundance, not decline"
+denggao_en_L3_pubu,denggao_en,denggao_en_L3,pubu,spray of a waterfall,en,Visual,Perceived,,,HumanVerified,A+B+C,ADDED. BORDERLINE: appears only in a simile for the leaves
+denggao_zh_L4_changjiang,denggao_zh,denggao_zh_L4,changjiang,长江,zh,Visual,Perceived,,Lofty,HumanVerified,A+B+C,SYMBOL: time flowing without end
+denggao_en_L4_changjiang,denggao_en,denggao_en_L4,changjiang,long river,en,Visual,Perceived,,Lofty,HumanVerified,A+B+C,
+denggao_zh_L5_ke,denggao_zh,denggao_zh_L5,ke,客,zh,,Perceived,,Lonely,HumanVerified,A+B+C,BORDERLINE: the poet as a wanderer (person)
+denggao_en_L5_ke,denggao_en,denggao_en_L5,ke,I have come three thousand miles away,en,,Perceived,,Grieving,HumanVerified,A+B+C,Sad now with autumn
+denggao_zh_L6_bing_illness,denggao_zh,denggao_zh_L6,bing_illness,多病,zh,Bodily,Perceived,,Grieving,HumanVerified,A+B+C,BORDERLINE: bodily state (S3)
+denggao_en_L6_bing_illness,denggao_en,denggao_en_L6,bing_illness,woe,en,,Perceived,,Grieving,HumanVerified,A+B+C,
+denggao_zh_L6_tai,denggao_zh,denggao_zh_L6,tai,台,zh,Visual,Perceived,,Lonely,HumanVerified,A+B+C,独登台
+denggao_en_L6_tai,denggao_en,denggao_en_L6,tai,this height,en,Visual,Perceived,,Lonely,HumanVerified,A+B+C,alone
+denggao_zh_L7_bin,denggao_zh,denggao_zh_L7,bin,霜鬓,zh,Visual,Perceived,,Grieving,HumanVerified,A+B+C,霜 is a metaphor modifier (white as frost)
+denggao_en_L7_bin,denggao_en,denggao_en_L7,bin,bitter frost on my temples,en,Visual,Perceived,,Grieving,HumanVerified,A+B+C,
+denggao_zh_L8_bei,denggao_zh,denggao_zh_L8,bei,浊酒杯,zh,Visual,Perceived,,Grieving,HumanVerified,A+B+C,the poet has just given up wine (停)
+denggao_en_L8_bei,denggao_en,denggao_en_L8,bei,wine,en,Visual,Perceived,,Grieving,HumanVerified,A+B+C,
+denggao_en_L8_chentu,denggao_en,denggao_en_L8,chentu,a thick dust,en,Visual,Perceived,,Grieving,HumanVerified,A+B+C,ADDED. BORDERLINE: may render 浊 (turbid) as a metaphor
+chunwang_zh_L1_guo,chunwang_zh,chunwang_zh_L1,guo,国,zh,,Perceived,,Desolate,HumanVerified,A+B+C,"BORDERLINE: abstract noun; B: not an image, since a country cannot be pictured and the visible ruin is shown by 城 and 草木深 in L2"
+chunwang_en_L1_guo,chunwang_en,chunwang_en_L1,guo,country,en,,Perceived,,Desolate,HumanVerified,A+B+C,
+chunwang_zh_L1_shan,chunwang_zh,chunwang_zh_L1,shan,山,zh,Visual,Perceived,,Desolate,HumanVerified,A+B+C,山河 is a coordinate structure: split into 山 and 河
+chunwang_en_L1_shan,chunwang_en,chunwang_en_L1,shan,hills,en,Visual,Perceived,,,HumanVerified,A+B+C,endure: no clear feeling
+chunwang_zh_L1_he,chunwang_zh,chunwang_zh_L1,he,河,zh,Visual,Perceived,,Desolate,HumanVerified,A+B+C,
+chunwang_en_L1_he,chunwang_en,chunwang_en_L1,he,rivers,en,Visual,Perceived,,,HumanVerified,A+B+C,
+chunwang_zh_L2_cheng,chunwang_zh,chunwang_zh_L2,cheng,城,zh,Visual,Perceived,,Desolate,HumanVerified,A+B+C,the empty capital in spring
+chunwang_zh_L2_cao,chunwang_zh,chunwang_zh_L2,cao,草,zh,Visual,Perceived,,Desolate,HumanVerified,A+B+C,草木 is a coordinate structure: split. 深 = overgrown in the deserted city
+chunwang_en_L2_cao,chunwang_en,chunwang_en_L2,cao,grasses,en,Visual,Perceived,,Joyful,HumanVerified,A+B+C,comes green again: renewal; alt Serene
+chunwang_zh_L2_mu,chunwang_zh,chunwang_zh_L2,mu,木,zh,Visual,Perceived,,Desolate,HumanVerified,A+B+C,
+chunwang_en_L2_mu,chunwang_en,chunwang_en_L2,mu,trees,en,Visual,Perceived,,Joyful,HumanVerified,A+B+C,alt Serene
+chunwang_zh_L3_hua,chunwang_zh,chunwang_zh_L3,hua,花,zh,Visual,Perceived,,Grieving,HumanVerified,A+B+C,
+chunwang_en_L3_hua,chunwang_en,chunwang_en_L3,hua,petals,en,Visual,Perceived,,Grieving,HumanVerified,A+B+C,
+chunwang_zh_L3_lei,chunwang_zh,chunwang_zh_L3,lei,泪,zh,Visual,Perceived,,Grieving,HumanVerified,A+B+C,"ambiguous: the poet's tears on the flowers, or the flowers weeping"
+chunwang_en_L3_lei,chunwang_en,chunwang_en_L3,lei,tears,en,Visual,Perceived,,Grieving,HumanVerified,A+B+C,only in a simile (like tears)
+chunwang_zh_L4_niao,chunwang_zh,chunwang_zh_L4,niao,鸟,zh,Auditory,Perceived,,Grieving,HumanVerified,A+B+C,惊心: usually read as the bird cries startling the heart; alt Visual
+chunwang_en_L4_niao,chunwang_en,chunwang_en_L4,niao,lonely birds,en,Auditory,Perceived,,Grieving,HumanVerified,A+B+C,sung their grief; alt Lonely
+chunwang_zh_L5_fenghuo,chunwang_zh,chunwang_zh_L5,fenghuo,烽火,zh,Visual,Perceived,,Anxious,HumanVerified,A+B+C,SYMBOL: war
+chunwang_en_L5_fenghuo,chunwang_en,chunwang_en_L5,fenghuo,war-fires,en,Visual,Perceived,,Anxious,HumanVerified,A+B+C,
+chunwang_zh_L6_jiashu,chunwang_zh,chunwang_zh_L6,jiashu,家书,zh,,Imagined,,Nostalgic,HumanVerified,A+B+C,"longed for, not received. 万金 not annotated: a measure of value, not part of the scene (test 2)"
+chunwang_en_L6_jiashu,chunwang_en,chunwang_en_L6,jiashu,message from home,en,,Imagined,,Nostalgic,HumanVerified,A+B+C,
+chunwang_zh_L7_baitou,chunwang_zh,chunwang_zh_L7,baitou,白头,zh,Visual,Perceived,,Grieving,HumanVerified,A+B+C,label is the whole word: 头 alone is the head. SYMBOL: ageing through worry
+chunwang_en_L7_baitou,chunwang_en,chunwang_en_L7,baitou,my white hair,en,Visual,Perceived,,Grieving,HumanVerified,A+B+C,
+chunwang_zh_L8_zan,chunwang_zh,chunwang_zh_L8,zan,簪,zh,Visual,Perceived,,Grieving,HumanVerified,A+B+C,
+chunwang_en_L8_zan,chunwang_en,chunwang_en_L8,zan,hairpins,en,Visual,Perceived,,Grieving,HumanVerified,A+B+C,
+yueyeyishedi_zh_L1_shugu,yueyeyishedi_zh,yueyeyishedi_zh_L1,shugu,戍鼓,zh,Auditory,Perceived,,Anxious,HumanVerified,A+B+C,label is the head word 鼓; 戍 says it is a garrison drum
+yueyeyishedi_en_L1_shugu,yueyeyishedi_en,yueyeyishedi_en_L1,shugu,drums portending battle,en,Auditory,Perceived,,Anxious,HumanVerified,A+B+C,
+yueyeyishedi_zh_L1_ren,yueyeyishedi_zh,yueyeyishedi_zh_L1,ren,人,zh,Visual,Perceived,,Desolate,HumanVerified,A+B+C,BORDERLINE: the person is absent (断人行: no one on the road); same case as 人踪 in 江雪
+yueyeyishedi_en_L1_ren,yueyeyishedi_en,yueyeyishedi_en_L1,ren,wanderer,en,Visual,Perceived,,Anxious,HumanVerified,A+B+C,
+yueyeyishedi_zh_L2_yansheng,yueyeyishedi_zh,yueyeyishedi_zh_L2,yansheng,雁声,zh,Auditory,Perceived,,Lonely,HumanVerified,A+B+C,"label is the whole word: 雁 alone would be the bird (as 鸡声). SYMBOL: also letters, and separated brothers (雁行)"
+yueyeyishedi_en_L2_yansheng,yueyeyishedi_en,yueyeyishedi_en_L2,yansheng,call of autumn from a wildgoose,en,Auditory,Perceived,,,HumanVerified,A+B+C,
+yueyeyishedi_zh_L3_lu,yueyeyishedi_zh,yueyeyishedi_zh_L3,lu,露,zh,Visual,Perceived,,Desolate,HumanVerified,A+B+C,"今夜 is a time word; 白 = the dew turns white (白露, cold)"
+yueyeyishedi_en_L3_lu,yueyeyishedi_en,yueyeyishedi_en_L3,lu,dews,en,Visual,Perceived,,,HumanVerified,A+B+C,
+yueyeyishedi_zh_L4_yue,yueyeyishedi_zh,yueyeyishedi_zh_L4,yue,月,zh,Visual,Perceived,,Nostalgic,HumanVerified,A+B+C,"the moon he sees, judged brighter at home"
+yueyeyishedi_en_L4_yue,yueyeyishedi_en,yueyeyishedi_en_L4,yue,moonlight,en,Visual,Perceived,,Nostalgic,HumanVerified,A+B+C,
+yueyeyishedi_zh_L4_guxiang,yueyeyishedi_zh,yueyeyishedi_zh_L4,guxiang,故乡,zh,,Remembered,,Nostalgic,HumanVerified,A+B+C,"BORDERLINE: place name that is thought of, not pictured"
+yueyeyishedi_en_L4_guxiang,yueyeyishedi_en,yueyeyishedi_en_L4,guxiang,home,en,,Remembered,,Nostalgic,HumanVerified,A+B+C,
+yueyeyishedi_zh_L5_di,yueyeyishedi_zh,yueyeyishedi_zh_L5,di,弟,zh,,Remembered,,Grieving,HumanVerified,A+B+C,BORDERLINE: persons who are only thought of
+yueyeyishedi_en_L5_di,yueyeyishedi_en,yueyeyishedi_en_L5,di,my brothers,en,,Remembered,,Grieving,HumanVerified,A+B+C,
+yueyeyishedi_zh_L6_jia,yueyeyishedi_zh,yueyeyishedi_zh_L6,jia,家,zh,,Remembered,,Grieving,HumanVerified,A+B+C,"the family home, thought of while absent. BORDERLINE: abstract, and negated (无家: there is no home)"
+yueyeyishedi_zh_L7_shu_letter,yueyeyishedi_zh,yueyeyishedi_zh_L7,shu_letter,书,zh,,Perceived,,Anxious,HumanVerified,A+B+C,"BORDERLINE: named in a statement, not pictured"
+yueyeyishedi_en_L7_shu_letter,yueyeyishedi_en,yueyeyishedi_en_L7,shu_letter,missives,en,,Imagined,,Anxious,HumanVerified,A+B+C,
+xiangsi_zh_L1_hongdou,xiangsi_zh,xiangsi_zh_L1,hongdou,红豆,zh,Visual,Imagined,,,HumanVerified,A+B+C,"the poet pictures the south, where he is not. label is the whole word: 豆 alone is any bean. SYMBOL: love and longing (相思豆). The line only describes: no feeling stated"
+xiangsi_en_L1_hongdou,xiangsi_en,xiangsi_en_L1,hongdou,red berries,en,Visual,Imagined,,,HumanVerified,A+B+C,
+xiangsi_zh_L1_nanguo,xiangsi_zh,xiangsi_zh_L1,nanguo,南国,zh,,Imagined,,,HumanVerified,A+B+C,"BORDERLINE: place name; only says where the beans grow, no scene pictured"
+xiangsi_en_L2_nanguo,xiangsi_en,xiangsi_en_L2,nanguo,your southland,en,,Imagined,,,HumanVerified,A+B+C,
+xiangsi_zh_L2_zhi,xiangsi_zh,xiangsi_zh_L2,zhi,枝,zh,Visual,Imagined,,,HumanVerified,A+B+C,春来发几枝: he wonders how many branches have grown. the line only describes: no feeling stated
+xiangsi_en_L2_zhi,xiangsi_en,xiangsi_en_L2,zhi,branches,en,Visual,Imagined,,,HumanVerified,A+B+C,
+xiangsi_zh_L3_jun_addressee,xiangsi_zh,xiangsi_zh_L3,jun_addressee,君,zh,,Imagined,,,HumanVerified,A+B+C,"愿: the picking is wished for. BORDERLINE: the addressee, only spoken to"
+xiangsi_en_L2_jun_addressee,xiangsi_en,xiangsi_en_L2,jun_addressee,your,en,,Imagined,,,HumanVerified,A+B+C,
+xiangsi_zh_L4_hongdou,xiangsi_zh,xiangsi_zh_L4,hongdou,此物,zh,Visual,Imagined,,,HumanVerified,A+B+C,"BORDERLINE: 此物 refers back to 红豆 (a second realization, as 明月 in 静夜思 L1 and L3). MISSING TONE: longing for a beloved person"
+xiangsi_en_L4_hongdou,xiangsi_en,xiangsi_en_L4,hongdou,a symbol,en,Visual,Imagined,,,HumanVerified,A+B+C,MISSING TONE: longing for a beloved person (our love)
+shanjuqiuming_zh_L1_shan,shanjuqiuming_zh,shanjuqiuming_zh_L1,shan,空山,zh,Visual,Perceived,,Serene,HumanVerified,A+B+C,
+shanjuqiuming_en_L1_shan,shanjuqiuming_en,shanjuqiuming_en_L1,shan,empty mountain,en,Visual,Perceived,,Serene,HumanVerified,A+B+C,
+shanjuqiuming_zh_L1_yu,shanjuqiuming_zh,shanjuqiuming_zh_L1,yu,新雨,zh,Visual,Perceived,,Serene,HumanVerified,A+B+C,The rain has just ended and no direct sensory experience of falling rain is described.
+shanjuqiuming_en_L1_yu,shanjuqiuming_en,shanjuqiuming_en_L1,yu,rain,en,Visual,Perceived,,,HumanVerified,A+B+C,The rain has already ended.
+shanjuqiuming_zh_L2_tianqi,shanjuqiuming_zh,shanjuqiuming_zh_L2,tianqi,天气,zh,Tactile,Perceived,,Serene,HumanVerified,A+B+C,BORDERLINE: Weather may establish the atmospheric setting rather than constitute an independent image.
+shanjuqiuming_zh_L3_yue,shanjuqiuming_zh,shanjuqiuming_zh_L3,yue,明月,zh,Visual,Perceived,,Serene,HumanVerified,A+B+C,
+shanjuqiuming_en_L3_yue,shanjuqiuming_en,shanjuqiuming_en_L3,yue,Moonlight,en,Visual,Perceived,,Serene,HumanVerified,A+B+C,
+shanjuqiuming_zh_L3_song,shanjuqiuming_zh,shanjuqiuming_zh_L3,song,松,zh,Visual,Perceived,,Serene,HumanVerified,A+B+C,SYMBOL: steadfastness and integrity.
+shanjuqiuming_en_L3_song,shanjuqiuming_en,shanjuqiuming_en_L3,song,groves of pine,en,Visual,Perceived,,Serene,HumanVerified,A+B+C,
+shanjuqiuming_zh_L4_quan,shanjuqiuming_zh,shanjuqiuming_zh_L4,quan,清泉,zh,Visual,Perceived,,Serene,HumanVerified,A+B+C,
+shanjuqiuming_en_L4_quan,shanjuqiuming_en,shanjuqiuming_en_L4,quan,brooks,en,Visual,Perceived,,Serene,HumanVerified,A+B+C,
+shanjuqiuming_zh_L4_shi,shanjuqiuming_zh,shanjuqiuming_zh_L4,shi,石,zh,Visual,Perceived,,Serene,HumanVerified,A+B+C,
+shanjuqiuming_en_L4_shi,shanjuqiuming_en,shanjuqiuming_en_L4,shi,Stones of crystal,en,Visual,Perceived,,Serene,HumanVerified,A+B+C,The crystal description emphasizes the visual quality of the stones.
+shanjuqiuming_zh_L5_zhu_bamboo,shanjuqiuming_zh,shanjuqiuming_zh_L5,zhu_bamboo,竹喧,zh,Auditory,Perceived,,Joyful,HumanVerified,A+B+C,SYMBOL: moral integrity. Joyful is suggested by the lively return of the washerwomen.
+shanjuqiuming_en_L5_zhu_bamboo,shanjuqiuming_en,shanjuqiuming_en_L5,zhu_bamboo,Bamboos whisper,en,Auditory,Perceived,,Serene,HumanVerified,A+B+C,The verb whisper suggests a gentle sound.
+shanjuqiuming_zh_L5_huannv,shanjuqiuming_zh,shanjuqiuming_zh_L5,huannv,浣女,zh,Visual,Perceived,,Joyful,HumanVerified,A+B+C,Joyful is suggested by the lively scene rather than an explicitly stated feeling.
+shanjuqiuming_en_L5_huannv,shanjuqiuming_en,shanjuqiuming_en_L5,huannv,washer-girls,en,Visual,Perceived,,Serene,HumanVerified,A+B+C,
+shanjuqiuming_zh_L6_lian,shanjuqiuming_zh,shanjuqiuming_zh_L6,lian,莲,zh,Visual,Perceived,,Serene,HumanVerified,A+B+C,SYMBOL: purity.
+shanjuqiuming_en_L6_lian,shanjuqiuming_en,shanjuqiuming_en_L6,lian,Lotus-leaves,en,Visual,Perceived,,Serene,HumanVerified,A+B+C,
+shanjuqiuming_zh_L6_yuzhou,shanjuqiuming_zh,shanjuqiuming_zh_L6,yuzhou,渔舟,zh,Visual,Perceived,,Serene,HumanVerified,A+B+C,
+shanjuqiuming_en_L6_yuzhou,shanjuqiuming_en,shanjuqiuming_en_L6,yuzhou,fisher-boat,en,Visual,Perceived,,Serene,HumanVerified,A+B+C,
+shanjuqiuming_zh_L7_chunfang,shanjuqiuming_zh,shanjuqiuming_zh_L7,chunfang,春芳,zh,Visual,Imagined,,Serene,HumanVerified,A+B+C,BORDERLINE: The fading spring blossoms are evoked hypothetically rather than directly perceived.
+niaomingjian_zh_L1_ren,niaomingjian_zh,niaomingjian_zh_L1,ren,人,zh,Visual,Perceived,,Serene,HumanVerified,A+B+C,BORDERLINE: The person may function as the experiencing subject rather than an independent image.
+niaomingjian_en_L1_ren,niaomingjian_en,niaomingjian_en_L1,ren,I,en,Visual,Perceived,,Serene,HumanVerified,A+B+C,BORDERLINE: The first-person pronoun represents the experiencing subject.
+niaomingjian_zh_L1_guihua,niaomingjian_zh,niaomingjian_zh_L1,guihua,桂花,zh,Visual,Perceived,,Serene,HumanVerified,A+B+C,
+niaomingjian_en_L1_guihua,niaomingjian_en,niaomingjian_en_L1,guihua,osmanthus flowers,en,Visual,Perceived,,Serene,HumanVerified,A+B+C,
+niaomingjian_zh_L2_shan,niaomingjian_zh,niaomingjian_zh_L2,shan,春山,zh,Visual,Perceived,,Serene,HumanVerified,A+B+C,
+niaomingjian_en_L2_shan,niaomingjian_en,niaomingjian_en_L2,shan,hill,en,Visual,Perceived,,Serene,HumanVerified,A+B+C,
+niaomingjian_zh_L3_yue,niaomingjian_zh,niaomingjian_zh_L3,yue,月,zh,Visual,Perceived,,Serene,HumanVerified,A+B+C,
+niaomingjian_en_L3_yue,niaomingjian_en,niaomingjian_en_L3,yue,moon,en,Visual,Perceived,,Serene,HumanVerified,A+B+C,
+niaomingjian_zh_L3_niao,niaomingjian_zh,niaomingjian_zh_L3,niao,山鸟,zh,Visual,Perceived,,Serene,HumanVerified,A+B+C,
+niaomingjian_en_L3_niao,niaomingjian_en,niaomingjian_en_L3,niao,birds,en,Visual,Perceived,,Serene,HumanVerified,A+B+C,
+niaomingjian_zh_L4_ming,niaomingjian_zh,niaomingjian_zh_L4,ming,鸣,zh,Auditory,Perceived,,Serene,HumanVerified,A+B+C,BORDERLINE: The bird is the implicit subject of the auditory verb.
+niaomingjian_en_L4_ming,niaomingjian_en,niaomingjian_en_L4,ming,calling,en,Auditory,Perceived,,Serene,HumanVerified,A+B+C,BORDERLINE: The auditory action refers to birds through the preceding line.
+niaomingjian_zh_L4_jian,niaomingjian_zh,niaomingjian_zh_L4,jian,春涧,zh,Visual,Perceived,,Serene,HumanVerified,A+B+C,
+niaomingjian_en_L4_jian,niaomingjian_en,niaomingjian_en_L4,jian,spring ravine,en,Visual,Perceived,,Serene,HumanVerified,A+B+C,
+zhulikuan_zh_L1_zhu_bamboo,zhulikuan_zh,zhulikuan_zh_L1,zhu_bamboo,幽篁,zh,Visual,Perceived,,Serene,HumanVerified,A+B+C,SYMBOL: integrity (竹)
+zhulikuan_en_L1_zhu_bamboo,zhulikuan_en,zhulikuan_en_L1,zhu_bamboo,close bamboos,en,Visual,Perceived,,Serene,HumanVerified,A+B+C,
+zhulikuan_zh_L2_qin,zhulikuan_zh,zhulikuan_zh_L2,qin,琴,zh,Auditory,Perceived,,Serene,HumanVerified,A+B+C,
+zhulikuan_en_L2_qin,zhulikuan_en,zhulikuan_en_L2,qin,my lute,en,Auditory,Perceived,,Serene,HumanVerified,A+B+C,
+zhulikuan_zh_L2_xiao,zhulikuan_zh,zhulikuan_zh_L2,xiao,长啸,zh,Auditory,Perceived,,Serene,HumanVerified,A+B+C,BORDERLINE: Vocal action is treated as an independent auditory image.
+zhulikuan_en_L2_xiao,zhulikuan_en,zhulikuan_en_L2,xiao,humming a song,en,Auditory,Perceived,,Serene,HumanVerified,A+B+C,BORDERLINE: Humming differs from prolonged whistling.
+zhulikuan_zh_L3_lin,zhulikuan_zh,zhulikuan_zh_L3,lin,深林,zh,Visual,Perceived,,Serene,HumanVerified,A+B+C,
+zhulikuan_zh_L3_ren,zhulikuan_zh,zhulikuan_zh_L3,ren,人,zh,,Perceived,,Serene,HumanVerified,A+B+C,BORDERLINE: Other people are mentioned but not physically present in the scene.
+zhulikuan_en_L3_ren,zhulikuan_en,zhulikuan_en_L3,ren,anyone,en,,Perceived,,Serene,HumanVerified,A+B+C,BORDERLINE: Other people are not physically present.
+zhulikuan_zh_L4_yue,zhulikuan_zh,zhulikuan_zh_L4,yue,明月,zh,Visual,Perceived,,Serene,HumanVerified,A+B+C,
+zhulikuan_en_L4_yue,zhulikuan_en,zhulikuan_en_L4,yue,the bright moon,en,Visual,Perceived,,Serene,HumanVerified,A+B+C,The moon is personified as a companion.
+chunxiao_zh_L1_mian,chunxiao_zh,chunxiao_zh_L1,mian,春眠,zh,Bodily,Perceived,,Serene,HumanVerified,A+B+C,BORDERLINE: Sleep is treated as an internal bodily state.
+chunxiao_en_L1_mian,chunxiao_en,chunxiao_en_L1,mian,awake,en,Bodily,Perceived,,Joyful,HumanVerified,A+B+C,BORDERLINE: Sleeping is replaced by waking.
+chunxiao_zh_L2_niao,chunxiao_zh,chunxiao_zh_L2,niao,啼鸟,zh,Auditory,Perceived,,Joyful,HumanVerified,A+B+C,
+chunxiao_en_L2_niao,chunxiao_en,chunxiao_en_L2,niao,singing of birds,en,Auditory,Perceived,,Joyful,HumanVerified,A+B+C,
+chunxiao_zh_L3_fengyusheng,chunxiao_zh,chunxiao_zh_L3,fengyusheng,风雨声,zh,Auditory,Remembered,,,HumanVerified,A+B+C,
+chunxiao_en_L3_fengyusheng,chunxiao_en,chunxiao_en_L3,fengyusheng,storm,en,,Remembered,,,HumanVerified,A+B+C,Wind and rain are expressed through a single weather event.
+chunxiao_zh_L4_hua,chunxiao_zh,chunxiao_zh_L4,hua,花,zh,Visual,Imagined,,Grieving,HumanVerified,A+B+C,The question suggests uncertainty and regret over fallen flowers.
+chunxiao_en_L4_hua,chunxiao_en,chunxiao_en_L4,hua,blossoms,en,Visual,Imagined,,Puzzled,HumanVerified,A+B+C,The flowers are described as broken rather than fallen.
+jiangxue_zh_L1_shan,jiangxue_zh,jiangxue_zh_L1,shan,千山,zh,Visual,Perceived,,Desolate,HumanVerified,A+B+C,
+jiangxue_en_L1_shan,jiangxue_en,jiangxue_en_L1,shan,A hundred mountains,en,Visual,Perceived,,Desolate,HumanVerified,A+B+C,
+jiangxue_zh_L1_niao,jiangxue_zh,jiangxue_zh_L1,niao,鸟,zh,Visual,Perceived,,Desolate,HumanVerified,A+B+C,BORDERLINE: The absence of birds contributes to the deserted scene.
+jiangxue_en_L1_niao,jiangxue_en,jiangxue_en_L1,niao,no bird,en,Visual,Perceived,,Desolate,HumanVerified,A+B+C,BORDERLINE: Birds are explicitly absent.
+jiangxue_zh_L2_jing,jiangxue_zh,jiangxue_zh_L2,jing,万径,zh,Visual,Perceived,,Desolate,HumanVerified,A+B+C,
+jiangxue_en_L2_jing,jiangxue_en,jiangxue_en_L2,jing,A thousand paths,en,Visual,Perceived,,Desolate,HumanVerified,A+B+C,
+jiangxue_zh_L2_renzong,jiangxue_zh,jiangxue_zh_L2,renzong,人踪,zh,Visual,Perceived,,Desolate,HumanVerified,A+B+C,BORDERLINE: Human traces are explicitly absent from the scene.
+jiangxue_en_L2_renzong,jiangxue_en,jiangxue_en_L2,renzong,footprint,en,Visual,Perceived,,Desolate,HumanVerified,A+B+C,BORDERLINE: Human traces are explicitly absent.
+jiangxue_zh_L3_zhou,jiangxue_zh,jiangxue_zh_L3,zhou,孤舟,zh,Visual,Perceived,,Lonely,HumanVerified,A+B+C,
+jiangxue_en_L3_zhou,jiangxue_en,jiangxue_en_L3,zhou,A little boat,en,Visual,Perceived,,Lonely,HumanVerified,A+B+C,
+jiangxue_zh_L3_weng,jiangxue_zh,jiangxue_zh_L3,weng,蓑笠翁,zh,Visual,Perceived,,Lonely,HumanVerified,A+B+C,SYMBOL: the recluse fisherman
+jiangxue_en_L4_weng,jiangxue_en,jiangxue_en_L4,weng,An old man fishing,en,Visual,Perceived,,Lonely,HumanVerified,A+B+C,The human figure is shifted from L3 to L4.
+jiangxue_zh_L4_jiang,jiangxue_zh,jiangxue_zh_L4,jiang,寒江,zh,Visual,Perceived,,Desolate,HumanVerified,A+B+C,Coldness also suggests tactile perception.
+jiangxue_en_L4_jiang,jiangxue_en,jiangxue_en_L4,jiang,cold river,en,Visual,Perceived,,Desolate,HumanVerified,A+B+C,Coldness also suggests tactile perception.
+jiangxue_zh_L4_xue,jiangxue_zh,jiangxue_zh_L4,xue,雪,zh,Visual,Perceived,,Desolate,HumanVerified,A+B+C,
+jiangxue_en_L4_xue,jiangxue_en,jiangxue_en_L4,xue,snow,en,Visual,Perceived,,Desolate,HumanVerified,A+B+C,
+huanghelousong_zh_L1_guren,huanghelousong_zh,huanghelousong_zh_L1,guren,故人,zh,Visual,Perceived,,,HumanVerified,A+B+C,BORDERLINE: The friend may function primarily as a narrative participant.
+huanghelousong_en_L1_guren,huanghelousong_en,huanghelousong_en_L1,guren,old friend,en,Visual,Perceived,,Lonely,HumanVerified,A+B+C,BORDERLINE: The friend is a narrative participant.
+huanghelousong_zh_L1_huanghelou,huanghelousong_zh,huanghelousong_zh_L1,huanghelou,黄鹤楼,zh,Visual,Perceived,,,HumanVerified,A+B+C,BORDERLINE: place name tied to a legend
+huanghelousong_en_L1_huanghelou,huanghelousong_en,huanghelousong_en_L1,huanghelou,Yellow Crane Terrace,en,Visual,Perceived,,Grieving,HumanVerified,A+B+C,
+huanghelousong_zh_L2_yanhua,huanghelousong_zh,huanghelousong_zh_L2,yanhua,烟花,zh,Visual,Perceived,,Joyful,HumanVerified,A+B+C,BORDERLINE: Mist and blossoms are treated as a composite spring image.
+huanghelousong_en_L2_yanhua,huanghelousong_en,huanghelousong_en_L2,yanhua,misty month of flowers,en,Visual,Perceived,,Joyful,HumanVerified,A+B+C,BORDERLINE: The composite spring image is expanded into a descriptive phrase.
+huanghelousong_zh_L2_yangzhou,huanghelousong_zh,huanghelousong_zh_L2,yangzhou,扬州,zh,,Imagined,,Joyful,HumanVerified,A+B+C,BORDERLINE: The place functions as a destination rather than a directly perceived image.
+huanghelousong_en_L2_yangzhou,huanghelousong_en,huanghelousong_en_L2,yangzhou,Yangzhou,en,,Imagined,,,HumanVerified,A+B+C,BORDERLINE: The place functions as a destination.
+huanghelousong_zh_L3_fan,huanghelousong_zh,huanghelousong_zh_L3,fan,孤帆远影,zh,Visual,Perceived,,Grieving,HumanVerified,A+B+C,BORDERLINE: the sail and its shadow as one image
+huanghelousong_en_L3_fan,huanghelousong_en,huanghelousong_en_L3,fan,"Your sail, a single shadow",en,Visual,Perceived,,Grieving,HumanVerified,A+B+C,
+huanghelousong_zh_L3_tian,huanghelousong_zh,huanghelousong_zh_L3,tian,碧空,zh,Visual,Perceived,,Grieving,HumanVerified,A+B+C,
+huanghelousong_en_L3_tian,huanghelousong_en,huanghelousong_en_L3,tian,blue sky,en,Visual,Perceived,,Grieving,HumanVerified,A+B+C,
+huanghelousong_zh_L4_changjiang,huanghelousong_zh,huanghelousong_zh_L4,changjiang,长江,zh,Visual,Perceived,,Grieving,HumanVerified,A+B+C,
+huanghelousong_en_L4_changjiang,huanghelousong_en,huanghelousong_en_L4,changjiang,the river,en,Visual,Perceived,,Grieving,HumanVerified,A+B+C,The proper geographical name is replaced by a generic river reference.
+huanghelousong_zh_L4_tianji,huanghelousong_zh,huanghelousong_zh_L4,tianji,天际,zh,Visual,Perceived,,Grieving,HumanVerified,A+B+C,BORDERLINE: The horizon may function as a spatial boundary rather than an independent image.
+huanghelousong_en_L4_tianji,huanghelousong_en,huanghelousong_en_L4,tianji,heaven,en,Visual,Perceived,,Lonely,HumanVerified,A+B+C,BORDERLINE: The spatial boundary is rendered through heaven.
+chan_zh_L2_sheng,chan_zh,chan_zh_L2,sheng,声,zh,Auditory,Perceived,,Grieving,HumanVerified,A+B+C,
+chan_en_L2_sheng,chan_en,chan_en_L2,sheng,sung,en,Auditory,Perceived,,Grieving,HumanVerified,A+B+C,
+chan_en_L3_huxi,chan_en,chan_en_L3,huxi,broken indrawn breath,en,Bodily,Perceived,,Grieving,HumanVerified,A+B+C,ADDED; BORDERLINE: The fading sound is rendered through a bodily image.
+chan_zh_L4_shu_tree,chan_zh,chan_zh_L4,shu_tree,一树,zh,Visual,Perceived,,Desolate,HumanVerified,A+B+C,
+chan_en_L4_shu_tree,chan_en,chan_en_L4,shu_tree,green indifferent trees,en,Visual,Perceived,,Desolate,HumanVerified,A+B+C,
+chan_zh_L5_geng,chan_zh,chan_zh_L5,geng,梗,zh,Visual,Perceived,,Lonely,HumanVerified,A+B+C,"BORDERLINE: The drifting stalk metaphorically represents an unsettled life.; SYMBOL: an unsettled, drifting life (萍梗)"
+chan_en_L5_geng,chan_en,chan_en_L5,geng,driftwood,en,Visual,Perceived,,Lonely,HumanVerified,A+B+C,BORDERLINE: The plant stalk is rendered as driftwood.
+chan_zh_L6_guyuan,chan_zh,chan_zh_L6,guyuan,故园,zh,Visual,Remembered,,Nostalgic,HumanVerified,A+B+C,BORDERLINE: a place only thought of
+chan_en_L6_guyuan,chan_en,chan_en_L6,guyuan,my garden,en,Visual,Remembered,,Nostalgic,HumanVerified,A+B+C,
+chan_zh_L6_wu_weeds,chan_zh,chan_zh_L6,wu_weeds,芜,zh,Visual,Imagined,,Desolate,HumanVerified,A+B+C,
+chan_en_L6_wu_weeds,chan_en,chan_en_L6,wu_weeds,weeds,en,Visual,Imagined,,Desolate,HumanVerified,A+B+C,
+chan_zh_L7_jun_cicada,chan_zh,chan_zh_L7,jun_cicada,君,zh,,Perceived,,Grieving,HumanVerified,A+B+C,BORDERLINE: The pronoun refers to the cicada; SYMBOL: integrity.
+chan_en_L7_jun_cicada,chan_en,chan_en_L7,jun_cicada,you,en,,Perceived,,Grieving,HumanVerified,A+B+C,BORDERLINE: The pronoun refers to the cicada.
+yeyujibei_zh_L1_jun_addressee,yeyujibei_zh,yeyujibei_zh_L1,jun_addressee,君,zh,,Remembered,,Lonely,HumanVerified,A+B+C,BORDERLINE: The absent addressee is not directly perceived.
+yeyujibei_en_L1_jun_addressee,yeyujibei_en,yeyujibei_en_L1,jun_addressee,You,en,,Perceived,,Lonely,HumanVerified,A+B+C,BORDERLINE: The absent addressee is not directly perceived.
+yeyujibei_zh_L2_yeyu,yeyujibei_zh,yeyujibei_zh_L2,yeyu,巴山夜雨,zh,Auditory,Perceived,,Lonely,HumanVerified,A+B+C,
+yeyujibei_en_L2_yeyu,yeyujibei_en,yeyujibei_en_L2,yeyu,the rain,en,Visual,Imagined,,Lonely,HumanVerified,A+B+C,
+yeyujibei_zh_L2_chi,yeyujibei_zh,yeyujibei_zh_L2,chi,秋池,zh,Visual,Perceived,,Lonely,HumanVerified,A+B+C,
+yeyujibei_en_L2_chi,yeyujibei_en,yeyujibei_en_L2,chi,autumn pools,en,Visual,Imagined,,Lonely,HumanVerified,A+B+C,
+yeyujibei_zh_L3_zhu_candle,yeyujibei_zh,yeyujibei_zh_L3,zhu_candle,西窗烛,zh,Visual,Imagined,,Nostalgic,HumanVerified,A+B+C,
+yeyujibei_en_L3_zhu_candle,yeyujibei_en,yeyujibei_en_L3,zhu_candle,wicks,en,Visual,Imagined,,Nostalgic,HumanVerified,A+B+C,The candle is represented through its wick.
+yeyujibei_zh_L4_yeyu,yeyujibei_zh,yeyujibei_zh_L4,yeyu,巴山夜雨,zh,,Imagined,,Nostalgic,HumanVerified,A+B+C,PRESENCE?: Remembered; The present rain becomes the subject of a future recollection.
+yeyujibei_en_L4_yeyu,yeyujibei_en,yeyujibei_en_L4,yeyu,the rain,en,Auditory,Imagined,,Nostalgic,HumanVerified,A+B+C,Rain becomes part of an anticipated reunion scene.
+yeyujibei_en_L4_sheng,yeyujibei_en,yeyujibei_en_L4,sheng,your voice,en,Auditory,Imagined,,Nostalgic,HumanVerified,A+B+C,ADDED; BORDERLINE: The source expresses speaking while the translation introduces an explicit auditory image.
+yongliu_zh_L1_biyu,yongliu_zh,yongliu_zh_L1,biyu,碧玉,zh,Visual,Perceived,,Joyful,HumanVerified,A+B+C,BORDERLINE: Jade functions as a metaphorical image.
+yongliu_en_L1_biyu,yongliu_en,yongliu_en_L1,biyu,green of jades,en,Visual,Perceived,,Joyful,HumanVerified,A+B+C,BORDERLINE: Jade functions as a metaphorical image.
+yongliu_zh_L1_shu_tree,yongliu_zh,yongliu_zh_L1,shu_tree,一树,zh,Visual,Perceived,,Joyful,HumanVerified,A+B+C,
+yongliu_en_L1_shu_tree,yongliu_en,yongliu_en_L1,shu_tree,willow,en,Visual,Perceived,,Joyful,HumanVerified,A+B+C,
+yongliu_zh_L2_sitao,yongliu_zh,yongliu_zh_L2,sitao,绿丝绦,zh,Visual,Perceived,,Joyful,HumanVerified,A+B+C,BORDERLINE: Silk ribbons metaphorically represent willow branches.
+yongliu_en_L2_sitao,yongliu_en,yongliu_en_L2,sitao,silken braids,en,Visual,Perceived,,Joyful,HumanVerified,A+B+C,BORDERLINE: Silk ribbons are rendered as silken braids.
+yongliu_zh_L2_tiao,yongliu_zh,yongliu_zh_L2,tiao,万条,zh,Visual,Perceived,,Joyful,HumanVerified,A+B+C,
+yongliu_en_L2_tiao,yongliu_en,yongliu_en_L2,tiao,Myriads of twigs,en,Visual,Perceived,,Joyful,HumanVerified,A+B+C,
+yongliu_zh_L3_ye,yongliu_zh,yongliu_zh_L3,ye,细叶,zh,Visual,Perceived,,Joyful,HumanVerified,A+B+C,
+yongliu_en_L3_ye,yongliu_en,yongliu_en_L3,ye,leaves so fine,en,Visual,Perceived,,Joyful,HumanVerified,A+B+C,
+yongliu_en_L3_caifeng,yongliu_en,yongliu_en_L3,caifeng,tailor,en,,Imagined,,Joyful,HumanVerified,A+B+C,ADDED; BORDERLINE: The implicit agent of cutting is made explicit.
+yongliu_zh_L4_chunfeng,yongliu_zh,yongliu_zh_L4,chunfeng,春风,zh,Tactile,Perceived,,Joyful,HumanVerified,A+B+C,
+yongliu_en_L4_chunfeng,yongliu_en,yongliu_en_L4,chunfeng,vernal winds,en,Tactile,Perceived,,Joyful,HumanVerified,A+B+C,
+yongliu_zh_L4_jiandao,yongliu_zh,yongliu_zh_L4,jiandao,剪刀,zh,Visual,Perceived,,,HumanVerified,A+B+C,BORDERLINE: Scissors function as the vehicle of an explicit simile.
+yongliu_en_L4_jiandao,yongliu_en,yongliu_en_L4,jiandao,scissors’ blades,en,Visual,Perceived,,,HumanVerified,A+B+C,BORDERLINE: The scissors are represented through their blades.
+guohuaqinggong_zh_L1_changan,guohuaqinggong_zh,guohuaqinggong_zh_L1,changan,长安,zh,Visual,Perceived,,,HumanVerified,A+B+C,BORDERLINE: The geographical name may function primarily as a spatial reference.
+guohuaqinggong_zh_L1_xiu,guohuaqinggong_zh,guohuaqinggong_zh_L1,xiu,绣,zh,Visual,Perceived,,,HumanVerified,A+B+C,BORDERLINE: Brocade metaphorically represents the splendid landscape.
+guohuaqinggong_en_L1_xiu,guohuaqinggong_en,guohuaqinggong_en_L1,xiu,brocade in piles,en,Visual,Perceived,,,HumanVerified,A+B+C,
+guohuaqinggong_en_L1_shan,guohuaqinggong_en,guohuaqinggong_en_L1,shan,hill,en,Visual,Perceived,,,HumanVerified,A+B+C,BORDERLINE: The mountain landscape is explicitly expressed in L1.
+guohuaqinggong_zh_L2_shanding,guohuaqinggong_zh,guohuaqinggong_zh_L2,shanding,山顶,zh,Visual,Perceived,,,HumanVerified,A+B+C,
+guohuaqinggong_en_L2_shanding,guohuaqinggong_en,guohuaqinggong_en_L2,shanding,hilltops,en,Visual,Perceived,,,HumanVerified,A+B+C,
+guohuaqinggong_zh_L2_qianmen,guohuaqinggong_zh,guohuaqinggong_zh_L2,qianmen,千门,zh,Visual,Imagined,,,HumanVerified,A+B+C,
+guohuaqinggong_en_L2_qianmen,guohuaqinggong_en,guohuaqinggong_en_L2,qianmen,palace doors,en,Visual,Imagined,,,HumanVerified,A+B+C,
+guohuaqinggong_zh_L3_qi,guohuaqinggong_zh,guohuaqinggong_zh_L3,qi,一骑,zh,Visual,Imagined,,,HumanVerified,A+B+C,BORDERLINE: The mounted rider is treated as a single composite image.
+guohuaqinggong_en_L3_qi,guohuaqinggong_en,guohuaqinggong_en_L3,qi,A steed,en,Visual,Imagined,,,HumanVerified,A+B+C,BORDERLINE: The mounted rider is rendered through the horse alone.
+guohuaqinggong_zh_L3_chen,guohuaqinggong_zh,guohuaqinggong_zh_L3,chen,红尘,zh,Visual,Imagined,,,HumanVerified,A+B+C,The dust is raised by the approaching horse.
+guohuaqinggong_en_L3_chen,guohuaqinggong_en,guohuaqinggong_en_L3,chen,red dust,en,Visual,Imagined,,,HumanVerified,A+B+C,
+guohuaqinggong_zh_L3_feizi,guohuaqinggong_zh,guohuaqinggong_zh_L3,feizi,妃子,zh,Visual,Imagined,,,HumanVerified,A+B+C,The joyful expression belongs to the depicted figure rather than necessarily to the poetic speaker.
+guohuaqinggong_en_L3_feizi,guohuaqinggong_en,guohuaqinggong_en_L3,feizi,fair mistress,en,Visual,Imagined,,,HumanVerified,A+B+C,
+guohuaqinggong_zh_L4_lizhi,guohuaqinggong_zh,guohuaqinggong_zh_L4,lizhi,荔枝,zh,Visual,Imagined,,,HumanVerified,A+B+C,
+guohuaqinggong_en_L4_lizhi,guohuaqinggong_en,guohuaqinggong_en_L4,lizhi,fruit,en,Visual,Imagined,,,HumanVerified,A+B+C,The specific fruit is replaced by a generic expression.
+guohuaqinggong_en_L4_ma,guohuaqinggong_en,guohuaqinggong_en_L4,ma,steeds,en,Visual,Imagined,,Grieving,HumanVerified,A+B+C,ADDED; The horses and their deaths are explicitly introduced in L4.
+qiuxi_zh_L1_zhu_candle,qiuxi_zh,qiuxi_zh_L1,zhu_candle,银烛,zh,Visual,Perceived,,Lonely,HumanVerified,A+B+C,
+qiuxi_en_L1_zhu_candle,qiuxi_en,qiuxi_en_L1,zhu_candle,candle-light,en,Visual,Perceived,,Lonely,HumanVerified,A+B+C,The candle is represented through its light.
+qiuxi_zh_L1_qiuguang,qiuxi_zh,qiuxi_zh_L1,qiuguang,秋光,zh,Visual,Perceived,,Lonely,HumanVerified,A+B+C,
+qiuxi_zh_L1_huaping,qiuxi_zh,qiuxi_zh_L1,huaping,画屏,zh,Visual,Perceived,,Lonely,HumanVerified,A+B+C,
+qiuxi_en_L1_huaping,qiuxi_en,qiuxi_en_L1,huaping,chill bright screen,en,Visual,Perceived,,Lonely,HumanVerified,A+B+C,
+qiuxi_zh_L2_shan_fan,qiuxi_zh,qiuxi_zh_L2,shan_fan,轻罗小扇,zh,Visual,Perceived,,Lonely,HumanVerified,A+B+C,SYMBOL: abandonment and loss of imperial favour.
+qiuxi_en_L2_shan_fan,qiuxi_en,qiuxi_en_L2,shan_fan,little silk fan,en,Visual,Perceived,,Lonely,HumanVerified,A+B+C,
+qiuxi_zh_L2_ying,qiuxi_zh,qiuxi_zh_L2,ying,流萤,zh,Visual,Perceived,,Lonely,HumanVerified,A+B+C,
+qiuxi_en_L2_ying,qiuxi_en,qiuxi_en_L2,ying,fireflies,en,Visual,Perceived,,,HumanVerified,A+B+C,
+qiuxi_zh_L3_jie_step,qiuxi_zh,qiuxi_zh_L3,jie_step,天阶,zh,Visual,Perceived,,Desolate,HumanVerified,A+B+C,
+qiuxi_en_L3_jie_step,qiuxi_en,qiuxi_en_L3,jie_step,staircase,en,Visual,Perceived,,Desolate,HumanVerified,A+B+C,
+qiuxi_zh_L3_yese,qiuxi_zh,qiuxi_zh_L3,yese,夜色,zh,Visual,Perceived,,Desolate,HumanVerified,A+B+C,The visual image is associated with a sensation of coldness.
+qiuxi_en_L3_yese,qiuxi_en,qiuxi_en_L3,yese,the moon,en,Visual,Perceived,,Desolate,HumanVerified,A+B+C,
+qiuxi_zh_L3_shui,qiuxi_zh,qiuxi_zh_L3,shui,水,zh,Tactile,Perceived,,Desolate,HumanVerified,A+B+C,BORDERLINE: Water functions as the vehicle of a simile and evokes coolness.
+qiuxi_zh_L4_qianniu,qiuxi_zh,qiuxi_zh_L4,qianniu,牵牛,zh,Visual,Perceived,,Lonely,HumanVerified,A+B+C,SYMBOL: separated lovers
+qiuxi_en_L4_qianniu,qiuxi_en,qiuxi_en_L4,qianniu,two stars parted,en,Visual,Perceived,,Lonely,HumanVerified,A+B+C,
+qiuxi_zh_L4_zhinv,qiuxi_zh,qiuxi_zh_L4,zhinv,织女,zh,Visual,Perceived,,Lonely,HumanVerified,A+B+C,SYMBOL: separated lovers
+qiuxi_en_L4_zhinv,qiuxi_en,qiuxi_en_L4,zhinv,two stars parted,en,Visual,Perceived,,Lonely,HumanVerified,A+B+C,
+qiuxi_en_L4_tianhe,qiuxi_en,qiuxi_en_L4,tianhe,River of Heaven,en,Visual,Perceived,,Lonely,HumanVerified,A+B+C,ADDED; BORDERLINE: The celestial river makes the separation of the two stars explicit.; SYMBOL: separated lovers
+zaofabaidicheng_zh_L1_baidi,zaofabaidicheng_zh,zaofabaidicheng_zh_L1,baidi,白帝,zh,Visual,Perceived,,Joyful,HumanVerified,A+B+C,BORDERLINE: The geographical name also functions as a spatial reference.
+zaofabaidicheng_en_L1_baidi,zaofabaidicheng_en,zaofabaidicheng_en_L1,baidi,Baidi,en,Visual,Perceived,,Joyful,HumanVerified,A+B+C,
+zaofabaidicheng_zh_L1_yun,zaofabaidicheng_zh,zaofabaidicheng_zh_L1,yun,彩云,zh,Visual,Perceived,,Joyful,HumanVerified,A+B+C,
+zaofabaidicheng_en_L1_yun,zaofabaidicheng_en,zaofabaidicheng_en_L1,yun,clouds aglow,en,Visual,Perceived,,Joyful,HumanVerified,A+B+C,
+zaofabaidicheng_zh_L2_jiangling,zaofabaidicheng_zh,zaofabaidicheng_zh_L2,jiangling,江陵,zh,,Imagined,,Joyful,HumanVerified,A+B+C,BORDERLINE: The geographical name identifies the destination rather than a directly perceived scene.
+zaofabaidicheng_en_L2_jiangling,zaofabaidicheng_en,zaofabaidicheng_en_L2,jiangling,Jiangling,en,,Imagined,,Joyful,HumanVerified,A+B+C,BORDERLINE: The geographical name identifies the destination.
+zaofabaidicheng_zh_L3_yuansheng,zaofabaidicheng_zh,zaofabaidicheng_zh_L3,yuansheng,猿声,zh,Auditory,Perceived,,Joyful,HumanVerified,A+B+C,
+zaofabaidicheng_en_L3_yuansheng,zaofabaidicheng_en,zaofabaidicheng_en_L3,yuansheng,endless cries of monkeys,en,Auditory,Perceived,,Joyful,HumanVerified,A+B+C,
+zaofabaidicheng_zh_L4_zhou,zaofabaidicheng_zh,zaofabaidicheng_zh_L4,zhou,轻舟,zh,Visual,Perceived,,Joyful,HumanVerified,A+B+C,
+zaofabaidicheng_en_L4_zhou,zaofabaidicheng_en,zaofabaidicheng_en_L4,zhou,skiffed,en,,Perceived,,Joyful,HumanVerified,A+B+C,BORDERLINE: The boat image is implicitly conveyed through a verb of movement.
+zaofabaidicheng_zh_L4_shan,zaofabaidicheng_zh,zaofabaidicheng_zh_L4,shan,万重山,zh,Visual,Perceived,,Joyful,HumanVerified,A+B+C,
+zaofabaidicheng_en_L4_shan,zaofabaidicheng_en,zaofabaidicheng_en_L4,shan,myriads of mountains,en,Visual,Perceived,,Joyful,HumanVerified,A+B+C,
+jingyesi_zh_L1_chuang,jingyesi_zh,jingyesi_zh_L1,chuang,床,zh,Visual,Perceived,,,HumanVerified,ALL,no feeling carried: setting object
+jingyesi_zh_L1_yue,jingyesi_zh,jingyesi_zh_L1,yue,明月,zh,Visual,Perceived,,Serene,HumanVerified,ALL,"光 is part of the compound 明月光, not a separate image"
+jingyesi_zh_L2_shuang,jingyesi_zh,jingyesi_zh_L2,shuang,霜,zh,Visual,Perceived,,Puzzled,HumanVerified,ALL,metaphor (疑是); cold is implied but Visual is dominant
+jingyesi_zh_L3_yue,jingyesi_zh,jingyesi_zh_L3,yue,明月,zh,Visual,Perceived,,Nostalgic,HumanVerified,ALL,prepares the turn in L4; alt Lonely
+jingyesi_zh_L4_guxiang,jingyesi_zh,jingyesi_zh_L4,guxiang,故乡,zh,,Remembered,,Nostalgic,HumanVerified,ALL,"BORDERLINE: place name that is thought of, not pictured"
+jingyesi_en_L1_chuang,jingyesi_en,jingyesi_en_L1,chuang,bed,en,Visual,Perceived,,,HumanVerified,ALL,
+jingyesi_en_L1_yue,jingyesi_en,jingyesi_en_L1,yue,gleam,en,Visual,Perceived,,,HumanVerified,ALL,"exclamation of wonder, no clear tone"
+jingyesi_en_L2_shuang,jingyesi_en,jingyesi_en_L2,shuang,frost,en,Visual,Perceived,,Puzzled,HumanVerified,ALL,
+jingyesi_en_L3_yue,jingyesi_en,jingyesi_en_L3,yue,moonlight,en,Visual,Perceived,,Nostalgic,HumanVerified,ALL,taken from the L4 neighbour; low confidence
+jingyesi_en_L4_guxiang,jingyesi_en,jingyesi_en_L4,guxiang,home,en,,Remembered,,Nostalgic,HumanVerified,ALL,
+shangshanzaoxing_zh_L1_zhengduo,shangshanzaoxing_zh,shangshanzaoxing_zh_L1,zhengduo,征铎,zh,Auditory,Perceived,,Lonely,HumanVerified,ALL,the bells ring as he sets out; alt tone Anxious
+shangshanzaoxing_zh_L2_ke,shangshanzaoxing_zh,shangshanzaoxing_zh_L2,ke,客,zh,Visual,Perceived,,Lonely,HumanVerified,ALL,BORDERLINE: the poet himself (S3 counts persons)
+shangshanzaoxing_zh_L2_guxiang,shangshanzaoxing_zh,shangshanzaoxing_zh_L2,guxiang,故乡,zh,,Remembered,,Nostalgic,HumanVerified,ALL,"BORDERLINE: place name thought of; 悲 is a feeling, not an image"
+shangshanzaoxing_zh_L3_jisheng,shangshanzaoxing_zh,shangshanzaoxing_zh_L3,jisheng,鸡声,zh,Auditory,Perceived,,Lonely,HumanVerified,ALL,
+shangshanzaoxing_zh_L3_maodian,shangshanzaoxing_zh,shangshanzaoxing_zh_L3,maodian,茅店,zh,Visual,Perceived,,Desolate,HumanVerified,ALL,alt Lonely
+shangshanzaoxing_zh_L3_yue,shangshanzaoxing_zh,shangshanzaoxing_zh_L3,yue,月,zh,Visual,Perceived,,Lonely,HumanVerified,ALL,
+shangshanzaoxing_zh_L4_renji,shangshanzaoxing_zh,shangshanzaoxing_zh_L4,renji,人迹,zh,Visual,Perceived,,Lonely,HumanVerified,ALL,
+shangshanzaoxing_zh_L4_banqiao,shangshanzaoxing_zh,shangshanzaoxing_zh_L4,banqiao,板桥,zh,Visual,Perceived,,Desolate,HumanVerified,ALL,
+shangshanzaoxing_zh_L4_shuang,shangshanzaoxing_zh,shangshanzaoxing_zh_L4,shuang,霜,zh,Visual,Perceived,,Desolate,HumanVerified,ALL,
+shangshanzaoxing_zh_L5_huye,shangshanzaoxing_zh,shangshanzaoxing_zh_L5,huye,槲叶,zh,Visual,Perceived,,Desolate,HumanVerified,ALL,
+shangshanzaoxing_zh_L5_shanlu,shangshanzaoxing_zh,shangshanzaoxing_zh_L5,shanlu,山路,zh,Visual,Perceived,,Lonely,HumanVerified,ALL,low confidence
+shangshanzaoxing_zh_L6_zhihua,shangshanzaoxing_zh,shangshanzaoxing_zh_L6,zhihua,枳花,zh,Visual,Perceived,,Joyful,HumanVerified,ALL,brightness; alt Serene
+shangshanzaoxing_zh_L6_yiqiang,shangshanzaoxing_zh,shangshanzaoxing_zh_L6,yiqiang,驿墙,zh,Visual,Perceived,,,HumanVerified,ALL,no feeling carried: setting object
+shangshanzaoxing_zh_L7_duling,shangshanzaoxing_zh,shangshanzaoxing_zh_L7,duling,杜陵,zh,,Remembered,,Nostalgic,HumanVerified,ALL,"BORDERLINE: place name (and allusion), thought of"
+shangshanzaoxing_zh_L8_huitang,shangshanzaoxing_zh,shangshanzaoxing_zh_L8,huitang,回塘,zh,Visual,Imagined,,Serene,HumanVerified,ALL,
+shangshanzaoxing_en_L1_zhengduo,shangshanzaoxing_en,shangshanzaoxing_en_L1,zhengduo,journeying bells,en,Auditory,Perceived,,,HumanVerified,ALL,no tone cue on this line
+shangshanzaoxing_en_L2_ke,shangshanzaoxing_en,shangshanzaoxing_en_L2,ke,traveler,en,Visual,Perceived,,Grieving,HumanVerified,ALL,
+shangshanzaoxing_en_L2_guxiang,shangshanzaoxing_en,shangshanzaoxing_en_L2,guxiang,home,en,,Remembered,,Nostalgic,HumanVerified,ALL,alt Grieving
+shangshanzaoxing_en_L3_jisheng,shangshanzaoxing_en,shangshanzaoxing_en_L3,jisheng,Cocks crow,en,Auditory,Perceived,,,HumanVerified,ALL,"bare list, no tone cue"
+shangshanzaoxing_en_L3_maodian,shangshanzaoxing_en,shangshanzaoxing_en_L3,maodian,small inn,en,Visual,Perceived,,,HumanVerified,ALL,
+shangshanzaoxing_en_L3_yue,shangshanzaoxing_en,shangshanzaoxing_en_L3,yue,the moon,en,Visual,Perceived,,,HumanVerified,ALL,
+shangshanzaoxing_en_L4_renji,shangshanzaoxing_en,shangshanzaoxing_en_L4,renji,Footprints,en,Visual,Perceived,,,HumanVerified,ALL,"bare list, no tone cue"
+shangshanzaoxing_en_L4_banqiao,shangshanzaoxing_en,shangshanzaoxing_en_L4,banqiao,boards of bridge,en,Visual,Perceived,,,HumanVerified,ALL,
+shangshanzaoxing_en_L4_shuang,shangshanzaoxing_en,shangshanzaoxing_en_L4,shuang,the frost,en,Visual,Perceived,,,HumanVerified,ALL,
+shangshanzaoxing_en_L5_huye,shangshanzaoxing_en,shangshanzaoxing_en_L5,huye,Leaves of Mongolian oak,en,Visual,Perceived,,Desolate,HumanVerified,ALL,
+shangshanzaoxing_en_L5_shanlu,shangshanzaoxing_en,shangshanzaoxing_en_L5,shanlu,mountain paths,en,Visual,Perceived,,,HumanVerified,ALL,
+shangshanzaoxing_en_L6_zhihua,shangshanzaoxing_en,shangshanzaoxing_en_L6,zhihua,Citron flowers,en,Visual,Perceived,,Joyful,HumanVerified,ALL,"""brighten"""
+shangshanzaoxing_en_L6_yiqiang,shangshanzaoxing_en,shangshanzaoxing_en_L6,yiqiang,walls of the post,en,Visual,Perceived,,,HumanVerified,ALL,
+shangshanzaoxing_en_L7_duling,shangshanzaoxing_en,shangshanzaoxing_en_L7,duling,Duling Tomb,en,,Remembered,,,HumanVerified,ALL,no clear tone for the place
+shangshanzaoxing_en_L8_huitang,shangshanzaoxing_en,shangshanzaoxing_en_L8,huitang,the curving pool,en,Visual,Imagined,,Serene,HumanVerified,ALL,
+fengqiaoyebo_zh_L1_yue,fengqiaoyebo_zh,fengqiaoyebo_zh_L1,yue,月,zh,Visual,Perceived,,Desolate,HumanVerified,ALL,
+fengqiaoyebo_zh_L1_wu_crow,fengqiaoyebo_zh,fengqiaoyebo_zh_L1,wu_crow,乌啼,zh,Auditory,Perceived,,Desolate,HumanVerified,ALL,"sensory content is in the verb 啼, so it is in the surface form (open decision 2)"
+fengqiaoyebo_zh_L1_shuang,fengqiaoyebo_zh,fengqiaoyebo_zh_L1,shuang,霜,zh,Tactile,Perceived,,Desolate,HumanVerified,ALL,霜满天: cold felt in the air; alt Visual
+fengqiaoyebo_zh_L2_feng_maple,fengqiaoyebo_zh,fengqiaoyebo_zh_L2,feng_maple,江枫,zh,Visual,Perceived,,Desolate,HumanVerified,ALL,
+fengqiaoyebo_zh_L2_yuhuo,fengqiaoyebo_zh,fengqiaoyebo_zh_L2,yuhuo,渔火,zh,Visual,Perceived,,Lonely,HumanVerified,ALL,
+fengqiaoyebo_zh_L3_gusucheng,fengqiaoyebo_zh,fengqiaoyebo_zh_L3,gusucheng,姑苏城,zh,,Perceived,,,HumanVerified,ALL,BORDERLINE: place name; no tone
+fengqiaoyebo_zh_L3_hanshansi,fengqiaoyebo_zh,fengqiaoyebo_zh_L3,hanshansi,寒山寺,zh,Visual,Perceived,,Lonely,HumanVerified,ALL,BORDERLINE: place name of a temple that can be pictured; label is the whole name
+fengqiaoyebo_zh_L4_zhongsheng,fengqiaoyebo_zh,fengqiaoyebo_zh_L4,zhongsheng,钟声,zh,Auditory,Perceived,,Lonely,HumanVerified,ALL,
+fengqiaoyebo_zh_L4_kechuan,fengqiaoyebo_zh,fengqiaoyebo_zh_L4,kechuan,客船,zh,Visual,Perceived,,Lonely,HumanVerified,ALL,
+fengqiaoyebo_en_L1_yue,fengqiaoyebo_en,fengqiaoyebo_en_L1,yue,the moon,en,Visual,Perceived,,Lonely,HumanVerified,ALL,"""I watch"""
+fengqiaoyebo_en_L1_wu_crow,fengqiaoyebo_en,fengqiaoyebo_en_L1,wu_crow,a crow caws,en,Auditory,Perceived,,Desolate,HumanVerified,ALL,
+fengqiaoyebo_en_L1_shuang,fengqiaoyebo_en,fengqiaoyebo_en_L1,shuang,the frost,en,Visual,Perceived,,Desolate,HumanVerified,ALL,"no cold cue in the English, so Visual (alt Tactile): a possible modality shift"
+fengqiaoyebo_en_L2_feng_maple,fengqiaoyebo_en,fengqiaoyebo_en_L2,feng_maple,maple-trees,en,Visual,Perceived,,Desolate,HumanVerified,ALL,"""shadows"""
+fengqiaoyebo_en_L2_yuhuo,fengqiaoyebo_en,fengqiaoyebo_en_L2,yuhuo,his torch,en,Visual,Perceived,,,HumanVerified,ALL,
+fengqiaoyebo_en_L3_gusucheng,fengqiaoyebo_en,fengqiaoyebo_en_L3,gusucheng,Suzhou,en,,Perceived,,,HumanVerified,ALL,
+fengqiaoyebo_en_L3_hanshansi,fengqiaoyebo_en,fengqiaoyebo_en_L3,hanshansi,the temple on Cold Mountain,en,Visual,Perceived,,,HumanVerified,ALL,
+fengqiaoyebo_en_L4_zhongsheng,fengqiaoyebo_en,fengqiaoyebo_en_L4,zhongsheng,the midnight bell,en,Auditory,Perceived,,Lonely,HumanVerified,ALL,"""for me, here in my boat"""
+fengqiaoyebo_en_L4_kechuan,fengqiaoyebo_en,fengqiaoyebo_en_L4,kechuan,my boat,en,Visual,Perceived,,Lonely,HumanVerified,ALL,
+xiariannantingxinda_zh_L1_shanguang,xiariannantingxinda_zh,xiariannantingxinda_zh_L1,shanguang,山光,zh,Visual,Perceived,,Serene,HumanVerified,ALL,compound; label is the whole word
+xiariannantingxinda_zh_L2_yue,xiariannantingxinda_zh,xiariannantingxinda_zh_L2,yue,池月,zh,Visual,Perceived,,Serene,HumanVerified,ALL,
+xiariannantingxinda_zh_L3_fa,xiariannantingxinda_zh,xiariannantingxinda_zh_L3,fa,散发,zh,Bodily,Perceived,,Serene,HumanVerified,ALL,"BORDERLINE: bodily action, modality Bodily by S3; alt empty"
+xiariannantingxinda_zh_L3_xiliang,xiariannantingxinda_zh,xiariannantingxinda_zh_L3,xiliang,夕凉,zh,Tactile,Perceived,,Serene,HumanVerified,ALL,
+xiariannantingxinda_zh_L4_xuan,xiariannantingxinda_zh,xiariannantingxinda_zh_L4,xuan,轩,zh,Visual,Perceived,,Serene,HumanVerified,ALL,
+xiariannantingxinda_zh_L5_feng_wind,xiariannantingxinda_zh,xiariannantingxinda_zh_L5,feng_wind,荷风,zh,Tactile,Perceived,,Serene,HumanVerified,ALL,felt as coolness
+xiariannantingxinda_zh_L5_xiang_fragrance,xiariannantingxinda_zh,xiariannantingxinda_zh_L5,xiang_fragrance,香气,zh,Olfactory,Perceived,,Serene,HumanVerified,ALL,
+xiariannantingxinda_zh_L6_lu,xiariannantingxinda_zh,xiariannantingxinda_zh_L6,lu,竹露,zh,Visual,Perceived,,Serene,HumanVerified,ALL,
+xiariannantingxinda_zh_L6_xiang_sound,xiariannantingxinda_zh,xiariannantingxinda_zh_L6,xiang_sound,清响,zh,Auditory,Perceived,,Serene,HumanVerified,ALL,
+xiariannantingxinda_zh_L7_qin,xiariannantingxinda_zh,xiariannantingxinda_zh_L7,qin,鸣琴,zh,Auditory,Imagined,,Serene,HumanVerified,ALL,alt Visual (the object)
+xiariannantingxinda_zh_L9_guren,xiariannantingxinda_zh,xiariannantingxinda_zh_L9,guren,故人,zh,,Remembered,,Nostalgic,HumanVerified,ALL,"BORDERLINE: the absent friend, thought of"
+xiariannantingxinda_en_L1_shanguang,xiariannantingxinda_en,xiariannantingxinda_en_L1,shanguang,The mountain-light,en,Visual,Perceived,,,HumanVerified,ALL,"""suddenly fails"": no clear tone"
+xiariannantingxinda_en_L2_yue,xiariannantingxinda_en,xiariannantingxinda_en_L2,yue,the slow moon,en,Visual,Perceived,,Serene,HumanVerified,ALL,
+xiariannantingxinda_en_L3_fa,xiariannantingxinda_en,xiariannantingxinda_en_L3,fa,my hair,en,Bodily,Perceived,,Serene,HumanVerified,ALL,
+xiariannantingxinda_en_L3_xiliang,xiariannantingxinda_en,xiariannantingxinda_en_L3,xiliang,the evening coolness,en,Tactile,Perceived,,Serene,HumanVerified,ALL,
+xiariannantingxinda_en_L4_xuan,xiariannantingxinda_en,xiariannantingxinda_en_L4,xuan,my window,en,Visual,Perceived,,Serene,HumanVerified,ALL,"""in peace"""
+xiariannantingxinda_en_L5_feng_wind,xiariannantingxinda_en,xiariannantingxinda_en_L5,feng_wind,The wind,en,Tactile,Perceived,,Serene,HumanVerified,ALL,
+xiariannantingxinda_en_L5_xiang_fragrance,xiariannantingxinda_en,xiariannantingxinda_en_L5,xiang_fragrance,odours of lotuses,en,Olfactory,Perceived,,Serene,HumanVerified,ALL,
+xiariannantingxinda_en_L6_lu,xiariannantingxinda_en,xiariannantingxinda_en_L6,lu,dew,en,Visual,Perceived,,Serene,HumanVerified,ALL,
+xiariannantingxinda_en_L6_xiang_sound,xiariannantingxinda_en,xiariannantingxinda_en_L6,xiang_sound,a music,en,Auditory,Perceived,,Serene,HumanVerified,ALL,
+xiariannantingxinda_en_L7_qin,xiariannantingxinda_en,xiariannantingxinda_en_L7,qin,my lute,en,Auditory,Imagined,,,HumanVerified,ALL,
+xiariannantingxinda_en_L9_guren,xiariannantingxinda_en,xiariannantingxinda_en_L9,guren,old friend,en,,Remembered,,Nostalgic,HumanVerified,ALL,
+shangshanzaoxing_zh_L8_fu,shangshanzaoxing_zh,shangshanzaoxing_zh_L8,fu,凫,zh,Visual,Imagined,,Serene,HumanVerified,ALL,the scene inside the dream.
+shangshanzaoxing_zh_L8_yan,shangshanzaoxing_zh,shangshanzaoxing_zh_L8,yan,雁,zh,Visual,Imagined,,Serene,HumanVerified,ALL,the scene inside the dream.
+shangshanzaoxing_en_L8_fu,shangshanzaoxing_en,shangshanzaoxing_en_L8,fu,bobbing ducks,en,Visual,Imagined,,Serene,HumanVerified,ALL,
+fengqiaoyebo_en_L2_yingzi,fengqiaoyebo_en,fengqiaoyebo_en_L2,yingzi,the shadows,en,Visual,Perceived,,,HumanVerified,ALL,ADDED. BORDERLINE: depends on the maple trees
+fengqiaoyebo_en_L2_yufu,fengqiaoyebo_en,fengqiaoyebo_en_L2,yufu,a fisherman,en,Visual,Perceived,,,HumanVerified,ALL,ADDED. A noun with its own action (moves)

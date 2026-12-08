@@ -1,0 +1,22 @@
+# CQ A4: For a given concept (e.g. 月), which English words does the translation use across different poems?
+# Purpose: For every image, list the English wordings used for it and in how many poems each occurs. To look at one concept, add FILTER(?image = <the image>) or FILTER(?imageLabel = "moon").
+# KG pattern: Image <- realizesImage <- ImageRealization (English) ; ImageRendering -> targetRealization; inTranslation <- hasText <- Poem
+# Expected result: One row per image and English wording, with the number of poems and of renderings. Omitted images have no English wording and do not appear; Added images do.
+# Test data rows: 4
+
+PREFIX :     <https://imagery-trace.github.io/KRKE/imagery#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?imageLabel ?targetForm (COUNT(DISTINCT ?poem) AS ?poems) (COUNT(?rendering) AS ?renderings)
+WHERE {
+  ?rendering a :ImageRendering ;
+             :inTranslation ?translation ;
+             :targetRealization ?target .
+  ?poem :hasText ?translation .
+  ?target :realizesImage ?image ;
+          :surfaceForm ?targetForm .
+  ?image rdfs:label ?imageLabel .
+  FILTER(lang(?imageLabel) = "en")
+}
+GROUP BY ?imageLabel ?targetForm
+ORDER BY ?imageLabel DESC(?poems) ?targetForm

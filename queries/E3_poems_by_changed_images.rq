@@ -1,0 +1,23 @@
+# CQ E3: Which source poems have the highest number of non-Retained renderings?
+# Purpose: Rank the poems by how many image renderings are anything other than Retained (Omitted, Substituted, Added, Explicated, Generalized, Specified), next to the total number of renderings.
+# KG pattern: ImageRendering -> outcome, inTranslation <- hasText <- Poem (Added renderings have no source realization, so the poem is reached through the translation)
+# Expected result: One row per poem: renderings, non-Retained renderings, and the share of non-Retained ones.
+# Test data rows: 2
+
+PREFIX :     <https://imagery-trace.github.io/KRKE/imagery#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+SELECT ?poemLabel (COUNT(?rendering) AS ?renderings)
+       (SUM(IF(?outcome != :Retained, 1, 0)) AS ?changed)
+       (ROUND(100 * SUM(IF(?outcome != :Retained, 1, 0)) / COUNT(?rendering)) AS ?percentChanged)
+WHERE {
+  ?rendering a :ImageRendering ;
+             :outcome ?outcome ;
+             :inTranslation ?translation .
+  ?poem :hasText ?translation ;
+        rdfs:label ?poemLabel .
+  FILTER(lang(?poemLabel) = "en")
+}
+GROUP BY ?poemLabel
+ORDER BY DESC(?changed) DESC(?percentChanged) ?poemLabel

@@ -1,0 +1,22 @@
+# CQ A2: Which images are substituted by a different English image, and by what?
+# Purpose: List every source image whose English counterpart is a different concept of a similar level, with both wordings.
+# KG pattern: ImageRendering -> outcome Substituted; sourceRealization / targetRealization -> surfaceForm; realizesImage -> Image
+# Expected result: One row per Substituted rendering: the image, the source wording, the English wording.
+# Test data rows: 1
+
+PREFIX :     <https://imagery-trace.github.io/KRKE/imagery#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?imageLabel ?sourceForm ?targetForm
+WHERE {
+  ?rendering a :ImageRendering ;
+             :outcome :Substituted ;
+             :sourceRealization ?source ;
+             :targetRealization ?target .
+  ?source :realizesImage ?image ;
+          :surfaceForm ?sourceForm .
+  ?target :surfaceForm ?targetForm .
+  ?image rdfs:label ?imageLabel .
+  FILTER(lang(?imageLabel) = "en")
+}
+ORDER BY ?imageLabel ?sourceForm

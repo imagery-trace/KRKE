@@ -1,0 +1,26 @@
+# CQ C1: Which conventional or personal symbols lose their symbolic force in translation?
+# Purpose: List the renderings of symbolic images whose symbolism an English reader cannot recover from the aligned line. The facet is judged line by line, so one image can be lost in one line and kept in another.
+# KG pattern: ImageRendering -> symbolismLost true; sourceRealization -> realizesImage -> Image -> symbolism ConventionalSymbol or PersonalSymbol
+# Expected result: One row per rendering: the poem, the image, its symbolism type, the source wording and the outcome.
+# Test data rows: 2
+
+PREFIX :     <https://imagery-trace.github.io/KRKE/imagery#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?poemLabel ?imageLabel ?symbolism ?sourceForm ?outcome
+WHERE {
+  ?rendering a :ImageRendering ;
+             :symbolismLost true ;
+             :outcome ?outcome ;
+             :inTranslation ?translation ;
+             :sourceRealization ?source .
+  ?poem :hasText ?translation ;
+        rdfs:label ?poemLabel .
+  ?source :realizesImage ?image ;
+          :surfaceForm ?sourceForm .
+  ?image :symbolism ?symbolism ;
+         rdfs:label ?imageLabel .
+  FILTER(?symbolism IN (:ConventionalSymbol, :PersonalSymbol))
+  FILTER(lang(?poemLabel) = "en" && lang(?imageLabel) = "en")
+}
+ORDER BY ?poemLabel ?imageLabel ?sourceForm

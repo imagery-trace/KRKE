@@ -1,0 +1,27 @@
+# CQ C2: Which symbols are explained in the translation (note, gloss, added words)?
+# Purpose: List the renderings in which the translation adds words that state the symbolic meaning or the allusion, with both wordings.
+# KG pattern: ImageRendering -> symbolismExplained true; sourceRealization / targetRealization -> surfaceForm; Image -> symbolism
+# Expected result: One row per rendering: the poem, the image, the source wording and the English wording.
+# Test data rows: 1
+
+PREFIX :     <https://imagery-trace.github.io/KRKE/imagery#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?poemLabel ?imageLabel ?sourceForm ?targetForm
+WHERE {
+  ?rendering a :ImageRendering ;
+             :symbolismExplained true ;
+             :inTranslation ?translation ;
+             :sourceRealization ?source ;
+             :targetRealization ?target .
+  ?poem :hasText ?translation ;
+        rdfs:label ?poemLabel .
+  ?source :realizesImage ?image ;
+          :surfaceForm ?sourceForm .
+  ?target :surfaceForm ?targetForm .
+  ?image :symbolism ?symbolism ;
+         rdfs:label ?imageLabel .
+  FILTER(?symbolism IN (:ConventionalSymbol, :PersonalSymbol))
+  FILTER(lang(?poemLabel) = "en" && lang(?imageLabel) = "en")
+}
+ORDER BY ?poemLabel ?imageLabel

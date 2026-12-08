@@ -1,0 +1,592 @@
+@prefix :        <https://imagery-trace.github.io/KRKE/imagery#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix foaf:    <http://xmlns.com/foaf/0.1/> .
+
+# =====================================================================
+# Imagery in Tang poems and their English translations
+# Version 1.0. Namespace: GitHub Pages of the imagery-trace organization.
+# Theory sources (see docs/imagery-theory-synthesis.md):
+#   S1 Zhou et al. 2019; S2 Yuan Xingpei; S3 Sun Shaozhen 2015.
+# Schema labels are English only. Chinese appears in instance data
+# (line texts, surface forms, image labels), not in the schema.
+# =====================================================================
+
+<https://imagery-trace.github.io/KRKE/imagery> a owl:Ontology ;
+    rdfs:label "Imagery in Tang poems and English translations"@en ;
+    rdfs:comment "Models images (意象) as language-neutral concepts, their realizations in a source text and in translations, and what happens to each image in translation."@en ;
+    owl:versionInfo "1.0" ;
+    owl:versionIRI <https://imagery-trace.github.io/KRKE/imagery/1.0> ;
+    dcterms:source "S1 Zhou et al. 2019; S2 Yuan Xingpei; S3 Sun Shaozhen 2015" .
+
+# ---------------------------------------------------------------------
+# 1. Core classes: works, texts, lines
+# ---------------------------------------------------------------------
+
+:Poem a owl:Class ;
+    rdfs:label "Poem"@en ;
+    rdfs:comment "The poem as a work, independent of language. Its texts (the Chinese source and translations) hang off it."@en .
+
+:Text a owl:Class ;
+    rdfs:label "Text"@en ;
+    rdfs:comment "One expression of a poem: the Chinese source or a translation."@en .
+
+:SourceText a owl:Class ;
+    rdfs:subClassOf :Text ;
+    rdfs:label "Source text"@en .
+
+:Translation a owl:Class ;
+    rdfs:subClassOf :Text ;
+    rdfs:label "Translation"@en ;
+    rdfs:comment "Plays the role of the 'version' node in S1 (figure 2): one poem, several versions. The project uses one translation per poem, taken from cn-poetry.com; translators differ between poems. Record its web address with dcterms:source and its licence (CC BY-NC 4.0) with dcterms:license; credit the site when quoting."@en .
+
+:Line a owl:Class ;
+    rdfs:label "Line"@en .
+
+:Image a owl:Class ;
+    rdfs:label "Image"@en ;
+    rdfs:comment "A language-neutral image concept, e.g. the moon. Meaning in a particular text is recorded on its realizations, not here (S3). Link to Wikidata or WordNet with skos:exactMatch / skos:closeMatch."@en .
+
+# Provenance superclass for everything that is annotated by a person or tool.
+:Annotation a owl:Class ;
+    rdfs:label "Annotation"@en ;
+    rdfs:comment "Anything an annotator creates. Carries provenance (hybrid workflow: manual, LLM-drafted, human-verified)."@en .
+
+:ImageRealization a owl:Class ;
+    rdfs:subClassOf :Annotation ;
+    rdfs:label "Image realization"@en ;
+    rdfs:comment "A concrete expression of an Image in one line of one text (e.g. '明月' in line 1, or 'moonlight' in a translation line)."@en .
+
+:ImageRendering a owl:Class ;
+    rdfs:subClassOf :Annotation ;
+    rdfs:label "Image rendering"@en ;
+    rdfs:comment "What happens to one source image in one translation. Needed as a separate node because an omitted image has no target realization. An added image has no source realization."@en .
+
+:LineRendering a owl:Class ;
+    rdfs:subClassOf :Annotation ;
+    rdfs:label "Line rendering"@en ;
+    rdfs:comment "What happens to line-level features (juxtaposition, emotional turn, parallelism) when a source line or couplet is translated."@en .
+
+# People: reuse foaf:Person for poets, translators, annotators of record.
+foaf:Person rdfs:label "Person"@en .
+
+# ---------------------------------------------------------------------
+# 2. Controlled vocabularies (classes + named individuals)
+# ---------------------------------------------------------------------
+
+# 2.1 Referent category (S2 five types; Person added after S3)
+:ReferentCategory a owl:Class ; rdfs:label "Referent category"@en ;
+    rdfs:comment "Coarse index of what an image refers to. Not a statement about meaning (S3 criticizes classifying images by object)."@en .
+:Natural        a :ReferentCategory ; rdfs:label "natural"@en .
+:Social         a :ReferentCategory ; rdfs:label "social life"@en .
+:HumanBodyOrMind a :ReferentCategory ; rdfs:label "human body or mind"@en .
+:Artifact       a :ReferentCategory ; rdfs:label "artifact"@en .
+:Fictional      a :ReferentCategory ; rdfs:label "imagined"@en .
+:PersonFigure   a :ReferentCategory ; rdfs:label "person figure"@en ;
+    rdfs:comment "Added after S3: persons in the scene (渔翁, 伊人) are images but not objects."@en .
+
+# 2.2 Symbolism (S2: 象征义, conventional vs personal)
+:SymbolismType a owl:Class ; rdfs:label "Symbolism type"@en .
+:NoSymbolism  a :SymbolismType ; rdfs:label "none"@en .
+:ConventionalSymbol a :SymbolismType ; rdfs:label "conventional"@en .
+:PersonalSymbol a :SymbolismType ; rdfs:label "personal"@en .
+
+# 2.3 Sensory modality (S3)
+:SensoryModality a owl:Class ; rdfs:label "Sensory modality"@en .
+:Visual       a :SensoryModality ; rdfs:label "visual"@en .
+:Auditory     a :SensoryModality ; rdfs:label "auditory"@en .
+:Olfactory    a :SensoryModality ; rdfs:label "olfactory"@en .
+:Tactile      a :SensoryModality ; rdfs:label "tactile"@en .
+:Gustatory    a :SensoryModality ; rdfs:label "gustatory"@en .
+:Synesthetic  a :SensoryModality ; rdfs:label "synesthetic"@en .
+:Bodily       a :SensoryModality ; rdfs:label "bodily"@en .
+
+# 2.4 Presentation mode (S2)
+:PresentationMode a owl:Class ; rdfs:label "Presentation mode"@en .
+:Descriptive a :PresentationMode ; rdfs:label "descriptive (static)"@en .
+:Narrative   a :PresentationMode ; rdfs:label "narrative (dynamic)"@en .
+:Metaphoric  a :PresentationMode ; rdfs:label "metaphoric"@en .
+:Symbolic    a :PresentationMode ; rdfs:label "symbolic"@en .
+
+# 2.5 Tone (the nine values of codebook v0.3, all used in the final annotation)
+:Tone a owl:Class ; rdfs:label "Tone"@en ;
+    rdfs:comment "Affective colour of an image. The nine values are those of codebook v0.3, used for the final annotation of 20 poems."@en .
+:Lonely     a :Tone ; rdfs:label "lonely"@en .
+:Nostalgic  a :Tone ; rdfs:label "nostalgic"@en .
+:Desolate   a :Tone ; rdfs:label "desolate"@en .
+:Serene     a :Tone ; rdfs:label "serene"@en .
+:Lofty      a :Tone ; rdfs:label "lofty"@en .
+:Joyful     a :Tone ; rdfs:label "joyful"@en .
+:Anxious    a :Tone ; rdfs:label "anxious"@en .
+:Grieving   a :Tone ; rdfs:label "grieving"@en .
+:Puzzled    a :Tone ; rdfs:label "puzzled"@en ; rdfs:comment "Doubt, surprise, wondering what one sees. Added for the pilot (codebook v0.2)."@en .
+
+# 2.6 Line-level vocabularies (S2, S3)
+:ConnectionMode a owl:Class ; rdfs:label "Connection mode"@en .
+:Juxtaposed a :ConnectionMode ; rdfs:label "juxtaposed"@en .
+:Connected  a :ConnectionMode ; rdfs:label "connected"@en .
+
+:ConnectingDevice a owl:Class ; rdfs:label "Connecting device"@en .
+:Parallelism    a :ConnectingDevice ; rdfs:label "parallelism"@en .
+:Bi             a :ConnectingDevice ; rdfs:label "bi (analogy)"@en .
+:Xing           a :ConnectingDevice ; rdfs:label "xing (evocation)"@en .
+:Repetition     a :ConnectingDevice ; rdfs:label "repetition"@en .
+:EmotionalThread a :ConnectingDevice ; rdfs:label "emotional thread"@en .
+
+:ParadoxicalLogic a owl:Class ; rdfs:label "Paradoxical logic"@en ;
+    rdfs:comment "无理而妙 (S3): emotional logic overriding rational logic."@en .
+:NoParadox       a :ParadoxicalLogic ; rdfs:label "none"@en .
+:SpaceTimeStretch a :ParadoxicalLogic ; rdfs:label "space-time stretch"@en .
+:SenseReversal   a :ParadoxicalLogic ; rdfs:label "sense reversal"@en .
+:LogicViolation  a :ParadoxicalLogic ; rdfs:label "logic violation"@en .
+
+# 2.7 Rendering outcome (project's own derivation; to be tested on the pilot)
+:RenderingOutcome a owl:Class ; rdfs:label "Rendering outcome"@en ;
+    rdfs:comment "What happened to a source image in a translation. Derived by the project from the theory, not taken from the sources."@en .
+:Retained    a :RenderingOutcome ; rdfs:label "retained"@en .
+:Substituted a :RenderingOutcome ; rdfs:label "substituted"@en .
+:Omitted     a :RenderingOutcome ; rdfs:label "omitted"@en .
+:Added       a :RenderingOutcome ; rdfs:label "added"@en ;
+    rdfs:comment "Target image with no source counterpart. The ImageRendering then has no sourceRealization."@en .
+:Explicated  a :RenderingOutcome ; rdfs:label "explicated"@en ;
+    rdfs:comment "Image kept but glossed or made explicit."@en .
+:Generalized a :RenderingOutcome ; rdfs:label "generalized"@en .
+:Specified   a :RenderingOutcome ; rdfs:label "specified"@en .
+
+# 2.7b Presence (codebook 5.1): is the image in front of the speaker?
+:Presence a owl:Class ; rdfs:label "Presence"@en ;
+    rdfs:comment "Whether the image is in front of the speaker in this text: perceived in the scene, remembered while absent, or imagined (dream, wish, future, hypothesis). Judged on each realization, so a source and its translation may differ."@en .
+:Perceived  a :Presence ; rdfs:label "perceived"@en .
+:Remembered a :Presence ; rdfs:label "remembered"@en .
+:Imagined   a :Presence ; rdfs:label "imagined"@en .
+
+# 2.8 Annotation method
+:AnnotationMethod a owl:Class ; rdfs:label "Annotation method"@en .
+:Manual        a :AnnotationMethod ; rdfs:label "manual"@en .
+:LLMDrafted    a :AnnotationMethod ; rdfs:label "LLM-drafted"@en .
+:HumanVerified a :AnnotationMethod ; rdfs:label "human-verified"@en .
+
+# ---------------------------------------------------------------------
+# 3. Object properties: structure
+# ---------------------------------------------------------------------
+
+:hasText a owl:ObjectProperty ; rdfs:label "has text"@en ;
+    rdfs:domain :Poem ; rdfs:range :Text .
+:hasLine a owl:ObjectProperty ; rdfs:label "has line"@en ;
+    rdfs:domain :Text ; rdfs:range :Line .
+:author a owl:ObjectProperty ; rdfs:label "author"@en ;
+    rdfs:domain :Poem ; rdfs:range foaf:Person ;
+    rdfs:comment "Link to CBDB or Wikidata with owl:sameAs."@en .
+:translator a owl:ObjectProperty ; rdfs:label "translator"@en ;
+    rdfs:domain :Translation ; rdfs:range foaf:Person ;
+    rdfs:comment "Optional. Record it where the cn-poetry.com page names one (e.g. 'Poem translator: ...') or where it has been confirmed against the printed source; otherwise leave it out and do not guess. The basis is given as rdfs:comment on the Translation."@en .
+:translationOf a owl:ObjectProperty ; rdfs:label "translation of"@en ;
+    rdfs:domain :Translation ; rdfs:range :Poem .
+:derivedFrom a owl:ObjectProperty ; rdfs:label "derived from"@en ;
+    rdfs:subPropertyOf prov:wasDerivedFrom ;
+    rdfs:domain :Translation ; rdfs:range :Text ;
+    rdfs:comment "E.g. a translation based on another translation or on an intermediate version (S2: Pound via Fenollosa's notes)."@en .
+:alignsTo a owl:ObjectProperty ; rdfs:label "aligns to"@en ;
+    rdfs:domain :Line ; rdfs:range :Line ;
+    rdfs:comment "A translation line aligned to a source line. Many-to-many alignments are allowed."@en .
+
+# ---------------------------------------------------------------------
+# 4. Object properties: images and renderings
+# ---------------------------------------------------------------------
+
+:inLine a owl:ObjectProperty ; rdfs:label "in line"@en ;
+    rdfs:domain :ImageRealization ; rdfs:range :Line .
+:realizesImage a owl:ObjectProperty ; rdfs:label "realizes image"@en ;
+    rdfs:domain :ImageRealization ; rdfs:range :Image .
+
+:inTranslation a owl:ObjectProperty ; rdfs:label "in translation"@en ;
+    rdfs:domain [ a owl:Class ; owl:unionOf ( :ImageRendering :LineRendering ) ] ;
+    rdfs:range :Translation ;
+    rdfs:comment "Used on ImageRendering and LineRendering."@en .
+:sourceRealization a owl:ObjectProperty ; rdfs:label "source realization"@en ;
+    rdfs:domain :ImageRendering ; rdfs:range :ImageRealization .
+:targetRealization a owl:ObjectProperty ; rdfs:label "target realization"@en ;
+    rdfs:domain :ImageRendering ; rdfs:range :ImageRealization .
+:outcome a owl:ObjectProperty, owl:FunctionalProperty ; rdfs:label "outcome"@en ;
+    rdfs:domain :ImageRendering ; rdfs:range :RenderingOutcome .
+
+:sourceLine a owl:ObjectProperty ; rdfs:label "source line"@en ;
+    rdfs:domain :LineRendering ; rdfs:range :Line .
+:targetLine a owl:ObjectProperty ; rdfs:label "target line"@en ;
+    rdfs:domain :LineRendering ; rdfs:range :Line .
+
+# Image-concept properties
+:referentCategory a owl:ObjectProperty ; rdfs:label "referent category"@en ;
+    rdfs:domain :Image ; rdfs:range :ReferentCategory .
+:symbolism a owl:ObjectProperty ; rdfs:label "symbolism"@en ;
+    rdfs:domain :Image ; rdfs:range :SymbolismType .
+:conventionalConnotation a owl:ObjectProperty ; rdfs:label "conventional connotation"@en ;
+    rdfs:domain :Image ; rdfs:range :Tone ;
+    rdfs:comment "The traditional association of the image (S2, 情韵义). Compare with contextualTone to test the S2/S3 disagreement."@en .
+
+# Realization properties
+:sensoryModality a owl:ObjectProperty ; rdfs:label "sensory modality"@en ;
+    rdfs:domain :ImageRealization ; rdfs:range :SensoryModality .
+:presence a owl:ObjectProperty ; rdfs:label "presence"@en ;
+    rdfs:domain :ImageRealization ; rdfs:range :Presence .
+:presentationMode a owl:ObjectProperty ; rdfs:label "presentation mode"@en ;
+    rdfs:domain :ImageRealization ; rdfs:range :PresentationMode .
+:contextualTone a owl:ObjectProperty ; rdfs:label "contextual tone"@en ;
+    rdfs:domain :ImageRealization ; rdfs:range :Tone ;
+    rdfs:comment "The tone in this text, set by the annotator (S3)."@en .
+
+# Line properties
+:connectionMode a owl:ObjectProperty ; rdfs:label "connection mode"@en ;
+    rdfs:domain :Line ; rdfs:range :ConnectionMode .
+:connectingDevice a owl:ObjectProperty ; rdfs:label "connecting device"@en ;
+    rdfs:domain :Line ; rdfs:range :ConnectingDevice .
+:paradoxicalLogic a owl:ObjectProperty ; rdfs:label "paradoxical logic"@en ;
+    rdfs:domain :Line ; rdfs:range :ParadoxicalLogic .
+
+# Provenance
+:annotationMethod a owl:ObjectProperty ; rdfs:label "annotation method"@en ;
+    rdfs:domain :Annotation ; rdfs:range :AnnotationMethod .
+
+# ---------------------------------------------------------------------
+# 5. Datatype properties
+# ---------------------------------------------------------------------
+
+:lineNumber a owl:DatatypeProperty ; rdfs:label "line number"@en ;
+    rdfs:domain :Line ; rdfs:range xsd:integer .
+:text a owl:DatatypeProperty ; rdfs:label "text"@en ;
+    rdfs:domain :Line ; rdfs:range rdf:langString ;
+    rdfs:comment "Use a language tag: @zh for source, @en for translations."@en .
+:surfaceForm a owl:DatatypeProperty ; rdfs:label "surface form"@en ;
+    rdfs:domain :ImageRealization ; rdfs:range rdf:langString .
+:year a owl:DatatypeProperty ; rdfs:label "year"@en ;
+    rdfs:domain :Translation ; rdfs:range xsd:gYear ;
+    rdfs:comment "Optional. cn-poetry.com gives no year."@en .
+:allusionSource a owl:DatatypeProperty ; rdfs:label "allusion source"@en ;
+    rdfs:domain :Image ; rdfs:range xsd:string .
+:genre a owl:DatatypeProperty ; rdfs:label "genre"@en ;
+    rdfs:domain :Poem ; rdfs:range xsd:string ;
+    rdfs:comment "Form of the poem in Chinese, e.g. 五言绝句 or 七言律诗."@en .
+
+:hasEmotionalTurn a owl:DatatypeProperty ; rdfs:label "has emotional turn"@en ;
+    rdfs:domain :Line ; rdfs:range xsd:boolean ;
+    rdfs:comment "意脉 turn (S3). Describe it in turnDescription."@en .
+:turnDescription a owl:DatatypeProperty ; rdfs:label "turn description"@en ;
+    rdfs:domain :Line ; rdfs:range xsd:string .
+:hasParallelism a owl:DatatypeProperty ; rdfs:label "has parallelism"@en ;
+    rdfs:domain :Line ; rdfs:range xsd:boolean .
+
+# Facets on ImageRendering (modality and tone shifts are NOT stored:
+# derive them by comparing source and target realizations)
+:symbolismLost a owl:DatatypeProperty ; rdfs:label "symbolism lost"@en ;
+    rdfs:domain :ImageRendering ; rdfs:range xsd:boolean .
+:symbolismExplained a owl:DatatypeProperty ; rdfs:label "symbolism explained"@en ;
+    rdfs:domain :ImageRendering ; rdfs:range xsd:boolean .
+
+# Facets on LineRendering
+:juxtapositionBroken a owl:DatatypeProperty ; rdfs:label "juxtaposition broken"@en ;
+    rdfs:domain :LineRendering ; rdfs:range xsd:boolean .
+:addedConnective a owl:DatatypeProperty ; rdfs:label "added connective"@en ;
+    rdfs:domain :LineRendering ; rdfs:range rdf:langString ;
+    rdfs:comment "The English connective that now joins images that were juxtaposed."@en .
+:turnLost a owl:DatatypeProperty ; rdfs:label "turn lost"@en ;
+    rdfs:domain :LineRendering ; rdfs:range xsd:boolean .
+:parallelismLost a owl:DatatypeProperty ; rdfs:label "parallelism lost"@en ;
+    rdfs:domain :LineRendering ; rdfs:range xsd:boolean .
+
+# Provenance (annotator as free text; no personal data in the graph)
+:annotator a owl:DatatypeProperty ; rdfs:label "annotator"@en ;
+    rdfs:domain :Annotation ; rdfs:range xsd:string .
+:annotationNote a owl:DatatypeProperty ; rdfs:label "annotation note"@en ;
+    rdfs:domain :Annotation ; rdfs:range xsd:string .
+
+# ---------------------------------------------------------------------
+# 6. SKOS view of the controlled vocabularies
+# Each vocabulary is also a skos:ConceptScheme; its values are skos:Concept.
+# ---------------------------------------------------------------------
+
+:ReferentCategoryScheme a skos:ConceptScheme ; rdfs:label "ReferentCategory vocabulary"@en .
+:SymbolismTypeScheme a skos:ConceptScheme ; rdfs:label "SymbolismType vocabulary"@en .
+:SensoryModalityScheme a skos:ConceptScheme ; rdfs:label "SensoryModality vocabulary"@en .
+:PresenceScheme a skos:ConceptScheme ; rdfs:label "Presence vocabulary"@en .
+:PresentationModeScheme a skos:ConceptScheme ; rdfs:label "PresentationMode vocabulary"@en .
+:ToneScheme a skos:ConceptScheme ; rdfs:label "Tone vocabulary"@en .
+:ConnectionModeScheme a skos:ConceptScheme ; rdfs:label "ConnectionMode vocabulary"@en .
+:ConnectingDeviceScheme a skos:ConceptScheme ; rdfs:label "ConnectingDevice vocabulary"@en .
+:ParadoxicalLogicScheme a skos:ConceptScheme ; rdfs:label "ParadoxicalLogic vocabulary"@en .
+:RenderingOutcomeScheme a skos:ConceptScheme ; rdfs:label "RenderingOutcome vocabulary"@en .
+:AnnotationMethodScheme a skos:ConceptScheme ; rdfs:label "AnnotationMethod vocabulary"@en .
+
+:Artifact a skos:Concept ; skos:inScheme :ReferentCategoryScheme .
+:HumanBodyOrMind a skos:Concept ; skos:inScheme :ReferentCategoryScheme .
+:Fictional a skos:Concept ; skos:inScheme :ReferentCategoryScheme .
+:Natural a skos:Concept ; skos:inScheme :ReferentCategoryScheme .
+:PersonFigure a skos:Concept ; skos:inScheme :ReferentCategoryScheme .
+:Social a skos:Concept ; skos:inScheme :ReferentCategoryScheme .
+:ConventionalSymbol a skos:Concept ; skos:inScheme :SymbolismTypeScheme .
+:NoSymbolism a skos:Concept ; skos:inScheme :SymbolismTypeScheme .
+:PersonalSymbol a skos:Concept ; skos:inScheme :SymbolismTypeScheme .
+:Auditory a skos:Concept ; skos:inScheme :SensoryModalityScheme .
+:Bodily a skos:Concept ; skos:inScheme :SensoryModalityScheme .
+:Gustatory a skos:Concept ; skos:inScheme :SensoryModalityScheme .
+:Olfactory a skos:Concept ; skos:inScheme :SensoryModalityScheme .
+:Synesthetic a skos:Concept ; skos:inScheme :SensoryModalityScheme .
+:Tactile a skos:Concept ; skos:inScheme :SensoryModalityScheme .
+:Visual a skos:Concept ; skos:inScheme :SensoryModalityScheme .
+:Perceived a skos:Concept ; skos:inScheme :PresenceScheme .
+:Remembered a skos:Concept ; skos:inScheme :PresenceScheme .
+:Imagined a skos:Concept ; skos:inScheme :PresenceScheme .
+:Descriptive a skos:Concept ; skos:inScheme :PresentationModeScheme .
+:Metaphoric a skos:Concept ; skos:inScheme :PresentationModeScheme .
+:Narrative a skos:Concept ; skos:inScheme :PresentationModeScheme .
+:Symbolic a skos:Concept ; skos:inScheme :PresentationModeScheme .
+:Anxious a skos:Concept ; skos:inScheme :ToneScheme .
+:Desolate a skos:Concept ; skos:inScheme :ToneScheme .
+:Grieving a skos:Concept ; skos:inScheme :ToneScheme .
+:Joyful a skos:Concept ; skos:inScheme :ToneScheme .
+:Lofty a skos:Concept ; skos:inScheme :ToneScheme .
+:Lonely a skos:Concept ; skos:inScheme :ToneScheme .
+:Nostalgic a skos:Concept ; skos:inScheme :ToneScheme .
+:Puzzled a skos:Concept ; skos:inScheme :ToneScheme .
+:Serene a skos:Concept ; skos:inScheme :ToneScheme .
+:Connected a skos:Concept ; skos:inScheme :ConnectionModeScheme .
+:Juxtaposed a skos:Concept ; skos:inScheme :ConnectionModeScheme .
+:Bi a skos:Concept ; skos:inScheme :ConnectingDeviceScheme .
+:EmotionalThread a skos:Concept ; skos:inScheme :ConnectingDeviceScheme .
+:Parallelism a skos:Concept ; skos:inScheme :ConnectingDeviceScheme .
+:Repetition a skos:Concept ; skos:inScheme :ConnectingDeviceScheme .
+:Xing a skos:Concept ; skos:inScheme :ConnectingDeviceScheme .
+:LogicViolation a skos:Concept ; skos:inScheme :ParadoxicalLogicScheme .
+:NoParadox a skos:Concept ; skos:inScheme :ParadoxicalLogicScheme .
+:SenseReversal a skos:Concept ; skos:inScheme :ParadoxicalLogicScheme .
+:SpaceTimeStretch a skos:Concept ; skos:inScheme :ParadoxicalLogicScheme .
+:Added a skos:Concept ; skos:inScheme :RenderingOutcomeScheme .
+:Explicated a skos:Concept ; skos:inScheme :RenderingOutcomeScheme .
+:Generalized a skos:Concept ; skos:inScheme :RenderingOutcomeScheme .
+:Omitted a skos:Concept ; skos:inScheme :RenderingOutcomeScheme .
+:Retained a skos:Concept ; skos:inScheme :RenderingOutcomeScheme .
+:Specified a skos:Concept ; skos:inScheme :RenderingOutcomeScheme .
+:Substituted a skos:Concept ; skos:inScheme :RenderingOutcomeScheme .
+:HumanVerified a skos:Concept ; skos:inScheme :AnnotationMethodScheme .
+:LLMDrafted a skos:Concept ; skos:inScheme :AnnotationMethodScheme .
+:Manual a skos:Concept ; skos:inScheme :AnnotationMethodScheme .
+
+# ---------------------------------------------------------------------
+# 3. Disjointness axioms (so that a reasoner can detect mis-typed data)
+# ---------------------------------------------------------------------
+
+[] a owl:AllDisjointClasses ; owl:members (
+    :Poem :Text :Line :Image :Annotation
+    :ReferentCategory :SymbolismType :SensoryModality :Presence :PresentationMode :Tone
+    :ConnectionMode :ConnectingDevice :ParadoxicalLogic :RenderingOutcome :AnnotationMethod
+) .
+[] a owl:AllDisjointClasses ; owl:members ( :SourceText :Translation ) .
+[] a owl:AllDisjointClasses ; owl:members ( :ImageRealization :ImageRendering :LineRendering ) .
+
+# Controlled values are distinct individuals (no unique-name assumption in OWL).
+[] a owl:AllDifferent ; owl:distinctMembers ( :Retained :Substituted :Omitted :Added :Explicated :Generalized :Specified ) .
+[] a owl:AllDifferent ; owl:distinctMembers ( :Visual :Auditory :Olfactory :Tactile :Gustatory :Synesthetic :Bodily ) .
+[] a owl:AllDifferent ; owl:distinctMembers ( :Lonely :Nostalgic :Desolate :Serene :Lofty :Joyful :Anxious :Grieving :Puzzled ) .
+[] a owl:AllDifferent ; owl:distinctMembers ( :Natural :Social :HumanBodyOrMind :Artifact :Fictional :PersonFigure ) .
+[] a owl:AllDifferent ; owl:distinctMembers ( :NoSymbolism :ConventionalSymbol :PersonalSymbol ) .
+[] a owl:AllDifferent ; owl:distinctMembers ( :Perceived :Remembered :Imagined ) .
+[] a owl:AllDifferent ; owl:distinctMembers ( :Descriptive :Narrative :Metaphoric :Symbolic ) .
+[] a owl:AllDifferent ; owl:distinctMembers ( :Juxtaposed :Connected ) .
+[] a owl:AllDifferent ; owl:distinctMembers ( :Parallelism :Bi :Xing :Repetition :EmotionalThread ) .
+[] a owl:AllDifferent ; owl:distinctMembers ( :NoParadox :SpaceTimeStretch :SenseReversal :LogicViolation ) .
+[] a owl:AllDifferent ; owl:distinctMembers ( :Manual :LLMDrafted :HumanVerified ) .
+
+# ---------------------------------------------------------------------
+# 4. Definitions and examples (skos:definition, skos:example)
+# Definitions follow extraction/codebook.md (v0.3). Examples come from the
+# final annotation in data/ (poem and line given in brackets); English
+# quotations are at most 8 words.
+# ---------------------------------------------------------------------
+
+# 4.1 Classes
+:Poem skos:definition "A poem as a work, independent of the language of any text of it."@en ;
+    skos:example "登高 by 杜甫 (denggao), whose Chinese text and English translation both hang off this one Poem."@en .
+:Text skos:definition "One expression of a poem in one language: the Chinese source or a translation."@en .
+:SourceText skos:definition "The Chinese text of a poem, the starting point of all alignment and annotation."@en ;
+    skos:example "denggao_zh, the Chinese text of 登高."@en .
+:Translation skos:definition "An English text of a poem, taken from cn-poetry.com, that renders a source text; one per poem in this project."@en ;
+    skos:example "denggao_en, the English translation of 登高."@en .
+:Line skos:definition "One line of a text, split at punctuation; the unit to which realizations and line-level features attach."@en ;
+    skos:example "denggao_zh_L5: 万里悲秋常作客."@en .
+:Image skos:definition "A language-neutral image concept: an object, person, sound, smell or bodily state perceivable in the scene and fused with feeling (S2, widened by S3)."@en ;
+    skos:example "月 (moon, image_id yue), realized as 明月 in one line and as 'moonlight' in another."@en .
+:Annotation skos:definition "Anything an annotator creates; carries the annotation method, the annotator and an optional note."@en .
+:ImageRealization skos:definition "A concrete wording of one Image in one line of one text, with its sensory modality and contextual tone judged in that line."@en ;
+    skos:example "风急 in denggao_zh_L1 (Tactile, Desolate), whose English realization is 'sharp gale'."@en .
+:ImageRendering skos:definition "What happens to one source image in one translation: it links a source realization to a target realization and carries an outcome."@en ;
+    skos:example "denggao_r_L4_changjiang: 长江 becomes 'long river' (outcome Generalized)."@en .
+:LineRendering skos:definition "What happens to the line-level features of one source line (juxtaposition, emotional turn, parallelism) in its aligned English line."@en ;
+    skos:example "denggao_lr_L2: 渚清沙白鸟飞回 becomes an English line in which 'over' now relates the images."@en .
+:ReferentCategory skos:definition "A coarse index of what kind of thing an image refers to; not a statement about its meaning."@en .
+:SymbolismType skos:definition "Whether, and in what way, tradition or the poet has given an image a meaning beyond the scene."@en .
+:SensoryModality skos:definition "The sense through which the reader meets an image in a given line."@en .
+:Presence skos:definition "Whether an image is in front of the speaker: perceived, remembered or imagined (codebook 5.1)."@en .
+:PresentationMode skos:definition "The way an image is presented in the line: describing, narrating, as a metaphor or as a symbol (S2). Not annotated in the final data."@en .
+:Tone skos:definition "The affective colour of an image in its line (contextual tone), or the feeling tradition assigns it (conventional connotation)."@en .
+:ConnectionMode skos:definition "How the images of one line are related: side by side with no stated relation, or joined by a verb, preposition or locative word."@en .
+:ConnectingDevice skos:definition "A formal means by which a line links its images, such as parallelism, analogy (比), evocation (兴), repetition or an emotional thread (意脉). Not annotated in the final data."@en .
+:ParadoxicalLogic skos:definition "A way in which emotional logic overrides rational logic in a line (无理而妙, S3). Not annotated in the final data."@en .
+:RenderingOutcome skos:definition "What became of a source image in a translation: one of seven values decided by the ordered tests of codebook section 7."@en .
+:AnnotationMethod skos:definition "How an annotation was produced: by hand, drafted by an LLM, or checked by a human."@en .
+
+# 4.2 Object properties
+:hasText skos:definition "Links a poem to one of its texts."@en .
+:hasLine skos:definition "Links a text to one of its lines."@en .
+:author skos:definition "Links a poem to its poet."@en ;
+    skos:example "登高 :author 杜甫."@en .
+:translator skos:definition "Links a translation to its translator, only where the page or the printed source names one."@en .
+:translationOf skos:definition "Links a translation to the poem it renders."@en ;
+    skos:example "denggao_en :translationOf denggao."@en .
+:derivedFrom skos:definition "Links a translation to a text it was based on, when it was not made from the Chinese directly."@en .
+:alignsTo skos:definition "Links a translation line to the source line it renders."@en ;
+    skos:example "denggao_en_L5 :alignsTo denggao_zh_L5."@en .
+:inLine skos:definition "Links an image realization to the line it occurs in."@en .
+:realizesImage skos:definition "Links an image realization to the image concept it expresses."@en ;
+    skos:example "The realization 'moonlight' in a translation line :realizesImage yue, as does 明月 in the source."@en .
+:inTranslation skos:definition "Links an image rendering or line rendering to the translation it belongs to."@en .
+:sourceRealization skos:definition "Links an image rendering to the Chinese realization it starts from; absent when the outcome is Added."@en .
+:targetRealization skos:definition "Links an image rendering to the English realization it ends in; absent when the outcome is Omitted."@en .
+:outcome skos:definition "Links an image rendering to exactly one rendering outcome."@en ;
+    skos:example "denggao_r_L2_zhu_islet :outcome :Substituted (渚 becomes 'clear lake')."@en .
+:sourceLine skos:definition "Links a line rendering to the Chinese line it starts from."@en .
+:targetLine skos:definition "Links a line rendering to the aligned English line."@en .
+:referentCategory skos:definition "Links an image to its coarse referent category."@en ;
+    skos:example "猿 (ape) :referentCategory :Natural."@en .
+:symbolism skos:definition "Links an image to its symbolism type."@en ;
+    skos:example "猿 :symbolism :ConventionalSymbol; 风 :symbolism :NoSymbolism."@en .
+:conventionalConnotation skos:definition "Links an image to the tone that tradition assigns it (S2); empty when the association is not a feeling in the tone list."@en ;
+    skos:example "月 :conventionalConnotation :Nostalgic."@en .
+:sensoryModality skos:definition "Links an image realization to the sense through which it is met in its line. Modality shifts are derived by comparing source and target."@en ;
+    skos:example "多病 in denggao_zh_L6 is Bodily; its English counterpart 'woe' has no modality."@en .
+:presence skos:definition "Links an image realization to whether the image is perceived, remembered or imagined in its text; judged on the Chinese and on the English line separately. Absent in the data only if not judged."@en ;
+    skos:example "家书 in 春望 L6 is Imagined (longed for, not received)."@en .
+:presentationMode skos:definition "Links an image realization to the way it is presented in its line."@en .
+:contextualTone skos:definition "Links an image realization to the tone judged from its own line and neighbours (S3); empty when the image carries no feeling. Tone shifts are derived by comparing source and target."@en ;
+    skos:example "人 in yueyeyishedi_zh_L1 is Desolate; its English counterpart 'wanderer' is Anxious."@en .
+:connectionMode skos:definition "Links a line to how its annotated images are related; empty when the line has fewer than two images."@en ;
+    skos:example "千山鸟飞绝 (jiangxue L1) is Juxtaposed."@en .
+:connectingDevice skos:definition "Links a line to the formal device that joins its images."@en .
+:paradoxicalLogic skos:definition "Links a line to the kind of paradoxical logic it shows."@en .
+:annotationMethod skos:definition "Links an annotation to the method that produced it."@en ;
+    skos:example "All final annotations are :HumanVerified."@en .
+
+# 4.3 Datatype properties
+:lineNumber skos:definition "The position of a line in its text, counted from 1."@en .
+:text skos:definition "The wording of a line; Chinese lines carry @zh. English lines keep only a short quotation, the full text stays local."@en ;
+    skos:example "denggao_zh_L5 :text '万里悲秋常作客'@zh."@en .
+:surfaceForm skos:definition "The shortest wording in the line that contains the image's head word and any modifier fused with it."@en ;
+    skos:example "明月 for the image 月; 'sharp gale' for the image 风."@en .
+:year skos:definition "The year of a translation, when known; cn-poetry.com gives none."@en .
+:allusionSource skos:definition "The story or text an image alludes to, for a perceivable thing that also carries an allusion."@en ;
+    skos:example "织女: 牛郎织女传说."@en .
+:genre skos:definition "The form of the poem in Chinese."@en ;
+    skos:example "五言绝句, 七言律诗."@en .
+:hasEmotionalTurn skos:definition "True on the line where a feeling is first stated or changes in kind (意脉, S3); empty elsewhere."@en ;
+    skos:example "denggao_zh_L5 (万里悲秋常作客): the poem moves from scene to the stated grief."@en .
+:turnDescription skos:definition "One sentence saying what the emotional turn on this line is."@en .
+:hasParallelism skos:definition "True when the line is part of a parallel couplet. Not annotated in the final data."@en .
+:symbolismLost skos:definition "True when an English reader cannot recover the image's symbolic association from the aligned English line; judged line by line."@en ;
+    skos:example "蓑笠翁 in jiangxue L3: true."@en .
+:symbolismExplained skos:definition "True when the translation adds words that state the symbolic meaning or allusion."@en .
+:juxtapositionBroken skos:definition "True when a Juxtaposed Chinese line becomes an English line that states a relation between its images; false when a bare 'and' or comma keeps them side by side."@en ;
+    skos:example "denggao_lr_L2: true ('over'); jiangxue_lr_L1: false (only 'and')."@en .
+:addedConnective skos:definition "The word or words (one to three) that now relate images that were juxtaposed; never a bare 'and'."@en ;
+    skos:example "'over' in denggao_lr_L2."@en .
+:turnLost skos:definition "True when the emotional turn of the source line cannot be recovered from the aligned English line."@en .
+:parallelismLost skos:definition "True when the parallelism of the source line is lost in the English. Not annotated in the final data."@en .
+:annotator skos:definition "The annotator or annotators of record, as free text."@en ;
+    skos:example "A+B+C for the merged final annotation."@en .
+:annotationNote skos:definition "A free-text note giving the reason for a judgement or flagging a borderline case."@en .
+
+# 4.4 Controlled values: referent category
+:Natural skos:definition "A natural scene or creature."@en ; skos:example "月, 猿, 风."@en .
+:Social skos:definition "A place or thing of human society."@en ; skos:example "台, 城, 故乡."@en .
+:HumanBodyOrMind skos:definition "The body or a bodily state."@en ; skos:example "鬓, 泪, 病."@en .
+:Artifact skos:definition "A made object."@en ; skos:example "杯, 烽火, 家书."@en .
+:Fictional skos:definition "A mythical or invented thing (S2: 人的虚构物), such as a legendary figure or an immortal land."@en .
+:PersonFigure skos:definition "A person as an image (S3)."@en ; skos:example "客, 弟, 君."@en .
+
+# 4.5 Symbolism
+:NoSymbolism skos:definition "Judged and found to be only scene; a word that names the object of the feeling directly also counts."@en ; skos:example "风, 渚, 沙."@en .
+:ConventionalSymbol skos:definition "Tradition has deposited a meaning in the image through repeated use."@en ; skos:example "猿, 烽火, 长江."@en .
+:PersonalSymbol skos:definition "The meaning belongs to this poet's own use and has not become shared."@en .
+
+# 4.6 Sensory modality
+:Visual skos:definition "Met by seeing."@en ; skos:example "渚, 沙, 雪."@en .
+:Auditory skos:definition "Met by hearing."@en ; skos:example "猿啸, 戍鼓."@en .
+:Olfactory skos:definition "Met by smell."@en ; skos:example "香气 (codebook example)."@en .
+:Tactile skos:definition "Felt on the skin."@en ; skos:example "风急, 春风."@en .
+:Gustatory skos:definition "Met by taste."@en .
+:Synesthetic skos:definition "Two senses fused in one image with neither dominating."@en .
+:Bodily skos:definition "An internal bodily state felt from inside: illness, fatigue, drunkenness."@en ; skos:example "多病, 春眠."@en .
+
+# 4.6b Presence
+:Perceived skos:definition "In the speaker's present experience, reached by the senses in the scene the poem is in; the default."@en ; skos:example "钟声 in 枫桥夜泊 L4."@en .
+:Remembered skos:definition "Something the speaker has known and now thinks of while it is absent."@en ; skos:example "故乡 in 月夜忆舍弟 L4."@en .
+:Imagined skos:definition "Neither present nor remembered: what is pictured in a dream, a wish, a future or a hypothetical event."@en ; skos:example "家书 in 春望 L6, longed for but not received."@en .
+:PresenceScheme skos:definition "The values of Presence."@en .
+
+# 4.7 Presentation mode
+:Descriptive skos:definition "The image is shown as a static scene (描写性)."@en .
+:Narrative skos:definition "The image is shown within an event or action (叙述性)."@en .
+:Metaphoric skos:definition "The image stands as a comparison (比喻性)."@en .
+:Symbolic skos:definition "The image stands for something beyond itself (象征性)."@en .
+
+# 4.8 Tone (list used in the v0.3 annotation)
+:Lonely skos:definition "Isolation; one person facing a wide scene."@en ; skos:example "客 in 登高 L5."@en .
+:Nostalgic skos:definition "Longing for home or the past."@en ; skos:example "故乡 in 月夜忆舍弟 L4."@en .
+:Desolate skos:definition "Bleakness, waste, autumnal emptiness."@en ; skos:example "渚 in 登高 L2."@en .
+:Serene skos:definition "Calm, quiet, at ease."@en ; skos:example "空山 in 山居秋暝 L1."@en .
+:Lofty skos:definition "Elevated, expansive, detached."@en ; skos:example "天高 in 登高 L1."@en .
+:Joyful skos:definition "Pleasure, brightness."@en ; skos:example "浣女 in 山居秋暝 L5."@en .
+:Anxious skos:definition "Unrest, worry."@en ; skos:example "烽火 in 春望 L5."@en .
+:Grieving skos:definition "Sorrow, loss."@en ; skos:example "猿啸 in 登高 L1."@en .
+:Puzzled skos:definition "Doubt, surprise, wondering what one sees."@en ; skos:example "'blossoms' in the English of 春晓 L4 (the flowers are described as broken)."@en .
+
+# 4.9 Line-level values
+:Juxtaposed skos:definition "The images of the line stand side by side and no verb, preposition or particle states their relation (意象并置)."@en ; skos:example "千山鸟飞绝 (jiangxue L1)."@en .
+:Connected skos:definition "A verb, preposition, particle or locative word states how one image relates to another."@en .
+:Parallelism skos:definition "Two lines or clauses built in matching structure (对偶)."@en .
+:Bi skos:definition "Analogy: one image compared with another (比)."@en .
+:Xing skos:definition "Evocation: an image that opens a theme without stating the link (兴)."@en .
+:Repetition skos:definition "An image or phrase repeated to link lines."@en .
+:EmotionalThread skos:definition "A continuous feeling that holds the images together (意脉)."@en .
+:NoParadox skos:definition "The line shows no paradoxical logic."@en .
+:SpaceTimeStretch skos:definition "Space or time stretched beyond what is possible (S3)."@en .
+:SenseReversal skos:definition "The senses are reversed or exchanged against ordinary experience (S3)."@en .
+:LogicViolation skos:definition "A statement that breaks rational logic for the sake of feeling (S3)."@en .
+
+# 4.10 Rendering outcome (decided in this order; codebook section 7)
+:Omitted skos:definition "The source image has no counterpart in the translation."@en ; skos:example "城 in 春望 L2: the city is not named."@en .
+:Retained skos:definition "The English counterpart is the same concept, with nothing added that is not in the source."@en ; skos:example "寒江 becomes 'cold river' (江雪 L4)."@en .
+:Explicated skos:definition "The same concept, with descriptive or explanatory words added that are not in the source line."@en ; skos:example "霜鬓 becomes 'bitter frost on my temples' (登高 L7)."@en .
+:Generalized skos:definition "The counterpart is a broader concept: every source is a kind of target."@en ; skos:example "长江 becomes 'long river' (登高 L4)."@en .
+:Specified skos:definition "The counterpart is a narrower concept: every target is a kind of source."@en ; skos:example "人踪 becomes 'footprint' (江雪 L2)."@en .
+:Substituted skos:definition "A different concept at a similar level, neither broader nor narrower."@en ; skos:example "渚 (islet) becomes 'clear lake' (登高 L2)."@en .
+:Added skos:definition "An English image with no source counterpart; the rendering has no source realization."@en ; skos:example "'a thick dust' (登高 L8)."@en .
+
+# 4.11 Annotation method
+:Manual skos:definition "Produced by hand by an annotator."@en .
+:LLMDrafted skos:definition "Drafted by an LLM and not yet checked by a human."@en .
+:HumanVerified skos:definition "Checked and confirmed by a human annotator."@en .
+
+# 4.12 Concept schemes
+:ReferentCategoryScheme skos:definition "The values of ReferentCategory."@en .
+:SymbolismTypeScheme skos:definition "The values of SymbolismType."@en .
+:SensoryModalityScheme skos:definition "The values of SensoryModality."@en .
+:PresentationModeScheme skos:definition "The values of PresentationMode."@en .
+:ToneScheme skos:definition "The values of Tone."@en .
+:ConnectionModeScheme skos:definition "The values of ConnectionMode."@en .
+:ConnectingDeviceScheme skos:definition "The values of ConnectingDevice."@en .
+:ParadoxicalLogicScheme skos:definition "The values of ParadoxicalLogic."@en .
+:RenderingOutcomeScheme skos:definition "The values of RenderingOutcome."@en .
+:AnnotationMethodScheme skos:definition "The values of AnnotationMethod."@en .
