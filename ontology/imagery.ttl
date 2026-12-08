@@ -9,7 +9,7 @@
 @prefix foaf:    <http://xmlns.com/foaf/0.1/> .
 
 # =====================================================================
-# Imagery in Tang poems and their English translations
+# Imagery Trace: imagery in Tang poems and their English translations
 # Version 1.0. Namespace: GitHub Pages of the imagery-trace organization.
 # Theory sources (see docs/imagery-theory-synthesis.md):
 #   S1 Zhou et al. 2019; S2 Yuan Xingpei; S3 Sun Shaozhen 2015.
@@ -18,7 +18,8 @@
 # =====================================================================
 
 <https://imagery-trace.github.io/KRKE/imagery> a owl:Ontology ;
-    rdfs:label "Imagery in Tang poems and English translations"@en ;
+    rdfs:label "Imagery Trace"@en ;
+    dcterms:title "Imagery Trace: imagery in Tang poems and their English translations"@en ;
     rdfs:comment "Models images (意象) as language-neutral concepts, their realizations in a source text and in translations, and what happens to each image in translation."@en ;
     owl:versionInfo "1.0" ;
     owl:versionIRI <https://imagery-trace.github.io/KRKE/imagery/1.0> ;
