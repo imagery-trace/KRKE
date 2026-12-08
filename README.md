@@ -66,4 +66,8 @@ Chinese poems of the Tang period are in the public domain. The English translati
 
 ## License and authors
 
-To be decided. Add a `LICENSE` file and the author list before publishing.
+**Authors:** Haopu Yin, Xinrui Li, Yixuan Qu.
+
+**Academic statement.** This is a coursework project for *Knowledge Representation and Extraction*, made for study and research. It is not a product and carries no warranty.
+
+**Copyright.** © 2026 Haopu Yin, Xinrui Li, Yixuan Qu. No open licence is granted; all rights are reserved except what copyright law allows (quotation, study). The Chinese poems are in the public domain. The English translations belong to their translators and publishers and are not reproduced here; the repository holds only links, judgements and short quotations (at most 8 words).

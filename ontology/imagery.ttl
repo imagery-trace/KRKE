@@ -21,6 +21,8 @@
     rdfs:label "Imagery Trace"@en ;
     dcterms:title "Imagery Trace: imagery in Tang poems and their English translations"@en ;
     rdfs:comment "Models images (意象) as language-neutral concepts, their realizations in a source text and in translations, and what happens to each image in translation."@en ;
+    dcterms:creator "Haopu Yin", "Xinrui Li", "Yixuan Qu" ;
+    dcterms:rights "© 2026 Haopu Yin, Xinrui Li, Yixuan Qu. Academic course project; no licence is granted. The Chinese poems are in the public domain; the English translations are third-party texts and are not reproduced."@en ;
     owl:versionInfo "1.0" ;
     owl:versionIRI <https://imagery-trace.github.io/KRKE/imagery/1.0> ;
     dcterms:source "S1 Zhou et al. 2019; S2 Yuan Xingpei; S3 Sun Shaozhen 2015" .
