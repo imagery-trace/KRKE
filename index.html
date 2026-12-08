@@ -68,6 +68,11 @@ figure svg{display:block;width:100%;height:auto;color:var(--ink)}
 figure text{font-family:var(--mono);font-size:12px;fill:currentColor}
 figure .t{font-family:var(--serif);font-size:18px}
 figure .a{fill:var(--seal)}
+figure svg .at{font-size:11px;fill:currentColor}
+figure svg .c{font-family:var(--serif);font-size:18px}
+figure svg .n{font-family:var(--serif);font-size:14px;fill:var(--mute)}
+figure svg .l{font-size:11px;paint-order:stroke;stroke:var(--paper);stroke-width:4px}
+figure svg .f{fill:var(--seal)}
 figcaption{margin-top:calc(var(--u)*2);font-size:15px;color:var(--mute);max-width:640px;margin-left:calc(100%/12*2)}
 .model-text{grid-column:3/8}
 .model-text2{grid-column:8/13;font-size:15px;color:var(--mute);padding-top:calc(var(--u)*1)}
@@ -213,8 +218,92 @@ footer div:nth-child(3){grid-column:9/13}
   </figure>
 </section>
 
+<section id="structure" class="g">
+  <div class="lab"><b>03</b> Structure</div>
+  <h2 class="model-text">Eight classes, three of them annotations</h2>
+  <p class="model-text2">The poem and its texts on the top row, the annotation on the bottom. Everything the annotators judged hangs on a line, an image realization or an image rendering.</p>
+  <figure>
+<!--OVERVIEW--><svg viewBox="0 0 1050 630" role="img" aria-label="Overview of the ontology: a poem has a source text and translations made of lines; image realizations occur in lines and realize images; an image rendering links a source and a target realization and carries the outcome; a line rendering links two lines."><defs><marker id="ar" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="currentColor"/></marker><marker id="arf" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="var(--seal,#b23a1c)"/></marker></defs>
+<path d="M 250 62 H 348" fill="none" stroke="currentColor" marker-end="url(#ar)"/>
+<text x="300" y="56" text-anchor="middle" class="l">hasText</text>
+<path d="M 910 30 V 12 H 135 V 28" fill="none" stroke="currentColor" marker-end="url(#ar)"/>
+<text x="520" y="10" text-anchor="middle" class="l">translationOf</text>
+<path d="M 480 94 V 148" fill="none" stroke="currentColor" marker-end="url(#ar)"/>
+<text x="488" y="126" text-anchor="start" class="l">hasLine</text>
+<path d="M 830 122 V 190 H 612" fill="none" stroke="currentColor" marker-end="url(#ar)"/>
+<text x="720" y="184" text-anchor="middle" class="l">hasLine</text>
+<path d="M 480 330 V 292" fill="none" stroke="currentColor" marker-end="url(#ar)"/>
+<text x="488" y="316" text-anchor="start" class="l">inLine</text>
+<path d="M 348 380 H 252" fill="none" stroke="currentColor" marker-end="url(#ar)"/>
+<text x="300" y="374" text-anchor="middle" class="l">realizesImage</text>
+<path d="M 788 356 H 612" fill="none" stroke="var(--seal,#b23a1c)" marker-end="url(#arf)"/>
+<text x="724" y="350" text-anchor="middle" class="l f">sourceRealization</text>
+<path d="M 788 392 H 612" fill="none" stroke="var(--seal,#b23a1c)" marker-end="url(#arf)"/>
+<text x="724" y="386" text-anchor="middle" class="l f">targetRealization</text>
+<path d="M 880 328 V 124" fill="none" stroke="var(--seal,#b23a1c)" marker-end="url(#arf)"/>
+<text x="888" y="240" text-anchor="start" class="l f">inTranslation</text>
+<path d="M 1010 488 V 124" fill="none" stroke="currentColor" marker-end="url(#ar)"/>
+<text x="1002" y="440" text-anchor="end" class="l">inTranslation</text>
+<path d="M 788 530 H 640 V 250 H 612" fill="none" stroke="currentColor" marker-end="url(#ar)"/>
+<text x="648" y="498" text-anchor="start" class="l">sourceLine</text>
+<text x="648" y="512" text-anchor="start" class="l">targetLine</text>
+<rect x="20" y="30" width="230" height="60" fill="none" stroke="currentColor"/>
+<text x="30" y="57" class="c">Poem</text>
+<text x="30" y="78" class="at">genre</text>
+<rect x="350" y="30" width="260" height="60" fill="none" stroke="currentColor"/>
+<text x="360" y="57" class="c">SourceText</text>
+<text x="360" y="78" class="at">subclass of Text</text>
+<rect x="790" y="30" width="240" height="92" fill="none" stroke="currentColor"/>
+<text x="800" y="57" class="c">Translation</text>
+<text x="800" y="78" class="at">subclass of Text</text>
+<text x="800" y="94" class="at">year · source · licence</text>
+<text x="800" y="110" class="at">translator</text>
+<rect x="350" y="150" width="260" height="140" fill="none" stroke="currentColor"/>
+<text x="360" y="177" class="c">Line</text>
+<text x="360" y="198" class="at">lineNumber · text</text>
+<text x="360" y="214" class="at">alignsTo (Line)</text>
+<text x="360" y="230" class="at">hasEmotionalTurn</text>
+<text x="360" y="246" class="at">connectionMode</text>
+<text x="360" y="262" class="at">connectingDevice</text>
+<text x="360" y="278" class="at">paradoxicalLogic</text>
+<rect x="20" y="330" width="230" height="108" fill="none" stroke="currentColor"/>
+<text x="30" y="357" class="c">Image</text>
+<text x="30" y="378" class="at">referentCategory</text>
+<text x="30" y="394" class="at">symbolism</text>
+<text x="30" y="410" class="at">conventionalConnotation (Tone)</text>
+<text x="30" y="426" class="at">allusionSource</text>
+<rect x="350" y="330" width="260" height="124" fill="none" stroke="currentColor"/>
+<text x="360" y="357" class="c">ImageRealization</text>
+<text x="360" y="378" class="at">surfaceForm</text>
+<text x="360" y="394" class="at">sensoryModality</text>
+<text x="360" y="410" class="at">presence</text>
+<text x="360" y="426" class="at">contextualTone (Tone)</text>
+<text x="360" y="442" class="at">presentationMode</text>
+<rect x="790" y="330" width="200" height="92" fill="none" stroke="var(--seal,#b23a1c)" stroke-width="2"/>
+<text x="800" y="357" class="c f">ImageRendering</text>
+<text x="800" y="378" class="at">outcome (RenderingOutcome)</text>
+<text x="800" y="394" class="at">symbolismLost</text>
+<text x="800" y="410" class="at">symbolismExplained</text>
+<rect x="790" y="490" width="240" height="108" fill="none" stroke="currentColor"/>
+<text x="800" y="517" class="c">LineRendering</text>
+<text x="800" y="538" class="at">juxtapositionBroken</text>
+<text x="800" y="554" class="at">turnLost</text>
+<text x="800" y="570" class="at">parallelismLost</text>
+<text x="800" y="586" class="at">addedConnective</text>
+<text x="20" y="506" class="c">Annotation</text>
+<text x="20" y="530" class="n">ImageRealization, ImageRendering and</text>
+<text x="20" y="546" class="n">LineRendering are annotations: each</text>
+<text x="20" y="562" class="n">carries annotationMethod and annotator.</text>
+<text x="20" y="578" class="n">A property named like a vocabulary takes</text>
+<text x="20" y="594" class="n">its values from it (presence → Presence);</text>
+<text x="20" y="610" class="n">other cases are shown in brackets.</text>
+</svg><!--/OVERVIEW-->
+    <figcaption>Arrows read from domain to range. Eleven controlled vocabularies supply the values written in lower case under each class.</figcaption>
+  </figure>
+</section>
+
 <section id="outcomes" class="g">
-  <div class="lab"><b>03</b> Result</div>
+  <div class="lab"><b>04</b> Result</div>
   <div class="out-h">
     <h2>Most images stay. The rest are the finding.</h2>
     <p>Outcome of the 179 image renderings in the final annotation, all 20 poems. Seventy-five were changed in some way. The categories are the project’s own derivation and were tested on four pilot poems before the rest were annotated.</p>
@@ -233,7 +322,7 @@ footer div:nth-child(3){grid-column:9/13}
 </section>
 
 <section id="vocab" class="g">
-  <div class="lab"><b>04</b> Vocabulary</div>
+  <div class="lab"><b>05</b> Vocabulary</div>
   <h2 style="grid-column:3/10">Eleven controlled vocabularies, no free text where a value can be chosen</h2>
   <div class="vocab">
     <dl>
@@ -248,7 +337,7 @@ footer div:nth-child(3){grid-column:9/13}
 </section>
 
 <section id="queries" class="g">
-  <div class="lab"><b>05</b> Queries</div>
+  <div class="lab"><b>06</b> Queries</div>
   <h2 style="grid-column:3/10">Competency questions are files</h2>
   <ul class="qs" style="padding:0">
     <li><span>A1</span>Which images does each poem lose?</li>
@@ -276,7 +365,7 @@ SELECT ?image ?outcome WHERE {
 </section>
 
 <section id="limits" class="g">
-  <div class="lab"><b>06</b> Limits</div>
+  <div class="lab"><b>07</b> Limits</div>
   <h2 style="grid-column:3/11">What the data cannot yet claim</h2>
   <ol class="lim" style="padding:0">
     <li><b>One translation per poem.</b><span>Translators differ between poems, so a pattern across poems may be a pattern across people.</span></li>

@@ -5,6 +5,9 @@ Entries carry id="LocalName", so https://.../imagery#Image opens at that entry.
 """
 import html
 import os
+import sys
+sys.path.insert(0, "ontology")
+from build_overview import svg as overview_svg
 from rdflib import Graph, RDF, RDFS, OWL, URIRef, Namespace
 
 NS = "https://imagery-trace.github.io/KRKE/imagery#"
@@ -96,6 +99,11 @@ section{{display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px;paddi
 .lab{{grid-column:1/3;color:var(--mute);font-size:12px;padding-top:6px}} .lab b{{color:var(--seal);font-weight:400}}
 .list{{grid-column:3/13}}
 h2{{font-weight:400;font-size:30px;line-height:40px;margin-bottom:24px}}
+figure{{margin:72px 0 0}} figure svg{{display:block;width:100%;height:auto}}
+figure svg text{{font-family:var(--mono);font-size:11px;fill:currentColor}}
+figure svg .c{{font-family:var(--serif);font-size:18px}} figure svg .n{{font-family:var(--serif);font-size:14px;fill:var(--mute)}}
+figure svg .l{{paint-order:stroke;stroke:var(--paper);stroke-width:4px}} figure svg .f{{fill:var(--seal)}}
+figcaption{{font-size:15px;color:var(--mute);margin-top:16px}}
 .ent{{display:grid;grid-template-columns:200px 1fr;column-gap:24px;border-top:1px solid var(--rule);padding:12px 0}}
 .ent:target{{border-top-color:var(--seal)}} .ent:target .nm{{color:var(--seal)}}
 .nm{{padding-top:2px;overflow-wrap:anywhere}} .nm small{{color:var(--mute);font-size:11px}}
@@ -109,6 +117,7 @@ footer{{margin-top:96px;border-top:1px solid var(--ink);padding:24px 0 48px;font
 <h1>Imagery<br><i>Trace</i> ontology</h1>
 <p class="intro">Classes, properties and controlled vocabularies for images (意象) in Tang poems and what an English translation does to them. Every entry below is addressable: <code>{NS}Image</code> opens at <em>Image</em>.</p>
 <p class="meta">IRI {NS[:-1]}<br>Version IRI {NS[:-1]}/1.0<br>Serialisation <a href="../ontology/imagery.ttl">ontology/imagery.ttl</a> (Turtle)</p>
+<figure>{overview_svg()}<figcaption>Overview. Arrows read from domain to range; the vocabularies are listed in section 03.</figcaption></figure>
 <section><div class="lab"><b>01</b> Classes</div><div class="list"><h2>{len(classes)-len(vocab_classes)} classes</h2>
 {classes_html}</div></section>
 <section><div class="lab"><b>02</b> Properties</div><div class="list"><h2>{len(props)} properties</h2>
