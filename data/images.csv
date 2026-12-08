@@ -1,7 +1,7 @@
 image_id,label_zh,label_en,referent_category,symbolism,conventional_connotation,allusion_source,wikidata_or_wordnet
 feng_wind,风,wind,Natural,NoSymbolism,,,https://www.wikidata.org/entity/Q8094
 tian,天,sky,Natural,NoSymbolism,,,https://www.wikidata.org/entity/Q527
-yuan,猿,ape,Natural,ConventionalSymbol,Grieving,,
+yuan,猿,ape,Natural,ConventionalSymbol,Grieving,,https://www.wikidata.org/entity/Q185939
 zhu_islet,渚,islet,Natural,NoSymbolism,,,https://www.wikidata.org/entity/Q207524
 sha,沙,sand,Natural,NoSymbolism,,,https://www.wikidata.org/entity/Q34679
 niao,鸟,bird,Natural,NoSymbolism,,,https://www.wikidata.org/entity/Q5113
@@ -11,7 +11,7 @@ changjiang,长江,Yangtze River,Natural,ConventionalSymbol,,,https://www.wikidat
 ke,客,traveler,PersonFigure,ConventionalSymbol,,,
 bing_illness,病,illness,HumanBodyOrMind,NoSymbolism,,,https://www.wikidata.org/entity/Q814207
 tai,台,terrace,Social,NoSymbolism,,,https://www.wikidata.org/entity/Q641406
-bin,鬓,temples (hair),HumanBodyOrMind,NoSymbolism,,,
+bin,鬓,temples (hair),HumanBodyOrMind,NoSymbolism,,,https://www.wikidata.org/entity/Q890356
 bei,杯,cup,Artifact,NoSymbolism,,,https://www.wikidata.org/entity/Q81727
 chentu,尘土,dust,Natural,NoSymbolism,,,
 guo,国,country,Social,NoSymbolism,,,https://www.wikidata.org/entity/Q6256
@@ -27,7 +27,7 @@ jiashu,家书,letter from home,Artifact,ConventionalSymbol,Nostalgic,,https://ww
 baitou,白头,white hair,HumanBodyOrMind,ConventionalSymbol,Grieving,,https://www.wikidata.org/entity/Q6933946
 zan,簪,hairpin,Artifact,NoSymbolism,,,https://www.wikidata.org/entity/Q1566584
 shugu,戍鼓,garrison drum,Artifact,NoSymbolism,,,https://www.wikidata.org/entity/Q11404
-ren,人,person,PersonFigure,NoSymbolism,,,
+ren,人,person,PersonFigure,NoSymbolism,,,https://www.wikidata.org/entity/Q5
 yansheng,雁声,call of the wild goose,Natural,ConventionalSymbol,Nostalgic,,
 lu,露,dew,Natural,NoSymbolism,,,https://www.wikidata.org/entity/Q41097
 yue,月,moon,Natural,ConventionalSymbol,Nostalgic,,https://www.wikidata.org/entity/Q405
@@ -41,43 +41,43 @@ zhi,枝,branch,Natural,NoSymbolism,,,https://www.wikidata.org/entity/Q2923673
 jun_addressee,君,you (respectful address),PersonFigure,NoSymbolism,,,
 yu,雨,rain,Natural,NoSymbolism,,,https://www.wikidata.org/entity/Q7925
 tianqi,天气,weather,Natural,NoSymbolism,,,https://www.wikidata.org/entity/Q11663
-song,松,pine,Natural,ConventionalSymbol,,,
-quan,泉,spring,Natural,NoSymbolism,,,
-shi,石,stone,Natural,NoSymbolism,,,
-zhu_bamboo,竹,bamboo,Natural,ConventionalSymbol,,,
+song,松,pine,Natural,ConventionalSymbol,,,https://www.wikidata.org/entity/Q12024
+quan,泉,spring,Natural,NoSymbolism,,,https://www.wikidata.org/entity/Q1881858
+shi,石,stone,Natural,NoSymbolism,,,https://www.wikidata.org/entity/Q22731
+zhu_bamboo,竹,bamboo,Natural,ConventionalSymbol,,,https://www.wikidata.org/entity/Q670887
 huannv,浣女,washerwoman,PersonFigure,NoSymbolism,,,
-lian,莲,lotus,Natural,ConventionalSymbol,,,
-yuzhou,渔舟,fishing boat,Artifact,NoSymbolism,,,
+lian,莲,lotus,Natural,ConventionalSymbol,,,https://www.wikidata.org/entity/Q16528
+yuzhou,渔舟,fishing boat,Artifact,NoSymbolism,,,https://www.wikidata.org/entity/Q1420024
 chunfang,春芳,spring blossoms,Natural,NoSymbolism,,,
-guihua,桂花,osmanthus blossoms,Natural,NoSymbolism,,,
+guihua,桂花,osmanthus blossoms,Natural,NoSymbolism,,,https://www.wikidata.org/entity/Q1209922
 ming,鸣,call,Natural,NoSymbolism,,,
-jian,涧,mountain stream,Natural,NoSymbolism,,,
-qin,琴,qin,Artifact,ConventionalSymbol,,,
+jian,涧,mountain stream,Natural,NoSymbolism,,,https://www.wikidata.org/entity/Q47521
+qin,琴,qin,Artifact,ConventionalSymbol,,,https://www.wikidata.org/entity/Q723720
 xiao,啸,whistling,HumanBodyOrMind,NoSymbolism,,,
 lin,林,forest,Natural,NoSymbolism,,,https://www.wikidata.org/entity/Q4421
-mian,眠,sleep,HumanBodyOrMind,NoSymbolism,,,
+mian,眠,sleep,HumanBodyOrMind,NoSymbolism,,,https://www.wikidata.org/entity/Q35831
 fengyusheng,风雨声,sound of wind and rain,Natural,NoSymbolism,,,
-jing,径,path,Social,NoSymbolism,,,
+jing,径,path,Social,NoSymbolism,,,https://www.wikidata.org/entity/Q3352369
 renzong,人踪,human traces,Social,NoSymbolism,,,
 zhou,舟,boat,Artifact,NoSymbolism,,,https://www.wikidata.org/entity/Q35872
 weng,翁,old man,PersonFigure,ConventionalSymbol,,,
 jiang,江,river,Natural,NoSymbolism,,,https://www.wikidata.org/entity/Q4022
 xue,雪,snow,Natural,NoSymbolism,,,https://www.wikidata.org/entity/Q7561
 guren,故人,old friend,PersonFigure,NoSymbolism,,,
-huanghelou,黄鹤楼,Yellow Crane Tower,Social,NoSymbolism,,legend: an immortal left from this tower on a yellow crane,
+huanghelou,黄鹤楼,Yellow Crane Tower,Social,NoSymbolism,,legend: an immortal left from this tower on a yellow crane,https://www.wikidata.org/entity/Q462372
 yanhua,烟花,misty spring blossoms,Natural,NoSymbolism,,,
-yangzhou,扬州,Yangzhou,Social,NoSymbolism,,,
-fan,帆,sail,Artifact,NoSymbolism,,,
-tianji,天际,horizon,Natural,NoSymbolism,,,
+yangzhou,扬州,Yangzhou,Social,NoSymbolism,,,https://www.wikidata.org/entity/Q57906
+fan,帆,sail,Artifact,NoSymbolism,,,https://www.wikidata.org/entity/Q25999
+tianji,天际,horizon,Natural,NoSymbolism,,,https://www.wikidata.org/entity/Q43261
 sheng,声,sound,Natural,NoSymbolism,,,https://www.wikidata.org/entity/Q11461
 huxi,呼吸,breath,HumanBodyOrMind,NoSymbolism,,,
 shu_tree,树,tree,Natural,NoSymbolism,,,https://www.wikidata.org/entity/Q10884
 geng,梗,plant stalk,Natural,ConventionalSymbol,,,
-guyuan,故园,old home,Social,NoSymbolism,,,
+guyuan,故园,old home,Social,NoSymbolism,,,https://www.wikidata.org/entity/Q20666188
 wu_weeds,芜,weeds,Natural,NoSymbolism,,,https://www.wikidata.org/entity/Q101879
-jun_cicada,君,you (the cicada),Natural,ConventionalSymbol,,,
+jun_cicada,君,you (the cicada),Natural,ConventionalSymbol,,,https://www.wikidata.org/entity/Q1947892
 yeyu,夜雨,night rain,Natural,NoSymbolism,,,
-chi,池,pond,Natural,NoSymbolism,,,
+chi,池,pond,Natural,NoSymbolism,,,https://www.wikidata.org/entity/Q3253281
 zhu_candle,烛,candle,Artifact,NoSymbolism,,,https://www.wikidata.org/entity/Q12888135
 biyu,碧玉,green jade,Artifact,NoSymbolism,,,https://www.wikidata.org/entity/Q175089
 sitao,丝绦,silk ribbon,Artifact,NoSymbolism,,,
@@ -88,7 +88,7 @@ chunfeng,春风,spring wind,Natural,ConventionalSymbol,Joyful,,
 jiandao,剪刀,scissors,Artifact,NoSymbolism,,,https://www.wikidata.org/entity/Q40847
 changan,长安,Chang'an,Social,NoSymbolism,,,https://www.wikidata.org/entity/Q6501000
 xiu,绣,embroidery,Artifact,NoSymbolism,,,https://www.wikidata.org/entity/Q18281
-shanding,山顶,hilltop,Natural,NoSymbolism,,,
+shanding,山顶,hilltop,Natural,NoSymbolism,,,https://www.wikidata.org/entity/Q207326
 qianmen,千门,palace gates,Artifact,NoSymbolism,,,https://www.wikidata.org/entity/Q53060
 qi,骑,rider,PersonFigure,NoSymbolism,,,
 chen,尘,dust,Natural,NoSymbolism,,,
@@ -100,7 +100,7 @@ huaping,画屏,painted screen,Artifact,NoSymbolism,,,https://www.wikidata.org/en
 shan_fan,扇,fan,Artifact,ConventionalSymbol,,,https://www.wikidata.org/entity/Q193220
 ying,萤,firefly,Natural,ConventionalSymbol,Desolate,,https://www.wikidata.org/entity/Q25420
 jie_step,阶,steps,Artifact,NoSymbolism,,,https://www.wikidata.org/entity/Q12511
-yese,夜色,night scenery,Natural,NoSymbolism,,,
+yese,夜色,night scenery,Natural,NoSymbolism,,,https://www.wikidata.org/entity/Q575
 shui,水,water,Natural,NoSymbolism,,,https://www.wikidata.org/entity/Q283
 qianniu,牵牛,Altair (Cowherd star),Natural,ConventionalSymbol,,牛郎织女传说,https://www.wikidata.org/entity/Q12975
 zhinv,织女,Vega (Weaver Girl star),Natural,ConventionalSymbol,,牛郎织女传说,https://www.wikidata.org/entity/Q3427
@@ -109,33 +109,33 @@ baidi,白帝,Baidi City,Social,NoSymbolism,,,https://www.wikidata.org/entity/Q80
 yun,云,cloud,Natural,NoSymbolism,,,https://www.wikidata.org/entity/Q8074
 jiangling,江陵,Jiangling,Social,NoSymbolism,,,https://www.wikidata.org/entity/Q1198838
 yuansheng,猿声,ape calls,Natural,ConventionalSymbol,Grieving,,
-chuang,床,bed,Artifact,NoSymbolism,,,
-shuang,霜,frost,Natural,ConventionalSymbol,Desolate,,
+chuang,床,bed,Artifact,NoSymbolism,,,https://www.wikidata.org/entity/Q42177
+shuang,霜,frost,Natural,ConventionalSymbol,Desolate,,https://www.wikidata.org/entity/Q27948795
 jisheng,鸡声,cock-crow,Natural,NoSymbolism,,,
 maodian,茅店,thatched inn,Social,NoSymbolism,,,
 renji,人迹,footprints,Social,NoSymbolism,,,
 banqiao,板桥,plank bridge,Social,NoSymbolism,,,
 huye,槲叶,oak leaf,Natural,NoSymbolism,,,
 shanlu,山路,mountain path,Natural,NoSymbolism,,,
-zhihua,枳花,trifoliate-orange flower,Natural,NoSymbolism,,,
+zhihua,枳花,trifoliate-orange flower,Natural,NoSymbolism,,,https://www.wikidata.org/entity/Q859433
 yiqiang,驿墙,post-station wall,Social,NoSymbolism,,,
 duling,杜陵,Duling,Social,NoSymbolism,,,
 huitang,回塘,winding pond,Natural,NoSymbolism,,,
-wu_crow,乌,crow,Natural,ConventionalSymbol,Desolate,,
-feng_maple,枫,maple,Natural,ConventionalSymbol,Grieving,,
+wu_crow,乌,crow,Natural,ConventionalSymbol,Desolate,,https://www.wikidata.org/entity/Q43365
+feng_maple,枫,maple,Natural,ConventionalSymbol,Grieving,,https://www.wikidata.org/entity/Q42292
 yuhuo,渔火,fishing light,Artifact,NoSymbolism,,,
-hanshansi,寒山寺,Cold Mountain Temple,Social,NoSymbolism,,,
+hanshansi,寒山寺,Cold Mountain Temple,Social,NoSymbolism,,,https://www.wikidata.org/entity/Q1146619
 zhongsheng,钟声,bell sound,Artifact,NoSymbolism,,,
 kechuan,客船,traveler's boat,Artifact,NoSymbolism,,,
 shanguang,山光,mountain light,Natural,NoSymbolism,,,
-fa,发,hair,HumanBodyOrMind,NoSymbolism,,,
+fa,发,hair,HumanBodyOrMind,NoSymbolism,,,https://www.wikidata.org/entity/Q28472
 xiliang,夕凉,evening coolness,Natural,NoSymbolism,,,
 xuan,轩,veranda or window,Social,NoSymbolism,,,
 xiang_fragrance,香,fragrance,Natural,NoSymbolism,,,
 xiang_sound,响,sound,Natural,NoSymbolism,,,
 zhengduo,征铎,travelling bell,Artifact,NoSymbolism,,,
-fu,凫,wild duck,Natural,NoSymbolism,,,
-yan,雁,wild goose,Natural,ConventionalSymbol,Nostalgic,,
-gusucheng,姑苏城,Suzhou,Social,NoSymbolism,,,
-yingzi,影子,shadow,Natural,NoSymbolism,,,
-yufu,渔夫,fisherman,PersonFigure,NoSymbolism,,,
+fu,凫,wild duck,Natural,NoSymbolism,,,https://www.wikidata.org/entity/Q25348
+yan,雁,wild goose,Natural,ConventionalSymbol,Nostalgic,,https://www.wikidata.org/entity/Q16529344
+gusucheng,姑苏城,Suzhou,Social,NoSymbolism,,,https://www.wikidata.org/entity/Q42622
+yingzi,影子,shadow,Natural,NoSymbolism,,,https://www.wikidata.org/entity/Q160020
+yufu,渔夫,fisherman,PersonFigure,NoSymbolism,,,https://www.wikidata.org/entity/Q331432
