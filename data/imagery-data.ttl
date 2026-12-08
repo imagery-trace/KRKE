@@ -2147,25 +2147,29 @@ line:yueyeyishedi_en_L8 a :Line ;
 
 per:he-zhizhang a foaf:Person ;
     rdfs:label "He Zhizhang"@en,
-        "贺知章"@zh .
+        "贺知章"@zh ;
+    owl:sameAs <https://www.wikidata.org/entity/Q1268388> .
 
 per:kiang-kanghu a foaf:Person ;
     rdfs:label "Kiang Kanghu"@en .
 
 per:liu-zongyuan a foaf:Person ;
     rdfs:label "Liu Zongyuan"@en,
-        "柳宗元"@zh .
+        "柳宗元"@zh ;
+    owl:sameAs <https://www.wikidata.org/entity/Q337773> .
 
 per:wen-tingyun a foaf:Person ;
     rdfs:label "Wen Tingyun"@en,
-        "温庭筠"@zh .
+        "温庭筠"@zh ;
+    owl:sameAs <https://www.wikidata.org/entity/Q1367928> .
 
 per:xu-yuan-chong a foaf:Person ;
     rdfs:label "Xu Yuan-chong"@en .
 
 per:zhang-ji a foaf:Person ;
     rdfs:label "Zhang Ji"@en,
-        "张继"@zh .
+        "张继"@zh ;
+    owl:sameAs <https://www.wikidata.org/entity/Q711236> .
 
 poem:chan a :Poem ;
     rdfs:label "A Cicada"@en,
@@ -6820,15 +6824,18 @@ line:zhulikuan_en_L4 a :Line ;
 
 per:du-mu a foaf:Person ;
     rdfs:label "Du Mu"@en,
-        "杜牧"@zh .
+        "杜牧"@zh ;
+    owl:sameAs <https://www.wikidata.org/entity/Q334095> .
 
 per:li-shangyin a foaf:Person ;
     rdfs:label "Li Shangyin"@en,
-        "李商隐"@zh .
+        "李商隐"@zh ;
+    owl:sameAs <https://www.wikidata.org/entity/Q203782> .
 
 per:meng-haoran a foaf:Person ;
     rdfs:label "Meng Haoran"@en,
-        "孟浩然"@zh .
+        "孟浩然"@zh ;
+    owl:sameAs <https://www.wikidata.org/entity/Q455589> .
 
 img:sheng a :Image ;
     rdfs:label "sound"@en,
@@ -7206,11 +7213,13 @@ line:zhulikuan_zh_L4 a :Line ;
 
 per:du-fu a foaf:Person ;
     rdfs:label "Du Fu"@en,
-        "杜甫"@zh .
+        "杜甫"@zh ;
+    owl:sameAs <https://www.wikidata.org/entity/Q33772> .
 
 per:li-bai a foaf:Person ;
     rdfs:label "Li Bai"@en,
-        "李白"@zh .
+        "李白"@zh ;
+    owl:sameAs <https://www.wikidata.org/entity/Q7071> .
 
 img:changjiang a :Image ;
     rdfs:label "Yangtze River"@en,
@@ -7581,7 +7590,8 @@ line:zhulikuan_en_L2 a :Line ;
 
 per:wang-wei a foaf:Person ;
     rdfs:label "Wang Wei"@en,
-        "王维"@zh .
+        "王维"@zh ;
+    owl:sameAs <https://www.wikidata.org/entity/Q313605> .
 
 line:chan_zh_L6 a :Line ;
     :connectionMode :Juxtaposed ;

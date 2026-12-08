@@ -13,7 +13,7 @@ The validator checks columns, unique IDs, references between tables, line number
 
 | File | Content | Status |
 |------|---------|--------|
-| `poems.csv` | 20 poems: titles, poet, genre, line count | filled |
+| `poems.csv` | 20 poems: titles, poet (with `poet_wikidata`), genre, line count | filled |
 | `lines.csv` | 110 Chinese lines; line-level feature columns (`connection_mode`, `connecting_device`, `has_emotional_turn`, `turn_description`, `has_parallelism`, `paradoxical_logic`) | text filled; features filled for `connection_mode` and `has_emotional_turn`, the other four columns not annotated |
 | `translations.csv` | One row per poem: cn-poetry.com address, licence stated by the site, retrieval date, translator where known, and `translator_basis` (required: how the translator was established, or why it is unknown) | filled |
 | `translation_lines.csv` | Translation lines aligned to source lines; only a short quotation (at most 8 words), the full text stays local (`extraction/source-translations/`) | filled |

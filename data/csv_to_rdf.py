@@ -59,7 +59,7 @@ def build_graph(tables):
 
     persons = {}
 
-    def person(zh, en):
+    def person(zh, en, wikidata=""):
         key = slug(en)
         node = iri("person", key)
         if key not in persons:
@@ -68,6 +68,8 @@ def build_graph(tables):
             if zh:
                 g.add((node, RDFS.label, Literal(zh, lang="zh")))
             g.add((node, RDFS.label, Literal(en, lang="en")))
+            if wikidata:
+                g.add((node, OWL.sameAs, URIRef(wikidata)))
         return node
 
     def provenance(node, row):
@@ -86,7 +88,7 @@ def build_graph(tables):
         g.add((poem, RDFS.label, Literal(r["title_zh"], lang="zh")))
         if r["title_en_site"]:
             g.add((poem, RDFS.label, Literal(r["title_en_site"], lang="en")))
-        g.add((poem, NS.author, person(r["poet_zh"], r["poet_en"])))
+        g.add((poem, NS.author, person(r["poet_zh"], r["poet_en"], r["poet_wikidata"])))
         if r["genre_zh"]:
             g.add((poem, NS.genre, Literal(r["genre_zh"])))
     for r in tables["lines"]["rows"]:

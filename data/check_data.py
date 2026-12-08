@@ -20,7 +20,7 @@ NS = Namespace("https://imagery-trace.github.io/KRKE/imagery#")
 
 # table -> (columns, id column)
 TABLES = {
-    "poems": (["poem_id", "title_zh", "title_en_site", "poet_zh", "poet_en", "genre_zh", "line_count", "dynasty"], "poem_id"),
+    "poems": (["poem_id", "title_zh", "title_en_site", "poet_zh", "poet_en", "genre_zh", "line_count", "dynasty", "poet_wikidata"], "poem_id"),
     "lines": (["line_id", "poem_id", "text_id", "line_no", "text_zh", "connection_mode", "connecting_device",
                "has_emotional_turn", "turn_description", "has_parallelism", "paradoxical_logic"], "line_id"),
     "translations": (["translation_id", "poem_id", "source_url", "translator", "translator_basis", "year", "license",
@@ -175,6 +175,13 @@ def check_tables(tables, vocab=None):
             err("translation_lines", r, f"unknown aligns_to_line_id '{r['aligns_to_line_id']}'")
         if words(r["short_quote"]) > MAX_QUOTE_WORDS:
             err("translation_lines", r, f"short_quote has more than {MAX_QUOTE_WORDS} words (store short quotations only)")
+
+    wd = {}
+    for r in tables["poems"]["rows"]:
+        if r["poet_wikidata"] and not r["poet_wikidata"].startswith("https://www.wikidata.org/entity/Q"):
+            err("poems", r, "poet_wikidata must be a Wikidata entity URL")
+        if wd.setdefault(r["poet_en"], r["poet_wikidata"]) != r["poet_wikidata"]:
+            err("poems", r, f"poet '{r['poet_en']}' has different poet_wikidata in other poems")
 
     # 5. images, realizations
     for r in tables["images"]["rows"]:

@@ -56,6 +56,7 @@ def m_no_outcome(t):       row(t, "renderings", "r1")["outcome"] = ""
 def m_no_annotator(t):     row(t, "realizations", "z1_moon")["annotator"] = ""
 def m_bad_url(t):          row(t, "translations", "jingyesi_en")["source_url"] = "https://example.com/x"
 def m_neither(t):          row(t, "renderings", "r5")["target_realization_id"] = ""
+def m_bad_poet_wd(t):      row(t, "poems", "jingyesi")["poet_wikidata"] = "https://example.com/Q7071"
 def m_no_basis(t):         row(t, "translations", "jingyesi_en")["translator_basis"] = ""
 
 MUTATIONS = [
@@ -64,6 +65,7 @@ MUTATIONS = [
     ("line numbers with a gap", m_line_gap, "not 1..n"),
     ("value outside the vocabulary", m_bad_value, "not a SensoryModality"),
     ("presence outside the vocabulary", m_bad_presence, "not a Presence"),
+    ("poet_wikidata not a Wikidata URL", m_bad_poet_wd, "poet_wikidata must be"),
     ("Omitted with a target (N1)", m_omitted_target, "(N1)"),
     ("Added with a source (N2)", m_added_source, "(N2)"),
     ("unknown image_id", m_unknown_image, "unknown image_id"),
