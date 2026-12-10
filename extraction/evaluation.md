@@ -72,7 +72,7 @@ The final human-verified dataset serves as the comparison reference, rather than
 
 ### 3.1 Image identification and human revision
 
-The LLM-generated draft was compared with the final annotations of the four pilot poems.
+The LLM draft was written by Claude, an AI assistant, following codebook v0.3 (`annotations/pilot/claude-v0.3/`). It was compared with the final annotations of the four pilot poems.
 
 | Metric | Result |
 |---|---:|
@@ -141,7 +141,7 @@ The percentages are calculated over 42 matched Chinese image realizations, follo
 
 Referent category was not annotated during the pilot. Presence was introduced in Codebook v0.3 and was therefore not annotated by B and C, who used v0.2. As specified in the generated agreement report, these fields are excluded from the revision counts (Unchanged and Changed), pairwise comparisons, and disagreement list. Presence agreement between the LLM draft and the final data is nevertheless reported separately in the table above.
 
-The relatively low agreement for `symbolism` is particularly notable. The LLM draft left this field empty for many images, whereas the final annotations supplied additional values. Consequently, the result reflects annotation completeness as well as differences in classification.
+The relatively low agreement for `symbolism` is particularly notable. The LLM draft left this field empty for most images, whereas the final annotations supplied additional values. Consequently, the result reflects annotation completeness as well as differences in classification.
 
 These findings suggest that culturally specific and interpretative properties require particular attention during human review. They do not establish independent measures of LLM classification accuracy.
 
@@ -151,11 +151,11 @@ These findings suggest that culturally specific and interpretative properties re
 
 During the main annotation stage, the 16 poems were divided into three groups.
 
-| Group | Annotators | Poems | Matched realizations | Positive specific agreement |
-|---|---|---:|---:|---:|
-| Group 1 | A and B | 4 | 36 | 0.94 |
-| Group 2 | B and C | 6 | 42 | 0.92 |
-| Group 3 | A and C | 6 | 37 | 0.86 |
+| Group | Annotators | Adjudicated by | Poems | Matched realizations | Positive specific agreement |
+|---|---|---|---:|---:|---:|
+| Group 1 | A and B | C | 4 | 36 | 0.94 |
+| Group 2 | B and C | A | 6 | 42 | 0.92 |
+| Group 3 | A and C | B | 6 | 37 | 0.86 |
 
 Across the three groups, 115 matched Chinese image realizations were compared.
 
@@ -192,7 +192,7 @@ These differences highlight the influence of annotation completeness and missing
 
 The adjudication process addressed differences in image identification, segmentation, naming, and attribute assignment.
 
-A third annotator reviewed the disagreements in each group, and the final dataset was constructed by correcting the selected base annotation tables.
+A third annotator reviewed the disagreements in each group. The final dataset was built from one annotator's table per group (B's for group 1, C's for groups 2 and 3) and then corrected according to the adjudication.
 
 Human adjudication therefore contributed to:
 
@@ -229,9 +229,33 @@ It also cannot assign sensory, symbolic, contextual, or translation-related attr
 
 The dictionary baseline and the LLM pilot results are based on different evaluation scopes. Their overall scores should therefore not be treated as a direct performance comparison.
 
-## 6. Limitations and Conclusion
+## 6. Checks of the Linked Data
 
-### 6.1 Limitations
+Two parts of the data point outside the project: the Wikidata links of the images and the translators of the English texts. Both were checked by B on 2026-12-10.
+
+### 6.1 Wikidata links
+
+132 of the 140 images link to a Wikidata item. Each link also says how close the item is: 67 are exact (the same concept), 46 close (nearly the same, with a difference the note states) and 19 broad (the item is a wider concept, such as *rain* for 夜雨). The other 8 images have no link, because no item fits and a wrong link would be worse than none.
+
+Every linked item was fetched again from the Wikidata API: all exist, and none is a redirect or a disambiguation page. For new or replaced links, the label, the description and the class of the item were read; for places, also the administrative unit. In this check 33 links were added and 6 replaced. The validator (`../data/check_data.py`) requires a level for every link and lets only one image mark a given item exact, since `skos:exactMatch` is transitive. The candidates were proposed with the help of Claude; B decided every link and level. The reason for each link, and for each missing one, is in [wikidata-candidates.md](wikidata-candidates.md).
+
+### 6.2 Translators
+
+cn-poetry.com names a translator on only two of the twenty pages. Each English text was therefore compared line by line with Witter Bynner's *The Jade Mountain* (New York: Knopf, 1929), using the Wikisource transcription of its 1945 printing, a reprint of the 1929 edition.
+
+| Result | Translations |
+|---|---:|
+| Bynner, the same text word for word | 14 |
+| Xu Yuan-chong, as credited on the page | 1 |
+| Translator not identified | 5 |
+
+In the fourteen, the only differences are punctuation, capitals and two place names in a newer spelling (Yangzhou, Suzhou). One of the fourteen pages credits Kiang Kanghu; the book was translated by Bynner from Kiang's texts. Of the five, 早发白帝城 is in the book in a different version, and the other four are not in the book. The page that credits Xu Yuan-chong (蝉) no longer exists, and on 2026-12-10 the Wayback Machine had no copy of it. The book page and the reasoning for each poem are in `translator_basis` in [translations.csv](../data/translations.csv).
+
+The check matters for two reasons. The results describe this one set of translations, made by different people. And because Bynner's translations may still be in copyright, the full English texts are not published here.
+
+## 7. Limitations and Conclusion
+
+### 7.1 Limitations
 
 Several limitations must be considered when interpreting the evaluation:
 
@@ -243,17 +267,13 @@ Several limitations must be considered when interpreting the evaluation:
 - The limited corpus size restricts the generalizability of the findings.
 - Literary interpretation, particularly symbolism and contextual tone, remains subject to human judgment.
 
-### 6.2 Conclusion
+### 7.2 Conclusion
 
-The evaluation demonstrates the usefulness of LLM-assisted annotation as a starting point for knowledge extraction from Tang poetry.
+The LLM draft was a useful start. In the pilot it contained every image of the final data, though the final pilot data grew out of the draft. But 30 of its 42 images (71%) had at least one field changed in review, and the fields that need interpretation, symbolism and contextual tone, are also where the annotators agree least.
 
-However, the substantial proportion of revised annotations and the lower agreement observed for interpretative fields highlight the continuing importance of human expertise.
+So the draft could not replace independent annotation or adjudication. These figures describe that human-in-the-loop workflow, not the accuracy of the LLM on its own.
 
-The combination of LLM-assisted drafting, independent human annotation, and collaborative adjudication supports the construction of a more consistent and interpretable knowledge graph.
-
-The evaluation should therefore be understood as an assessment of a human-in-the-loop annotation workflow rather than an independent benchmark of LLM performance.
-
-## 7. Reproducibility
+## 8. Reproducibility
 
 The evaluation can be reproduced from the repository root using:
 
