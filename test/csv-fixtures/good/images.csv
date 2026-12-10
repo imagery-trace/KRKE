@@ -1,4 +1,4 @@
-image_id,label_zh,label_en,referent_category,symbolism,conventional_connotation,allusion_source,wikidata_or_wordnet
-moon,月,moon,Natural,NoSymbolism,Nostalgic,,
-frost,霜,frost,Natural,NoSymbolism,,,
-home,故乡,home,Social,NoSymbolism,Nostalgic,,
+image_id,label_zh,label_en,referent_category,symbolism,conventional_connotation,allusion_source,wikidata_or_wordnet,wikidata_match
+moon,月,moon,Natural,NoSymbolism,Nostalgic,,https://www.wikidata.org/entity/Q405,exact
+frost,霜,frost,Natural,NoSymbolism,,,https://www.wikidata.org/entity/Q27948795,close
+home,故乡,home,Social,NoSymbolism,Nostalgic,,https://www.wikidata.org/entity/Q7743,broad

@@ -18,7 +18,7 @@ sys.path.insert(0, str(ROOT / "data"))
 
 from check_data import check_tables, load_tables, vocabulary  # noqa: E402
 from csv_to_rdf import build_graph, convert  # noqa: E402
-from rdflib import Graph  # noqa: E402
+from rdflib import Graph, Namespace  # noqa: E402
 
 FIXTURE = ROOT / "test" / "csv-fixtures" / "good"
 ONTOLOGY = ROOT / "ontology" / "imagery.ttl"
@@ -58,6 +58,14 @@ def m_bad_url(t):          row(t, "translations", "jingyesi_en")["source_url"] =
 def m_neither(t):          row(t, "renderings", "r5")["target_realization_id"] = ""
 def m_bad_poet_wd(t):      row(t, "poems", "jingyesi")["poet_wikidata"] = "https://example.com/Q7071"
 def m_no_basis(t):         row(t, "translations", "jingyesi_en")["translator_basis"] = ""
+def m_match_no_link(t):    row(t, "images", "moon")["wikidata_or_wordnet"] = ""
+def m_link_no_match(t):    row(t, "images", "moon")["wikidata_match"] = ""
+def m_bad_match(t):        row(t, "images", "moon")["wikidata_match"] = "narrow"
+
+
+def m_double_exact(t):
+    frost = row(t, "images", "frost")
+    frost["wikidata_or_wordnet"], frost["wikidata_match"] = row(t, "images", "moon")["wikidata_or_wordnet"], "exact"
 
 MUTATIONS = [
     ("unknown poem_id", m_unknown_poem, "unknown poem_id"),
@@ -79,6 +87,10 @@ MUTATIONS = [
     ("source_url not from cn-poetry.com", m_bad_url, "cn-poetry.com address"),
     ("neither source nor target (N3)", m_neither, "(N3)"),
     ("translation without translator_basis", m_no_basis, "missing value in 'translator_basis'"),
+    ("wikidata_match without a link", m_match_no_link, "wikidata_match given without a link"),
+    ("link without wikidata_match", m_link_no_match, "wikidata_match must be one of"),
+    ("wikidata_match outside exact, close, broad", m_bad_match, "wikidata_match must be one of"),
+    ("one link marked exact by two images", m_double_exact, "also marks exact"),
 ]
 
 
@@ -105,6 +117,13 @@ def main():
     g += build_graph(good)
     a1 = list(g.query((ROOT / "queries" / "A1_omitted_images_per_poem.rq").read_text(encoding="utf-8")))
     report(len(a1) == 1 and int(a1[0][1]) == 1, "converted fixture: A1 finds 1 omitted image", f"got {a1}")
+    skos = Namespace("http://www.w3.org/2004/02/skos/core#")
+    img = Namespace("https://imagery-trace.github.io/KRKE/data/image/")
+    wd = Namespace("https://www.wikidata.org/entity/")
+    report((img.moon, skos.exactMatch, wd.Q405) in g and (img.frost, skos.closeMatch, wd.Q27948795) in g
+           and (img.home, skos.broadMatch, wd.Q7743) in g
+           and not any(g.triples((img.moon, skos.closeMatch, None))),
+           "converted fixture: wikidata_match gives skos:exactMatch, closeMatch and broadMatch")
     for n in ("N1_omitted_with_target", "N2_added_with_source", "N3_rendering_without_realization", "N4_rendering_without_outcome"):
         rows = list(g.query((ROOT / "queries" / f"{n}.rq").read_text(encoding="utf-8")))
         report(len(rows) == 0, f"converted fixture: {n} finds nothing", f"got {len(rows)} rows")

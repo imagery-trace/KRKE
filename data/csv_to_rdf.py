@@ -159,7 +159,9 @@ def build_graph(tables):
         if r["allusion_source"]:
             g.add((img, NS.allusionSource, Literal(r["allusion_source"])))
         if r["wikidata_or_wordnet"]:
-            g.add((img, SKOS.closeMatch, URIRef(r["wikidata_or_wordnet"])))
+            # how close the linked concept is: data/README.md and extraction/wikidata-candidates.md
+            match = {"exact": SKOS.exactMatch, "close": SKOS.closeMatch, "broad": SKOS.broadMatch}[r["wikidata_match"]]
+            g.add((img, match, URIRef(r["wikidata_or_wordnet"])))
 
     # realizations
     for r in tables["realizations"]["rows"]:

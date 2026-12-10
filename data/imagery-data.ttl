@@ -1992,39 +1992,42 @@ rend:zhulikuan_r_L4_yue a :ImageRendering ;
 img:caifeng a :Image ;
     rdfs:label "tailor"@en,
         "裁缝"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q242468> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q242468> ;
     :referentCategory :PersonFigure ;
     :symbolism :NoSymbolism .
 
 img:changan a :Image ;
     rdfs:label "Chang'an"@en,
         "长安"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q6501000> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q6501000> ;
     :referentCategory :Social ;
     :symbolism :NoSymbolism .
 
 img:cheng a :Image ;
     rdfs:label "city"@en,
         "城"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q515> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q515> ;
     :referentCategory :Social ;
     :symbolism :NoSymbolism .
 
 img:chentu a :Image ;
     rdfs:label "dust"@en,
         "尘土"@zh ;
+    skos:closeMatch <https://www.wikidata.org/entity/Q165632> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
 img:chunfang a :Image ;
     rdfs:label "spring blossoms"@en,
         "春芳"@zh ;
+    skos:broadMatch <https://www.wikidata.org/entity/Q506> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
 img:huxi a :Image ;
     rdfs:label "breath"@en,
         "呼吸"@zh ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q9530> ;
     :referentCategory :HumanBodyOrMind ;
     :symbolism :NoSymbolism .
 
@@ -2038,21 +2041,21 @@ img:jia a :Image ;
 img:lin a :Image ;
     rdfs:label "forest"@en,
         "林"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q4421> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q4421> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
 img:ma a :Image ;
     rdfs:label "horse"@en,
         "马"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q726> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q726> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
 img:pubu a :Image ;
     rdfs:label "waterfall"@en,
         "瀑布"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q34038> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q34038> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
@@ -2065,7 +2068,7 @@ img:qiuguang a :Image ;
 img:shui a :Image ;
     rdfs:label "water"@en,
         "水"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q283> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q283> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
@@ -2079,7 +2082,7 @@ img:tianhe a :Image ;
 img:tianqi a :Image ;
     rdfs:label "weather"@en,
         "天气"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q11663> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q11663> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
@@ -2094,7 +2097,7 @@ img:yan a :Image ;
 img:yingzi a :Image ;
     rdfs:label "shadow"@en,
         "影子"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q160020> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q160020> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
@@ -5934,14 +5937,14 @@ txt:zhulikuan_zh a :SourceText ;
 img:baidi a :Image ;
     rdfs:label "Baidi City"@en,
         "白帝"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q803709> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q803709> ;
     :referentCategory :Social ;
     :symbolism :NoSymbolism .
 
 img:baitou a :Image ;
     rdfs:label "white hair"@en,
         "白头"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q6933946> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q6933946> ;
     :conventionalConnotation :Grieving ;
     :referentCategory :HumanBodyOrMind ;
     :symbolism :ConventionalSymbol .
@@ -5949,27 +5952,28 @@ img:baitou a :Image ;
 img:banqiao a :Image ;
     rdfs:label "plank bridge"@en,
         "板桥"@zh ;
+    skos:closeMatch <https://www.wikidata.org/entity/Q428759> ;
     :referentCategory :Social ;
     :symbolism :NoSymbolism .
 
 img:bei a :Image ;
     rdfs:label "cup"@en,
         "杯"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q81727> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q81727> ;
     :referentCategory :Artifact ;
     :symbolism :NoSymbolism .
 
 img:bin a :Image ;
     rdfs:label "temples (hair)"@en,
         "鬓"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q890356> ;
+    skos:broadMatch <https://www.wikidata.org/entity/Q28472> ;
     :referentCategory :HumanBodyOrMind ;
     :symbolism :NoSymbolism .
 
 img:bing_illness a :Image ;
     rdfs:label "illness"@en,
         "病"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q814207> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q814207> ;
     :referentCategory :HumanBodyOrMind ;
     :symbolism :NoSymbolism .
 
@@ -5983,33 +5987,35 @@ img:biyu a :Image ;
 img:cao a :Image ;
     rdfs:label "grass"@en,
         "草"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q643352> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q643352> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
 img:chen a :Image ;
     rdfs:label "dust"@en,
         "尘"@zh ;
+    skos:closeMatch <https://www.wikidata.org/entity/Q165632> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
 img:chi a :Image ;
     rdfs:label "pond"@en,
         "池"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q3253281> ;
+    skos:closeMatch <https://www.wikidata.org/entity/Q12719646> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
 img:chuang a :Image ;
     rdfs:label "bed"@en,
         "床"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q42177> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q42177> ;
     :referentCategory :Artifact ;
     :symbolism :NoSymbolism .
 
 img:chunfeng a :Image ;
     rdfs:label "spring wind"@en,
         "春风"@zh ;
+    skos:broadMatch <https://www.wikidata.org/entity/Q8094> ;
     :conventionalConnotation :Joyful ;
     :referentCategory :Natural ;
     :symbolism :ConventionalSymbol .
@@ -6017,7 +6023,7 @@ img:chunfeng a :Image ;
 img:di a :Image ;
     rdfs:label "younger brother"@en,
         "弟"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q10291472> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q10291472> ;
     :referentCategory :PersonFigure ;
     :symbolism :NoSymbolism .
 
@@ -6030,28 +6036,28 @@ img:duling a :Image ;
 img:fa a :Image ;
     rdfs:label "hair"@en,
         "发"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q28472> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q28472> ;
     :referentCategory :HumanBodyOrMind ;
     :symbolism :NoSymbolism .
 
 img:fan a :Image ;
     rdfs:label "sail"@en,
         "帆"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q25999> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q25999> ;
     :referentCategory :Artifact ;
     :symbolism :NoSymbolism .
 
 img:feizi a :Image ;
     rdfs:label "imperial consort"@en,
         "妃子"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q2719946> ;
+    skos:closeMatch <https://www.wikidata.org/entity/Q122911686> ;
     :referentCategory :PersonFigure ;
     :symbolism :NoSymbolism .
 
 img:feng_maple a :Image ;
     rdfs:label "maple"@en,
         "枫"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q42292> ;
+    skos:broadMatch <https://www.wikidata.org/entity/Q42292> ;
     :conventionalConnotation :Grieving ;
     :referentCategory :Natural ;
     :symbolism :ConventionalSymbol .
@@ -6059,26 +6065,28 @@ img:feng_maple a :Image ;
 img:fenghuo a :Image ;
     rdfs:label "beacon fire"@en,
         "烽火"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q702472> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q702472> ;
     :referentCategory :Artifact ;
     :symbolism :ConventionalSymbol .
 
 img:fengyusheng a :Image ;
     rdfs:label "sound of wind and rain"@en,
         "风雨声"@zh ;
+    skos:broadMatch <https://www.wikidata.org/entity/Q11461> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
 img:fu a :Image ;
     rdfs:label "wild duck"@en,
         "凫"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q25348> ;
+    skos:broadMatch <https://www.wikidata.org/entity/Q3736439> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
 img:geng a :Image ;
     rdfs:label "plant stalk"@en,
         "梗"@zh ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q134267> ;
     :referentCategory :Natural ;
     :symbolism :ConventionalSymbol .
 
@@ -6113,7 +6121,7 @@ img:guyuan a :Image ;
 img:hanshansi a :Image ;
     rdfs:label "Cold Mountain Temple"@en,
         "寒山寺"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q1146619> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q1146619> ;
     :referentCategory :Social ;
     :symbolism :NoSymbolism .
 
@@ -6127,7 +6135,7 @@ img:he a :Image ;
 img:huanghelou a :Image ;
     rdfs:label "Yellow Crane Tower"@en,
         "黄鹤楼"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q462372> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q462372> ;
     :allusionSource "legend: an immortal left from this tower on a yellow crane" ;
     :referentCategory :Social ;
     :symbolism :NoSymbolism .
@@ -6135,6 +6143,7 @@ img:huanghelou a :Image ;
 img:huannv a :Image ;
     rdfs:label "washerwoman"@en,
         "浣女"@zh ;
+    skos:closeMatch <https://www.wikidata.org/entity/Q16624872> ;
     :referentCategory :PersonFigure ;
     :symbolism :NoSymbolism .
 
@@ -6148,12 +6157,14 @@ img:huaping a :Image ;
 img:huitang a :Image ;
     rdfs:label "winding pond"@en,
         "回塘"@zh ;
+    skos:closeMatch <https://www.wikidata.org/entity/Q12719646> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
 img:huye a :Image ;
     rdfs:label "oak leaf"@en,
         "槲叶"@zh ;
+    skos:closeMatch <https://www.wikidata.org/entity/Q96653973> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
@@ -6167,7 +6178,7 @@ img:jian a :Image ;
 img:jiandao a :Image ;
     rdfs:label "scissors"@en,
         "剪刀"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q40847> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q40847> ;
     :referentCategory :Artifact ;
     :symbolism :NoSymbolism .
 
@@ -6181,7 +6192,7 @@ img:jiang a :Image ;
 img:jiangling a :Image ;
     rdfs:label "Jiangling"@en,
         "江陵"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q1198838> ;
+    skos:closeMatch <https://www.wikidata.org/entity/Q113491692> ;
     :referentCategory :Social ;
     :symbolism :NoSymbolism .
 
@@ -6196,7 +6207,7 @@ img:jiashu a :Image ;
 img:jie_step a :Image ;
     rdfs:label "steps"@en,
         "阶"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q12511> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q12511> ;
     :referentCategory :Artifact ;
     :symbolism :NoSymbolism .
 
@@ -6210,40 +6221,42 @@ img:jing a :Image ;
 img:jisheng a :Image ;
     rdfs:label "cock-crow"@en,
         "鸡声"@zh ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q21050826> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
 img:jun_cicada a :Image ;
     rdfs:label "you (the cicada)"@en,
         "君"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q1947892> ;
+    skos:broadMatch <https://www.wikidata.org/entity/Q1947892> ;
     :referentCategory :Natural ;
     :symbolism :ConventionalSymbol .
 
 img:kechuan a :Image ;
     rdfs:label "traveler's boat"@en,
         "客船"@zh ;
+    skos:closeMatch <https://www.wikidata.org/entity/Q2055880> ;
     :referentCategory :Artifact ;
     :symbolism :NoSymbolism .
 
 img:lei a :Image ;
     rdfs:label "tears"@en,
         "泪"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q76469> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q76469> ;
     :referentCategory :HumanBodyOrMind ;
     :symbolism :NoSymbolism .
 
 img:lian a :Image ;
     rdfs:label "lotus"@en,
         "莲"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q16528> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q16528> ;
     :referentCategory :Natural ;
     :symbolism :ConventionalSymbol .
 
 img:lizhi a :Image ;
     rdfs:label "lychee"@en,
         "荔枝"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q13182> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q105428070> ;
     :allusionSource "《唐书·杨贵妃传》妃嗜荔枝,置骑传送" ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
@@ -6251,6 +6264,7 @@ img:lizhi a :Image ;
 img:luomu a :Image ;
     rdfs:label "falling leaves"@en,
         "落木"@zh ;
+    skos:broadMatch <https://www.wikidata.org/entity/Q33971> ;
     :conventionalConnotation :Desolate ;
     :referentCategory :Natural ;
     :symbolism :ConventionalSymbol .
@@ -6258,19 +6272,21 @@ img:luomu a :Image ;
 img:maodian a :Image ;
     rdfs:label "thatched inn"@en,
         "茅店"@zh ;
+    skos:closeMatch <https://www.wikidata.org/entity/Q256020> ;
     :referentCategory :Social ;
     :symbolism :NoSymbolism .
 
 img:mian a :Image ;
     rdfs:label "sleep"@en,
         "眠"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q35831> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q35831> ;
     :referentCategory :HumanBodyOrMind ;
     :symbolism :NoSymbolism .
 
 img:ming a :Image ;
     rdfs:label "call"@en,
         "鸣"@zh ;
+    skos:closeMatch <https://www.wikidata.org/entity/Q1126556> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
@@ -6284,26 +6300,28 @@ img:mu a :Image ;
 img:nanguo a :Image ;
     rdfs:label "the south"@en,
         "南国"@zh ;
+    skos:closeMatch <https://www.wikidata.org/entity/Q1038564> ;
     :referentCategory :Social ;
     :symbolism :NoSymbolism .
 
 img:qi a :Image ;
     rdfs:label "rider"@en,
         "骑"@zh ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q109442873> ;
     :referentCategory :PersonFigure ;
     :symbolism :NoSymbolism .
 
 img:qianmen a :Image ;
     rdfs:label "palace gates"@en,
         "千门"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q53060> ;
+    skos:broadMatch <https://www.wikidata.org/entity/Q53060> ;
     :referentCategory :Artifact ;
     :symbolism :NoSymbolism .
 
 img:qianniu a :Image ;
     rdfs:label "Altair (Cowherd star)"@en,
         "牵牛"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q12975> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q12975> ;
     :allusionSource "牛郎织女传说" ;
     :referentCategory :Natural ;
     :symbolism :ConventionalSymbol .
@@ -6318,33 +6336,35 @@ img:quan a :Image ;
 img:renji a :Image ;
     rdfs:label "footprints"@en,
         "人迹"@zh ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q2562511> ;
     :referentCategory :Social ;
     :symbolism :NoSymbolism .
 
 img:renzong a :Image ;
     rdfs:label "human traces"@en,
         "人踪"@zh ;
+    skos:closeMatch <https://www.wikidata.org/entity/Q2562511> ;
     :referentCategory :Social ;
     :symbolism :NoSymbolism .
 
 img:sha a :Image ;
     rdfs:label "sand"@en,
         "沙"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q34679> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q34679> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
 img:shan_fan a :Image ;
     rdfs:label "fan"@en,
         "扇"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q193220> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q193220> ;
     :referentCategory :Artifact ;
     :symbolism :ConventionalSymbol .
 
 img:shanding a :Image ;
     rdfs:label "hilltop"@en,
         "山顶"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q207326> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q207326> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
@@ -6357,6 +6377,7 @@ img:shanguang a :Image ;
 img:shanlu a :Image ;
     rdfs:label "mountain path"@en,
         "山路"@zh ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q1497067> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
@@ -6370,27 +6391,28 @@ img:shi a :Image ;
 img:shu_letter a :Image ;
     rdfs:label "letter"@en,
         "书"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q133492> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q133492> ;
     :referentCategory :Artifact ;
     :symbolism :NoSymbolism .
 
 img:shugu a :Image ;
     rdfs:label "garrison drum"@en,
         "戍鼓"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q11404> ;
+    skos:broadMatch <https://www.wikidata.org/entity/Q11404> ;
     :referentCategory :Artifact ;
     :symbolism :NoSymbolism .
 
 img:sitao a :Image ;
     rdfs:label "silk ribbon"@en,
         "丝绦"@zh ;
+    skos:closeMatch <https://www.wikidata.org/entity/Q6918773> ;
     :referentCategory :Artifact ;
     :symbolism :NoSymbolism .
 
 img:song a :Image ;
     rdfs:label "pine"@en,
         "松"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q12024> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q12024> ;
     :referentCategory :Natural ;
     :symbolism :ConventionalSymbol .
 
@@ -6404,27 +6426,28 @@ img:tai a :Image ;
 img:tianji a :Image ;
     rdfs:label "horizon"@en,
         "天际"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q43261> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q43261> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
 img:tiao a :Image ;
     rdfs:label "twig"@en,
         "条"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q11162356> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q11162356> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
 img:weng a :Image ;
     rdfs:label "old man"@en,
         "翁"@zh ;
+    skos:broadMatch <https://www.wikidata.org/entity/Q2191986> ;
     :referentCategory :PersonFigure ;
     :symbolism :ConventionalSymbol .
 
 img:wu_crow a :Image ;
     rdfs:label "crow"@en,
         "乌"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q43365> ;
+    skos:broadMatch <https://www.wikidata.org/entity/Q43365> ;
     :conventionalConnotation :Desolate ;
     :referentCategory :Natural ;
     :symbolism :ConventionalSymbol .
@@ -6439,18 +6462,21 @@ img:wu_weeds a :Image ;
 img:xiang_fragrance a :Image ;
     rdfs:label "fragrance"@en,
         "香"@zh ;
+    skos:broadMatch <https://www.wikidata.org/entity/Q485537> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
 img:xiang_sound a :Image ;
     rdfs:label "sound"@en,
         "响"@zh ;
+    skos:broadMatch <https://www.wikidata.org/entity/Q11461> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
 img:xiao a :Image ;
     rdfs:label "whistling"@en,
         "啸"@zh ;
+    skos:closeMatch <https://www.wikidata.org/entity/Q864184> ;
     :referentCategory :HumanBodyOrMind ;
     :symbolism :NoSymbolism .
 
@@ -6476,26 +6502,28 @@ img:xuan a :Image ;
 img:xue a :Image ;
     rdfs:label "snow"@en,
         "雪"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q7561> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q7561> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
 img:yangzhou a :Image ;
     rdfs:label "Yangzhou"@en,
         "扬州"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q57906> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q57906> ;
     :referentCategory :Social ;
     :symbolism :NoSymbolism .
 
 img:yanhua a :Image ;
     rdfs:label "misty spring blossoms"@en,
         "烟花"@zh ;
+    skos:broadMatch <https://www.wikidata.org/entity/Q506> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
 img:yansheng a :Image ;
     rdfs:label "call of the wild goose"@en,
         "雁声"@zh ;
+    skos:broadMatch <https://www.wikidata.org/entity/Q1126556> ;
     :conventionalConnotation :Nostalgic ;
     :referentCategory :Natural ;
     :symbolism :ConventionalSymbol .
@@ -6503,7 +6531,7 @@ img:yansheng a :Image ;
 img:ye a :Image ;
     rdfs:label "leaf"@en,
         "叶"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q33971> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q33971> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
@@ -6517,7 +6545,7 @@ img:yese a :Image ;
 img:ying a :Image ;
     rdfs:label "firefly"@en,
         "萤"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q25420> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q25420> ;
     :conventionalConnotation :Desolate ;
     :referentCategory :Natural ;
     :symbolism :ConventionalSymbol .
@@ -6531,14 +6559,14 @@ img:yiqiang a :Image ;
 img:yu a :Image ;
     rdfs:label "rain"@en,
         "雨"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q7925> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q7925> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
 img:yuan a :Image ;
     rdfs:label "ape"@en,
         "猿"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q185939> ;
+    skos:broadMatch <https://www.wikidata.org/entity/Q185939> ;
     :conventionalConnotation :Grieving ;
     :referentCategory :Natural ;
     :symbolism :ConventionalSymbol .
@@ -6559,7 +6587,7 @@ img:yuhuo a :Image ;
 img:yun a :Image ;
     rdfs:label "cloud"@en,
         "云"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q8074> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q8074> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
@@ -6573,20 +6601,21 @@ img:yuzhou a :Image ;
 img:zan a :Image ;
     rdfs:label "hairpin"@en,
         "簪"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q1566584> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q1566584> ;
     :referentCategory :Artifact ;
     :symbolism :NoSymbolism .
 
 img:zhengduo a :Image ;
     rdfs:label "travelling bell"@en,
         "征铎"@zh ;
+    skos:broadMatch <https://www.wikidata.org/entity/Q101401> ;
     :referentCategory :Artifact ;
     :symbolism :NoSymbolism .
 
 img:zhi a :Image ;
     rdfs:label "branch"@en,
         "枝"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q2923673> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q2923673> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
@@ -6600,7 +6629,7 @@ img:zhihua a :Image ;
 img:zhinv a :Image ;
     rdfs:label "Vega (Weaver Girl star)"@en,
         "织女"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q3427> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q3427> ;
     :allusionSource "牛郎织女传说" ;
     :referentCategory :Natural ;
     :symbolism :ConventionalSymbol .
@@ -6608,6 +6637,7 @@ img:zhinv a :Image ;
 img:zhongsheng a :Image ;
     rdfs:label "bell sound"@en,
         "钟声"@zh ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q15859638> ;
     :referentCategory :Artifact ;
     :symbolism :NoSymbolism .
 
@@ -6840,7 +6870,7 @@ per:meng-haoran a foaf:Person ;
 img:sheng a :Image ;
     rdfs:label "sound"@en,
         "声"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q11461> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q11461> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
@@ -7224,20 +7254,21 @@ per:li-bai a foaf:Person ;
 img:changjiang a :Image ;
     rdfs:label "Yangtze River"@en,
         "长江"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q5413> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q5413> ;
     :referentCategory :Natural ;
     :symbolism :ConventionalSymbol .
 
 img:feng_wind a :Image ;
     rdfs:label "wind"@en,
         "风"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q8094> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q8094> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
 img:guren a :Image ;
     rdfs:label "old friend"@en,
         "故人"@zh ;
+    skos:closeMatch <https://www.wikidata.org/entity/Q17297777> ;
     :referentCategory :PersonFigure ;
     :symbolism :NoSymbolism .
 
@@ -7251,7 +7282,7 @@ img:hongdou a :Image ;
 img:hua a :Image ;
     rdfs:label "flower"@en,
         "花"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q506> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q506> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
@@ -7264,61 +7295,63 @@ img:jun_addressee a :Image ;
 img:ke a :Image ;
     rdfs:label "traveler"@en,
         "客"@zh ;
+    skos:closeMatch <https://www.wikidata.org/entity/Q12356615> ;
     :referentCategory :PersonFigure ;
     :symbolism :ConventionalSymbol .
 
 img:lu a :Image ;
     rdfs:label "dew"@en,
         "露"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q41097> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q41097> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
 img:qin a :Image ;
     rdfs:label "qin"@en,
         "琴"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q723720> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q723720> ;
     :referentCategory :Artifact ;
     :symbolism :ConventionalSymbol .
 
 img:shu_tree a :Image ;
     rdfs:label "tree"@en,
         "树"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q10884> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q10884> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
 img:tian a :Image ;
     rdfs:label "sky"@en,
         "天"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q527> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q527> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
 img:yeyu a :Image ;
     rdfs:label "night rain"@en,
         "夜雨"@zh ;
+    skos:broadMatch <https://www.wikidata.org/entity/Q7925> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
 img:zhou a :Image ;
     rdfs:label "boat"@en,
         "舟"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q35872> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q35872> ;
     :referentCategory :Artifact ;
     :symbolism :NoSymbolism .
 
 img:zhu_bamboo a :Image ;
     rdfs:label "bamboo"@en,
         "竹"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q670887> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q670887> ;
     :referentCategory :Natural ;
     :symbolism :ConventionalSymbol .
 
 img:zhu_candle a :Image ;
     rdfs:label "candle"@en,
         "烛"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q12888135> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q12888135> ;
     :referentCategory :Artifact ;
     :symbolism :NoSymbolism .
 
@@ -7771,14 +7804,14 @@ line:zhulikuan_zh_L3 a :Line ;
 img:guxiang a :Image ;
     rdfs:label "home"@en,
         "故乡"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q20666188> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q20666188> ;
     :referentCategory :Social ;
     :symbolism :NoSymbolism .
 
 img:ren a :Image ;
     rdfs:label "person"@en,
         "人"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q5> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q5> ;
     :referentCategory :PersonFigure ;
     :symbolism :NoSymbolism .
 
@@ -7926,7 +7959,7 @@ tr:zhulikuan_en a :Translation ;
 img:niao a :Image ;
     rdfs:label "bird"@en,
         "鸟"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q5113> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q5113> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
@@ -7949,7 +7982,7 @@ tr:chan_en a :Translation ;
 img:shan a :Image ;
     rdfs:label "mountain"@en,
         "山"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q8502> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q8502> ;
     :referentCategory :Natural ;
     :symbolism :NoSymbolism .
 
@@ -8074,7 +8107,7 @@ tr:chunwang_en a :Translation ;
 img:yue a :Image ;
     rdfs:label "moon"@en,
         "月"@zh ;
-    skos:closeMatch <https://www.wikidata.org/entity/Q405> ;
+    skos:exactMatch <https://www.wikidata.org/entity/Q405> ;
     :conventionalConnotation :Nostalgic ;
     :referentCategory :Natural ;
     :symbolism :ConventionalSymbol .

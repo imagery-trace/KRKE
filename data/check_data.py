@@ -2,7 +2,8 @@
 
 Checks: expected columns, unique IDs, references between tables, line numbering,
 controlled values against the ontology, true/false cells, the rendering rules
-(same as the negative queries N1-N4), and copyright guards (short quotations only).
+(same as the negative queries N1-N4), the Wikidata match levels, and copyright guards
+(short quotations only).
 
 Usage (from the repository root):  python3 data/check_data.py [data_dir]
 Exit status 1 if any error is found.
@@ -27,7 +28,7 @@ TABLES = {
                       "retrieved_on"], "translation_id"),
     "translation_lines": (["line_id", "translation_id", "line_no", "aligns_to_line_id", "short_quote"], "line_id"),
     "images": (["image_id", "label_zh", "label_en", "referent_category", "symbolism", "conventional_connotation",
-                "allusion_source", "wikidata_or_wordnet"], "image_id"),
+                "allusion_source", "wikidata_or_wordnet", "wikidata_match"], "image_id"),
     "realizations": (["realization_id", "text_id", "line_id", "image_id", "surface_form", "lang", "sensory_modality",
                       "presence", "presentation_mode", "contextual_tone", "annotation_method", "annotator", "note"], "realization_id"),
     "renderings": (["rendering_id", "translation_id", "source_realization_id", "target_realization_id", "outcome",
@@ -70,6 +71,8 @@ REQUIRED = {
     "line_renderings": ["translation_id", "source_line_id", "annotation_method", "annotator"],
 }
 MAX_QUOTE_WORDS = 8      # copyright guard: quotations from translations stay short
+# images.csv wikidata_match -> how close the linked item is (written as skos:exactMatch, closeMatch, broadMatch)
+WIKIDATA_MATCH = ("exact", "close", "broad")
 MAX_CONNECTIVE_WORDS = 3
 CJK_ONLY = re.compile(r"^[㐀-鿿]+$")
 
@@ -184,9 +187,20 @@ def check_tables(tables, vocab=None):
             err("poems", r, f"poet '{r['poet_en']}' has different poet_wikidata in other poems")
 
     # 5. images, realizations
+    exact = {}
     for r in tables["images"]["rows"]:
-        if r["wikidata_or_wordnet"] and not r["wikidata_or_wordnet"].startswith("http"):
+        link, match = r["wikidata_or_wordnet"], r["wikidata_match"]
+        if link and not link.startswith("http"):
             err("images", r, "wikidata_or_wordnet must be a URL")
+        if link and match not in WIKIDATA_MATCH:
+            err("images", r, f"wikidata_match must be one of {', '.join(WIKIDATA_MATCH)} when there is a link, got '{match}'")
+        if match and not link:
+            err("images", r, "wikidata_match given without a link in wikidata_or_wordnet")
+        if link and match == "exact":
+            if link in exact:
+                err("images", r, f"wikidata_match 'exact' for a link that image '{exact[link]}' also marks exact "
+                                 "(skos:exactMatch is transitive and would make the two images one concept)")
+            exact.setdefault(link, r["image_id"])
     for r in tables["realizations"]["rows"]:
         if r["image_id"] and r["image_id"] not in by_id["images"]:
             err("realizations", r, f"unknown image_id '{r['image_id']}'")
