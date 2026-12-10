@@ -10,8 +10,11 @@ Purpose: fix which parts of the imagery (意象) theory become formal labels in 
 | S1 | Zhou Lina, Hong Liang, Gao Ziyang. 唐诗知识图谱的构建及其智能知识服务设计 [Construction of a knowledge graph of Tang poetry and design of intelligent knowledge services]. *图书情报工作* 2019, 63(2): 24-33. | Ontology patterns and pipeline |
 | S2 | Yuan Xingpei (袁行霈). *中国诗歌艺术研究* [Studies in the Art of Chinese Poetry]. Essays 《中国古典诗歌的多义性》 (book pp. 3-22), 《中国古典诗歌的意境》 (pp. 23-48), 《中国古典诗歌的意象》 (pp. 50-64). | Definition and classification of imagery |
 | S3 | Sun Shaozhen (孙绍振). 中国古典诗歌的意象和意脉——评袁行霈古典诗学观念和文本解读 [Imagery and emotional thread in classical Chinese poetry: a critique of Yuan Xingpei]. *文艺争鸣* 2015(5): 24-40. | Critique of S2; 意脉; contextual meaning |
+| S4 | James J. Y. Liu. *The Art of Chinese Poetry*. London: Routledge & Kegan Paul, 1962 (Routledge Library Editions reissue, 2022). | Further reading on imagery in Chinese poetry and in translation; no label of the ontology is taken from it. |
+| S5 | Matsuura Tomohisa (松浦友久). 唐诗语汇意象论 [Studies of the imagery of Tang poetic vocabulary]. Translated from the Japanese by Chen Zhi'e (陈植锷) and Wang Xiaoping (王晓平). Beijing: 中华书局, 1992. | Further reading on the imagery of Tang poetic vocabulary; no label of the ontology is taken from it. |
 
 Notes on use:
+- S4 and S5 are listed because they were consulted; S5 is a Chinese translation of a Japanese work (the Japanese original is not part of this project). The 'Used for' entries state only that they are background reading: if a passage of either shaped a label, say so here.
 - S2 was read from a scanned copy through machine OCR. Quotations must be checked against the printed book before they are cited. The edition and publisher still have to be confirmed from the book's front matter (S3's footnotes give Peking University Press, 2009).
 - S3 is a polemical critique of S2, not a neutral survey. Where they disagree (section 3), the ontology keeps both positions as separate labels so the disagreement can be tested on data.
 - S3's statements about Pound's Imagism and Vorticism are second-hand. Check Pound's own texts before citing them.

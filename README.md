@@ -59,13 +59,17 @@ The runners need `rdflib`; `test/run_shacl.py` also needs `pyshacl` and `analysi
 
 The test data are invented. They exercise the schema and queries; they are not research results.
 
+**Reasoner check (not part of the scripts).** On 2026-12-10 `data/imagery-data.ttl` was opened in Protégé together with the ontology it imports (`ontology/imagery.ttl`; 7,820 axioms by Protégé's count, 24 classes, 1,060 individuals) and checked with the HermiT reasoner. The ontology is consistent and no class is unsatisfiable (`owl:Nothing` has no subclass in the inferred hierarchy). This check has to be repeated by hand after a change to the ontology or the data: it is not run by the test scripts, which check the data rules with SPARQL and SHACL.
+
 ## Sources and acknowledgements
 
-The modelling draws on three sources, summarized in `docs/imagery-theory-synthesis.md`:
+The modelling draws on three main sources, summarized in `docs/imagery-theory-synthesis.md`, and two further works were consulted:
 
 - Zhou Lina, Hong Liang, Gao Ziyang. 唐诗知识图谱的构建及其智能知识服务设计. *图书情报工作* 2019, 63(2): 24-33.
 - Yuan Xingpei (袁行霈). *中国诗歌艺术研究* (essays on 多义性, 意境, 意象).
 - Sun Shaozhen (孙绍振). 中国古典诗歌的意象和意脉——评袁行霈古典诗学观念和文本解读. *文艺争鸣* 2015(5): 24-40.
+- James J. Y. Liu. *The Art of Chinese Poetry*. London: Routledge & Kegan Paul, 1962 (consulted in the Routledge Library Editions reissue, 2022).
+- Matsuura Tomohisa (松浦友久). 唐诗语汇意象论 [Studies of the imagery of Tang poetic vocabulary]. Translated from the Japanese by Chen Zhi'e (陈植锷) and Wang Xiaoping (王晓平). Beijing: 中华书局, 1992.
 
 ## Textual materials and copyright
 
