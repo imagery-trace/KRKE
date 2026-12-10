@@ -25,7 +25,7 @@ AI assistance statement: decisions were discussed with an LLM (Claude) and decid
 
 ## 3. Agreement and tendencies
 
-Not computed in the original record. The agreement of all groups, computed in the same way, is in `extraction/agreement-results.md`.
+Not computed in the original record. The agreement of all groups, computed in the same way, is in `extraction/evaluation.md`.
 
 ## 4. Decisions
 
