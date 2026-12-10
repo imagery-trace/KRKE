@@ -58,6 +58,8 @@ def m_no_annotator(t):     row(t, "realizations", "z1_moon")["annotator"] = ""
 def m_bad_url(t):          row(t, "translations", "jingyesi_en")["source_url"] = "https://example.com/x"
 def m_neither(t):          row(t, "renderings", "r5")["target_realization_id"] = ""
 def m_bad_poet_wd(t):      row(t, "poems", "jingyesi")["poet_wikidata"] = "https://example.com/Q7071"
+def m_symbol_unfilled(t):  row(t, "images", "moon")["symbolism"] = "ConventionalSymbol"
+def m_flag_on_added(t):    row(t, "renderings", "r5")["symbolism_lost"] = "true"
 def m_no_basis(t):         row(t, "translations", "jingyesi_en")["translator_basis"] = ""
 def m_match_no_link(t):    row(t, "images", "moon")["wikidata_or_wordnet"] = ""
 def m_link_no_match(t):    row(t, "images", "moon")["wikidata_match"] = ""
@@ -78,6 +80,8 @@ MUTATIONS = [
     ("Omitted with a target (N1)", m_omitted_target, "(N1)"),
     ("Added with a source (N2)", m_added_source, "(N2)"),
     ("unknown image_id", m_unknown_image, "unknown image_id"),
+    ("symbolic image without the two symbolism flags", m_symbol_unfilled, "must both be filled"),
+    ("symbolism flag on an Added rendering", m_flag_on_added, "must be empty here"),
     ("quotation too long", m_long_quote, "store the image phrase only"),
     ("quotation that is not an image phrase", m_not_image_quote, "not an image phrase"),
     ("punctuation in Chinese text", m_punctuation, "Chinese characters only"),

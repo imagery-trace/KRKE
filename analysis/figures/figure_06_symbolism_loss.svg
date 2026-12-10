@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-09T22:18:35.286403</dc:date>
+    <dc:date>2026-12-10T23:18:29.286387</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -30,57 +30,57 @@ z
   </g>
   <g id="axes_1">
    <g id="patch_2">
-    <path d="M 78.556082 271.305023 
-C 78.162318 281.577803 79.298621 291.852259 81.927647 301.790735 
-C 84.556674 311.72921 88.649307 321.221628 94.071046 329.956032 
-C 99.492785 338.690437 106.183581 346.570087 113.923549 353.336029 
-C 121.663517 360.101971 130.36693 365.679267 139.747764 369.884625 
-C 149.128597 374.089983 159.08295 376.876827 169.283685 378.15357 
-C 179.484421 379.430313 189.818557 379.182814 199.946477 377.419207 
-C 210.074398 375.6556 219.883926 372.395418 229.052686 367.745804 
-C 238.221446 363.096189 246.647886 357.10864 254.055082 349.979929 
-C 261.462278 342.851218 267.768189 334.660301 272.76558 325.676362 
-C 277.762971 316.692423 281.396492 307.014967 283.546732 296.96203 
-C 285.696971 286.909093 286.340114 276.592019 285.455024 266.349867 
-C 284.569935 256.107714 282.166415 246.053922 278.323454 236.518896 
-C 274.480493 226.98387 269.240655 218.073217 262.77614 210.079775 
-C 256.311625 202.086332 248.694033 195.098635 240.173705 189.346323 
-C 231.653377 183.59401 222.324685 179.140796 212.494201 176.133027 
-C 202.663718 173.125259 192.440325 171.59625 182.16 171.59625 
+    <path d="M 78.76991 267.528234 
+C 77.995738 277.858841 78.774252 288.247382 81.079474 298.34722 
+C 83.384696 308.447059 87.190699 318.144595 92.370486 327.11625 
+C 97.550273 336.087905 104.045585 344.232768 111.639691 351.279068 
+C 119.233796 358.325368 127.84128 364.193851 137.174934 368.688702 
+C 146.508588 373.183553 156.463431 376.254216 166.707298 377.79823 
+C 176.951164 379.342245 187.368836 379.342245 197.612702 377.79823 
+C 207.856569 376.254216 217.811412 373.183553 227.145066 368.688702 
+C 236.47872 364.193851 245.086204 358.325368 252.680309 351.279068 
+C 260.274415 344.232768 266.769727 336.087905 271.949514 327.11625 
+C 277.129301 318.144595 280.935304 308.447059 283.240526 298.34722 
+C 285.545748 288.247382 286.324262 277.858841 285.55009 267.528234 
+C 284.775918 257.197627 282.457768 247.041148 278.67299 237.397693 
+C 274.888213 227.754237 269.679377 218.732269 263.220288 210.632827 
+C 256.761199 202.533386 249.124506 195.44757 240.565024 189.611814 
+C 232.005542 183.776058 222.619544 179.256 212.720216 176.202461 
+C 202.820889 173.148923 192.519574 171.59625 182.16 171.59625 
 L 182.16 200.62665 
-C 189.561834 200.62665 196.922677 201.727536 204.000625 203.89313 
-C 211.078573 206.058723 217.795232 209.265037 223.929868 213.406702 
-C 230.064503 217.548367 235.54917 222.579509 240.203621 228.334788 
-C 244.858072 234.090066 248.630755 240.505736 251.397687 247.370955 
-C 254.164619 254.236174 255.895153 261.474904 256.532418 268.849254 
-C 257.169682 276.223604 256.706619 283.651897 255.158447 290.890011 
-C 253.610274 298.128126 250.994139 305.095895 247.396018 311.564331 
-C 243.797896 318.032767 239.25764 323.930227 233.924459 329.062899 
-C 228.591278 334.195571 222.524241 338.506606 215.922734 341.854329 
-C 209.321227 345.202051 202.258366 347.549382 194.966264 348.819179 
-C 187.674161 350.088976 180.233583 350.267175 172.889053 349.34792 
-C 165.544524 348.428665 158.37739 346.422138 151.62319 343.39428 
-C 144.86899 340.366422 138.602532 336.350769 133.029755 331.479291 
-C 127.456978 326.607813 122.639605 320.934464 118.735953 314.645693 
-C 114.832301 308.356922 111.885606 301.522381 109.992706 294.366679 
-C 108.099807 287.210977 107.281669 279.813368 107.565179 272.416966 
+C 189.618894 200.62665 197.03584 201.744575 204.163356 203.943122 
+C 211.290872 206.14167 218.04879 209.396112 224.211617 213.597856 
+C 230.374444 217.7996 235.872863 222.901388 240.523407 228.732986 
+C 245.173951 234.564583 248.924313 241.0604 251.649353 248.003689 
+C 254.374393 254.946977 256.043461 262.259641 256.600865 269.697678 
+C 257.158268 277.135715 256.597739 284.615465 254.937979 291.887349 
+C 253.278219 299.159232 250.537897 306.141459 246.80845 312.60105 
+C 243.079003 319.060641 238.402379 324.924943 232.934623 329.998279 
+C 227.466867 335.071615 221.269478 339.296923 214.549248 342.533216 
+C 207.829017 345.769508 200.661529 347.980385 193.285946 349.092076 
+C 185.910362 350.203766 178.409638 350.203766 171.034054 349.092076 
+C 163.658471 347.980385 156.490983 345.769508 149.770752 342.533216 
+C 143.050522 339.296923 136.853133 335.071615 131.385377 329.998279 
+C 125.917621 324.924943 121.240997 319.060641 117.51155 312.60105 
+C 113.782103 306.141459 111.041781 299.159232 109.382021 291.887349 
+C 107.722261 284.615465 107.161732 277.135715 107.719135 269.697678 
 z
 " style="fill: #668578; stroke: #faf9f6; stroke-width: 0.8; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 182.16 171.59625 
-C 155.359233 171.59625 129.57545 181.988048 110.264918 200.572571 
-C 90.954387 219.157094 79.582625 244.523923 78.556082 271.305023 
-L 107.565179 272.416966 
-C 108.30429 253.134574 116.491959 234.870458 130.395541 221.489601 
-C 144.299124 208.108745 162.863448 200.62665 182.16 200.62665 
+C 156.01181 171.59625 130.80767 181.488146 111.639691 199.273432 
+C 92.471711 217.058718 80.723967 241.453159 78.76991 267.528234 
+L 107.719135 269.697678 
+C 109.126056 250.923625 117.584432 233.359627 131.385377 220.554221 
+C 145.186323 207.748815 163.333303 200.62665 182.16 200.62665 
 z
 " style="fill: #bb9275; stroke: #faf9f6; stroke-width: 0.8; stroke-linejoin: miter"/>
    </g>
    <g id="matplotlib.axis_1"/>
    <g id="matplotlib.axis_2"/>
    <g id="text_1">
-    <text style="font-weight: 700; font-size: 30px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #34443d" x="182.16" y="274.774819" transform="rotate(-0 182.16 274.774819)">24.39%</text>
+    <text style="font-weight: 700; font-size: 30px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #34443d" x="182.16" y="274.774819" transform="rotate(-0 182.16 274.774819)">23.81%</text>
    </g>
    <g id="text_2">
     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #68766d" x="182.16" y="293.686102" transform="rotate(-0 182.16 293.686102)">Symbolism lost</text>
@@ -100,7 +100,7 @@ z
      <g id="line2d_1">
       <path d="M 467.28 393.35625 
 L 467.28 185.99625 
-" clip-path="url(#pd960522720)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #dde2dd; stroke-width: 0.8"/>
+" clip-path="url(#p6faadfc229)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #dde2dd; stroke-width: 0.8"/>
      </g>
      <g id="line2d_2"/>
      <g id="text_3">
@@ -111,7 +111,7 @@ L 467.28 185.99625
      <g id="line2d_3">
       <path d="M 516.651429 393.35625 
 L 516.651429 185.99625 
-" clip-path="url(#pd960522720)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #dde2dd; stroke-width: 0.8"/>
+" clip-path="url(#p6faadfc229)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #dde2dd; stroke-width: 0.8"/>
      </g>
      <g id="line2d_4"/>
      <g id="text_4">
@@ -122,7 +122,7 @@ L 516.651429 185.99625
      <g id="line2d_5">
       <path d="M 566.022857 393.35625 
 L 566.022857 185.99625 
-" clip-path="url(#pd960522720)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #dde2dd; stroke-width: 0.8"/>
+" clip-path="url(#p6faadfc229)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #dde2dd; stroke-width: 0.8"/>
      </g>
      <g id="line2d_6"/>
      <g id="text_5">
@@ -133,7 +133,7 @@ L 566.022857 185.99625
      <g id="line2d_7">
       <path d="M 615.394286 393.35625 
 L 615.394286 185.99625 
-" clip-path="url(#pd960522720)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #dde2dd; stroke-width: 0.8"/>
+" clip-path="url(#p6faadfc229)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #dde2dd; stroke-width: 0.8"/>
      </g>
      <g id="line2d_8"/>
      <g id="text_6">
@@ -144,7 +144,7 @@ L 615.394286 185.99625
      <g id="line2d_9">
       <path d="M 664.765714 393.35625 
 L 664.765714 185.99625 
-" clip-path="url(#pd960522720)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #dde2dd; stroke-width: 0.8"/>
+" clip-path="url(#p6faadfc229)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #dde2dd; stroke-width: 0.8"/>
      </g>
      <g id="line2d_10"/>
      <g id="text_7">
@@ -155,7 +155,7 @@ L 664.765714 185.99625
      <g id="line2d_11">
       <path d="M 714.137143 393.35625 
 L 714.137143 185.99625 
-" clip-path="url(#pd960522720)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #dde2dd; stroke-width: 0.8"/>
+" clip-path="url(#p6faadfc229)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #dde2dd; stroke-width: 0.8"/>
      </g>
      <g id="line2d_12"/>
      <g id="text_8">
@@ -204,7 +204,7 @@ L 664.765714 195.421705
 L 664.765714 220.009847 
 L 467.28 220.009847 
 z
-" clip-path="url(#pd960522720)" style="fill: #668578"/>
+" clip-path="url(#p6faadfc229)" style="fill: #668578"/>
    </g>
    <g id="patch_6">
     <path d="M 467.28 236.401942 
@@ -212,7 +212,7 @@ L 615.394286 236.401942
 L 615.394286 260.990084 
 L 467.28 260.990084 
 z
-" clip-path="url(#pd960522720)" style="fill: #bb9275"/>
+" clip-path="url(#p6faadfc229)" style="fill: #bb9275"/>
    </g>
    <g id="patch_7">
     <path d="M 467.28 277.382179 
@@ -220,7 +220,7 @@ L 516.651429 277.382179
 L 516.651429 301.970321 
 L 467.28 301.970321 
 z
-" clip-path="url(#pd960522720)" style="fill: #7893ab"/>
+" clip-path="url(#p6faadfc229)" style="fill: #7893ab"/>
    </g>
    <g id="patch_8">
     <path d="M 467.28 318.362416 
@@ -228,7 +228,7 @@ L 516.651429 318.362416
 L 516.651429 342.950558 
 L 467.28 342.950558 
 z
-" clip-path="url(#pd960522720)" style="fill: #b5a17b"/>
+" clip-path="url(#p6faadfc229)" style="fill: #b5a17b"/>
    </g>
    <g id="patch_9">
     <path d="M 467.28 359.342653 
@@ -236,7 +236,7 @@ L 516.651429 359.342653
 L 516.651429 383.930795 
 L 467.28 383.930795 
 z
-" clip-path="url(#pd960522720)" style="fill: #a8b5ac"/>
+" clip-path="url(#p6faadfc229)" style="fill: #a8b5ac"/>
    </g>
    <g id="patch_10">
     <path d="M 467.28 393.35625 
@@ -260,10 +260,10 @@ L 743.76 393.35625
    </g>
   </g>
   <g id="text_20">
-   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #668578" x="26.64" y="413.51625" transform="rotate(-0 26.64 413.51625)">Not marked lost: 31 (75.61%)</text>
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #668578" x="26.64" y="413.51625" transform="rotate(-0 26.64 413.51625)">Not marked lost: 32 (76.19%)</text>
   </g>
   <g id="text_21">
-   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #bb9275" x="26.64" y="436.55625" transform="rotate(-0 26.64 436.55625)">Lost: 10 (24.39%)</text>
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #bb9275" x="26.64" y="436.55625" transform="rotate(-0 26.64 436.55625)">Lost: 10 (23.81%)</text>
   </g>
   <g id="text_22">
    <text style="font-weight: 700; font-size: 24px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #34443d" x="18" y="36.23625" transform="rotate(-0 18 36.23625)">Symbolism Loss in Translation</text>
@@ -272,7 +272,7 @@ L 743.76 393.35625
    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #68766d" x="18" y="65.03625" transform="rotate(-0 18 65.03625)">Symbolic transformations in Tang poetry and its English translations</text>
   </g>
   <g id="text_24">
-   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #34443d" x="18" y="96.71625" transform="rotate(-0 18 96.71625)">42 symbolic source renderings | 41 assessed</text>
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #34443d" x="18" y="96.71625" transform="rotate(-0 18 96.71625)">42 symbolic source renderings | 42 assessed</text>
   </g>
   <g id="text_25">
    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #34443d" x="406.8" y="145.67625" transform="rotate(-0 406.8 145.67625)">Symbolism Loss by Translation Outcome</text>
@@ -281,7 +281,7 @@ L 743.76 393.35625
    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #34443d" x="18" y="482.63625" transform="rotate(-0 18 482.63625)">4 of 10 symbolism loss records (40%) are classified as Retained.</text>
   </g>
   <g id="text_27">
-   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #68766d" x="18" y="511.43625" transform="rotate(-0 18 511.43625)">Excluded from the loss rate: 1 unassessed symbolic rendering(s).</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #68766d" x="18" y="511.43625" transform="rotate(-0 18 511.43625)">Excluded from the loss rate: 0 unassessed symbolic rendering(s).</text>
   </g>
   <g id="text_28">
    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #68766d" x="18" y="534.47625" transform="rotate(-0 18 534.47625)">Image retention does not necessarily imply symbolic preservation.</text>
@@ -291,7 +291,7 @@ L 743.76 393.35625
   </g>
  </g>
  <defs>
-  <clipPath id="pd960522720">
+  <clipPath id="p6faadfc229">
    <rect x="467.28" y="185.99625" width="276.48" height="207.36"/>
   </clipPath>
  </defs>

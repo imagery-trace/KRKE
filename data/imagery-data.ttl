@@ -668,6 +668,8 @@ rend:denggao_r_L5_ke a :ImageRendering ;
     :inTranslation tr:denggao_en ;
     :outcome :Generalized ;
     :sourceRealization real:denggao_zh_L5_ke ;
+    :symbolismExplained false ;
+    :symbolismLost false ;
     :targetRealization real:denggao_en_L5_ke .
 
 rend:denggao_r_L6_bing_illness a :ImageRendering ;
@@ -7286,6 +7288,7 @@ img:ke a :Image ;
     rdfs:label "traveler"@en,
         "客"@zh ;
     skos:closeMatch <https://www.wikidata.org/entity/Q12356615> ;
+    :conventionalConnotation :Nostalgic ;
     :referentCategory :PersonFigure ;
     :symbolism :ConventionalSymbol .
 

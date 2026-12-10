@@ -51,7 +51,7 @@ The runner needs `rdflib`. It runs every query in `queries/`:
 - On `test/example-test-data.ttl` each query must return the row count stated in its header (`# Test data rows: N`). The results are written to `test/results/`.
 - Each negative query (`N*.rq`) must also return the row count stated in `# Bad data rows: N` on `test/bad-test-data.ttl`, which breaks one rule per query. This shows that the negative queries really detect the violation.
 
-`test/run_data_checks.py` checks that the real tables in `data/` are valid and that `data/imagery-data.ttl` is up to date, converts a small invented fixture (`test/csv-fixtures/good`) and runs A1 and N1-N4 on it, checks that `wikidata_match` becomes `skos:exactMatch`, `closeMatch` or `broadMatch`, and confirms that 23 deliberately broken variants are rejected.
+`test/run_data_checks.py` checks that the real tables in `data/` are valid and that `data/imagery-data.ttl` is up to date, converts a small invented fixture (`test/csv-fixtures/good`) and runs A1 and N1-N4 on it, checks that `wikidata_match` becomes `skos:exactMatch`, `closeMatch` or `broadMatch`, and confirms that 25 deliberately broken variants are rejected.
 
 The test data are invented. They exercise the schema and queries; they are not research results.
 

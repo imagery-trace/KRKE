@@ -8,7 +8,7 @@ niao,鸟,bird,Natural,NoSymbolism,,,https://www.wikidata.org/entity/Q5113,exact
 luomu,落木,falling leaves,Natural,ConventionalSymbol,Desolate,,https://www.wikidata.org/entity/Q33971,broad
 pubu,瀑布,waterfall,Natural,NoSymbolism,,,https://www.wikidata.org/entity/Q34038,exact
 changjiang,长江,Yangtze River,Natural,ConventionalSymbol,,,https://www.wikidata.org/entity/Q5413,exact
-ke,客,traveler,PersonFigure,ConventionalSymbol,,,https://www.wikidata.org/entity/Q12356615,close
+ke,客,traveler,PersonFigure,ConventionalSymbol,Nostalgic,,https://www.wikidata.org/entity/Q12356615,close
 bing_illness,病,illness,HumanBodyOrMind,NoSymbolism,,,https://www.wikidata.org/entity/Q814207,exact
 tai,台,terrace,Social,NoSymbolism,,,https://www.wikidata.org/entity/Q641406,close
 bin,鬓,temples (hair),HumanBodyOrMind,NoSymbolism,,,https://www.wikidata.org/entity/Q28472,broad

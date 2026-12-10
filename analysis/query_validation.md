@@ -19,7 +19,7 @@ It evaluates the **correctness of the queries and of the conversion**, not the a
 | Images (`images.csv`) | 140 |
 | Image renderings (`renderings.csv`) | 179 |
 | Line renderings (`line_renderings.csv`) | 36 |
-| RDF triples (ontology + data) | 7,975 |
+| RDF triples (ontology + data) | 8,001 |
 
 The ontology (`ontology/imagery.ttl`) and the data (`data/imagery-data.ttl`) were loaded into one RDFLib graph. Both are needed: several queries read labels (for example the English poem titles) defined together with the data and the vocabulary.
 
@@ -92,7 +92,7 @@ All six queries agree with the CSV reconstruction. No missing or unexpected reco
 
 The D1 consistency check found no violation (`D1_consistency_issues.csv` contains only its header).
 
-**One annotation gap.** `validate_results.py` reports 42 renderings of symbolic images, of which one has no value for `symbolism_lost`. Inspection of `data/renderings.csv` identifies it as `denggao_r_L5_ke` (登高, 客, ConventionalSymbol). The codebook requires `symbolism_lost` for every symbolic image. This is a gap in the data, not a query error; it does not affect the C1 comparison, which uses only records marked `true`, but it affects the denominator in Section 6.2. It should be checked and, if needed, corrected in data/renderings.csv.
+**One annotation gap (now closed).** An earlier run of `validate_results.py` reported 42 symbolic renderings with a source realization, of which one had no value for `symbolism_lost`. Inspection of `data/renderings.csv` identified it as `denggao_r_L5_ke` (登高, 客, ConventionalSymbol). The codebook requires the two symbolism flags for every such rendering. It was a gap in the data, not a query error, and did not affect the C1 comparison (which uses only records marked `true`), but it affected the denominator in Section 6.2. The annotators filled it (`false` and `false`: the far-from-home sense of 客 is still readable in the English) and `check_data.py` now rejects such a gap. The script counts only renderings with a source; the Added rendering of 天河 (秋夕) has none and, by codebook 4.2, keeps both flags empty.
 
 ## 5. Manual spot-checks
 
@@ -176,13 +176,13 @@ Source: `analysis/validation/outcome_distribution.csv`.
 | Dimension | Changed | Denominator | Rate |
 |---|---:|---:|---:|
 | Sensory modality shift | 2 | 138 | 1.45% |
-| Symbolism lost | 10 | 41 | 24.39% |
+| Symbolism lost | 10 | 42 | 23.81% |
 | Broken juxtaposition | 16 | 24 | 66.67% |
 
 Each rate has its own denominator:
 
 - **Sensory modality:** the 138 renderings that have both a source and a target realization, with a modality on both. Excluded: 19 renderings without a pair (9 Omitted, 10 Added) and 22 with a missing modality.
-- **Symbolism:** the 41 renderings of symbolic images whose `symbolism_lost` is filled, out of 42 (see the annotation gap in Section 4).
+- **Symbolism:** the 42 renderings of symbolic images with a source realization, all with `symbolism_lost` filled (see the annotation gap in Section 4).
 - **Juxtaposition:** the 24 line renderings whose source line is Juxtaposed, out of 36 line renderings; all 24 are annotated.
 
 The three rates measure different things on different populations and should not be compared as if they were the same measure.

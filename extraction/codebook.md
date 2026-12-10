@@ -112,7 +112,7 @@ Overlaps are expected (渔火 is Artifact or Social). Pick one, no note needed.
 
 ### 4.2 On each rendering (`renderings.csv`)
 
-Fill these two only when the image's `symbolism` is ConventionalSymbol or PersonalSymbol; otherwise leave both empty.
+Fill these two only when the image's `symbolism` is ConventionalSymbol or PersonalSymbol **and the rendering has a source realization**; otherwise leave both empty. An **Added** image has nothing in the source to lose, so both stay empty; the explanation that the added words give is recorded on the rendering of the image they explain (秋夕: 天河 is Added, and 牵牛 and 织女 carry `symbolism_explained = true`). `data/check_data.py` enforces this.
 
 | Column | `true` when | `false` when |
 |--------|-------------|--------------|
@@ -255,7 +255,7 @@ An added word that only modifies the head word of a source image is not Added: s
 
 - If the poem **opens with the feeling**, there is no first-appearance turn; only a change of quality counts.
 - Normally a poem has one turn. A second one is allowed only for another change of quality; mark each such line. Do not mark a turn on every line.
-- **Empty and `false` differ.** In a poem with a turn only the turn line is marked `true` and the other lines stay empty. A poem judged to have **no** turn has `false` on every line (江雪, 早发白帝城, 鸟鸣涧, 咏柳, 竹里馆, 秋夕). Two of these are open to dispute: 竹里馆 (人不知 → 明月来相照 can be read as a change of quality) and 秋夕 (the longing of L4 is implied, never stated). By the rule above neither is a turn; a reviewer may decide otherwise.
+- **Empty and `false` differ.** In a poem with a turn only the turn line is marked `true` and the other lines stay empty. A poem judged to have **no** turn has `false` on every line (江雪, 早发白帝城, 鸟鸣涧, 咏柳, 竹里馆, 秋夕). Two of them were discussed and are **not** turns: 竹里馆 (every image keeps the tone Serene, and 人不知 is the calm of 人不知而不愠, so 明月来相照 completes the same mood; the syntactic 转 at L3-L4 is not an emotional turn) and 秋夕 (no feeling is ever stated, the tones stay Lonely and Desolate, and the longing of L4 deepens that mood without changing its kind). Annotators A and C marked no turn in either poem. A wider reading (a change of quality that is only implied) would have to be applied to all 20 poems at once.
 - Always add `turn_description`, one sentence, on the turn line. Mention a preparing line (静夜思 L3) or a later focus shift (商山早行 L7) there. Leave the column empty on the other lines.
 
 **Line renderings** (`line_renderings.csv`): one row for each source line that is **Juxtaposed** or has an **emotional turn**. `target_line_id` is the aligned English line from `translation_lines.csv`.

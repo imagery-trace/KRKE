@@ -8,7 +8,7 @@ denggao_r_L2_niao,denggao_en,denggao_zh_L2_niao,denggao_en_L2_niao,Retained,,,Hu
 denggao_r_L3_luomu,denggao_en,denggao_zh_L3_luomu,denggao_en_L3_luomu,Retained,false,false,HumanVerified,A+B+C,"落 -> dropping down; the falling of leaves in autumn is still recoverable, though the waterfall simile weakens it"
 denggao_r_L3_pubu,denggao_en,,denggao_en_L3_pubu,Added,,,HumanVerified,A+B+C,
 denggao_r_L4_changjiang,denggao_en,denggao_zh_L4_changjiang,denggao_en_L4_changjiang,Generalized,false,false,HumanVerified,A+B+C,proper name -> a long river; the reader does not learn it is the Yangtze. always rolling on keeps the endless flow
-denggao_r_L5_ke,denggao_en,denggao_zh_L5_ke,denggao_en_L5_ke,Generalized,,,HumanVerified,A+B+C,no noun for 客: only I with a verb phrase saying he is far away; adjacent Retained. BORDERLINE
+denggao_r_L5_ke,denggao_en,denggao_zh_L5_ke,denggao_en_L5_ke,Generalized,false,false,HumanVerified,A+B+C,no noun for 客: only I with a verb phrase saying he is far away; adjacent Retained. BORDERLINE
 denggao_r_L6_bing_illness,denggao_en,denggao_zh_L6_bing_illness,denggao_en_L6_bing_illness,Substituted,,,HumanVerified,A+B+C,illness -> woe: the bodily state becomes a feeling
 denggao_r_L6_tai,denggao_en,denggao_zh_L6_tai,denggao_en_L6_tai,Generalized,,,HumanVerified,A+B+C,terrace -> any high place
 denggao_r_L7_bin,denggao_en,denggao_zh_L7_bin,denggao_en_L7_bin,Explicated,,,HumanVerified,A+B+C,my is added (no 我 in the source line); 霜 kept as frost; bitter renders 苦 of the same line

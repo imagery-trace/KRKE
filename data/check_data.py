@@ -257,6 +257,19 @@ def check_tables(tables, vocab=None):
             err("renderings", r, "Added but has a source realization (N2)")
         if r["outcome"] not in ("Omitted", "Added", "") and not (src and tgt):
             err("renderings", r, f"{r['outcome']} needs both a source and a target realization")
+        # codebook 4.2: the symbolism flags are filled for a symbolic image that has a source
+        # realization, and empty otherwise (an Added image has nothing in the source to lose).
+        real = by_id["realizations"].get(src) or by_id["realizations"].get(tgt)
+        image = by_id["images"].get(real["image_id"]) if real else None
+        if image is not None:
+            flags = (r["symbolism_lost"], r["symbolism_explained"])
+            if image["symbolism"] in ("ConventionalSymbol", "PersonalSymbol") and src:
+                if "" in flags:
+                    err("renderings", r, "symbolic image: symbolism_lost and symbolism_explained must both be filled (codebook 4.2)")
+                elif flags == ("true", "true"):
+                    err("renderings", r, "symbolism_lost and symbolism_explained cannot both be true")
+            elif any(flags):
+                err("renderings", r, "symbolism_lost and symbolism_explained must be empty here (not a symbolic image, or Added: codebook 4.2)")
 
     # 7. line renderings
     for r in tables["line_renderings"]["rows"]:
