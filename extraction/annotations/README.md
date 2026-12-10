@@ -2,7 +2,7 @@
 
 The tables each annotator produced before adjudication. They are kept so that the agreement between annotators and the effect of adjudication can be measured again (`extraction/evaluation.md`). The final data built from them, after adjudication, is in `data/`; the decisions are in `extraction/adjudication/`.
 
-Every folder has the same CSV files as `data/` (images, realizations, renderings, lines, line_renderings, translation_lines, poems, translations), in the column layout used at the time: presence was then written at the start of `note` (`PRESENCE: ...`) and had no column of its own. English quotations are at most 8 words.
+Every folder has the same CSV files as `data/` (images, realizations, renderings, lines, line_renderings, translation_lines, poems, translations), in the column layout used at the time: presence was then written at the start of `note` (`PRESENCE: ...`) and had no column of its own. In `translation_lines.csv` `short_quote` was reduced to the image phrases of each line (taken from the same folder's `realizations.csv`), so a line the annotator gave no English image has an empty quote.
 
 ## Main annotation (16 poems)
 

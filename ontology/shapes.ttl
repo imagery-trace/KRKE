@@ -103,7 +103,11 @@
 :LineShape a sh:NodeShape ;
     sh:targetClass :Line ;
     sh:property [ sh:path :lineNumber ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 1 ] ;
-    sh:property [ sh:path :text ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path :text ; sh:maxCount 1 ] ;
+    sh:sparql [
+        sh:message "A line of the Chinese source text needs its text (English lines keep only their image phrases, and may have none)." ;
+        sh:prefixes :PrefixDeclarations ;
+        sh:select """SELECT $this WHERE { ?txt a :SourceText ; :hasLine $this . FILTER NOT EXISTS { $this :text ?t } }""" ] ;
     sh:property [ sh:path :hasEmotionalTurn ; sh:maxCount 1 ; sh:datatype xsd:boolean ] ;
     sh:property [ sh:path :hasParallelism ; sh:maxCount 1 ; sh:datatype xsd:boolean ] .
 

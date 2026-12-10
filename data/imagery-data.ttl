@@ -2110,43 +2110,35 @@ img:yufu a :Image ;
 
 line:chan_en_L1 a :Line ;
     :alignsTo line:chan_zh_L1 ;
-    :lineNumber 1 ;
-    :text "Pure of heart and therefore hungry"@en .
+    :lineNumber 1 .
 
 line:chan_en_L8 a :Line ;
     :alignsTo line:chan_zh_L8 ;
-    :lineNumber 8 ;
-    :text "To live as pure a life"@en .
+    :lineNumber 8 .
 
 line:shanjuqiuming_en_L2 a :Line ;
     :alignsTo line:shanjuqiuming_zh_L2 ;
-    :lineNumber 2 ;
-    :text "Stands autumnal in the evening"@en .
+    :lineNumber 2 .
 
 line:shanjuqiuming_en_L8 a :Line ;
     :alignsTo line:shanjuqiuming_zh_L8 ;
-    :lineNumber 8 ;
-    :text "While you are here, O Prince"@en .
+    :lineNumber 8 .
 
 line:xiangsi_en_L3 a :Line ;
     :alignsTo line:xiangsi_zh_L3 ;
-    :lineNumber 3 ;
-    :text "Take home an armful, for my"@en .
+    :lineNumber 3 .
 
 line:xiariannantingxinda_en_L10 a :Line ;
     :alignsTo line:xiariannantingxinda_zh_L10 ;
-    :lineNumber 10 ;
-    :text "O troubler of my midnight dreams"@en .
+    :lineNumber 10 .
 
 line:yueyeyishedi_en_L6 a :Line ;
     :alignsTo line:yueyeyishedi_zh_L6 ;
-    :lineNumber 6 ;
-    :text "What is life to me without"@en .
+    :lineNumber 6 .
 
 line:yueyeyishedi_en_L8 a :Line ;
     :alignsTo line:yueyeyishedi_zh_L8 ;
-    :lineNumber 8 ;
-    :text "What can I hope for during"@en .
+    :lineNumber 8 .
 
 per:he-zhizhang a foaf:Person ;
     rdfs:label "He Zhizhang"@en,
@@ -6651,22 +6643,22 @@ img:zhu_islet a :Image ;
 line:chan_en_L2 a :Line ;
     :alignsTo line:chan_zh_L2 ;
     :lineNumber 2 ;
-    :text "All night long you have sung"@en .
+    :text "sung"@en .
 
 line:chan_en_L3 a :Line ;
     :alignsTo line:chan_zh_L3 ;
     :lineNumber 3 ;
-    :text "Oh, this final broken indrawn breath"@en .
+    :text "broken indrawn breath"@en .
 
 line:chan_en_L4 a :Line ;
     :alignsTo line:chan_zh_L4 ;
     :lineNumber 4 ;
-    :text "Among the green indifferent trees!"@en .
+    :text "green indifferent trees"@en .
 
 line:chan_en_L5 a :Line ;
     :alignsTo line:chan_zh_L5 ;
     :lineNumber 5 ;
-    :text "Yes, I have gone like a"@en .
+    :text "driftwood"@en .
 
 line:chan_zh_L1 a :Line ;
     :lineNumber 1 ;
@@ -6683,82 +6675,81 @@ line:chan_zh_L8 a :Line ;
 line:chunwang_en_L4 a :Line ;
     :alignsTo line:chunwang_zh_L4 ;
     :lineNumber 4 ;
-    :text "And lonely birds have sung their"@en .
+    :text "lonely birds"@en .
 
 line:chunwang_en_L5 a :Line ;
     :alignsTo line:chunwang_zh_L5 ;
     :lineNumber 5 ;
-    :text "After the war-fires of three months"@en .
+    :text "war-fires"@en .
 
 line:chunwang_en_L6 a :Line ;
     :alignsTo line:chunwang_zh_L6 ;
     :lineNumber 6 ;
-    :text "One message from home is worth"@en .
+    :text "message from home"@en .
 
 line:chunwang_en_L7 a :Line ;
     :alignsTo line:chunwang_zh_L7 ;
     :lineNumber 7 ;
-    :text "I stroke my white hair. It"@en .
+    :text "my white hair"@en .
 
 line:chunwang_en_L8 a :Line ;
     :alignsTo line:chunwang_zh_L8 ;
     :lineNumber 8 ;
-    :text "To hold the hairpins any more"@en .
+    :text "hairpins"@en .
 
 line:chunxiao_en_L1 a :Line ;
     :alignsTo line:chunxiao_zh_L1 ;
     :lineNumber 1 ;
-    :text "I awake light-hearted this morning of"@en .
+    :text "awake"@en .
 
 line:chunxiao_en_L2 a :Line ;
     :alignsTo line:chunxiao_zh_L2 ;
     :lineNumber 2 ;
-    :text "Everywhere round me the singing of"@en .
+    :text "singing of birds"@en .
 
 line:chunxiao_en_L3 a :Line ;
     :alignsTo line:chunxiao_zh_L3 ;
     :lineNumber 3 ;
-    :text "But now I remember the night"@en .
+    :text "storm"@en .
 
 line:denggao_en_L4 a :Line ;
     :alignsTo line:denggao_zh_L4 ;
     :lineNumber 4 ;
-    :text "While I watch the long river"@en .
+    :text "long river"@en .
 
 line:denggao_en_L7 a :Line ;
     :alignsTo line:denggao_zh_L7 ;
     :lineNumber 7 ;
-    :text "Ill fortune has laid a bitter"@en .
+    :text "bitter frost on …"@en .
 
 line:jingyesi_en_L2 a :Line ;
     :alignsTo line:jingyesi_zh_L2 ;
     :lineNumber 2 ;
-    :text "Could there have been a frost"@en .
+    :text "frost"@en .
 
 line:jingyesi_en_L3 a :Line ;
     :alignsTo line:jingyesi_zh_L3 ;
     :lineNumber 3 ;
-    :text "I found that it was moonlight"@en .
+    :text "moonlight"@en .
 
 line:niaomingjian_en_L2 a :Line ;
     :alignsTo line:niaomingjian_zh_L2 ;
     :lineNumber 2 ;
-    :text "This quiet night in spring, the"@en .
+    :text "hill"@en .
 
 line:shangshanzaoxing_en_L1 a :Line ;
     :alignsTo line:shangshanzaoxing_zh_L1 ;
     :lineNumber 1 ;
-    :text "disturbs the journeying bells"@en .
+    :text "journeying bells"@en .
 
 line:shangshanzaoxing_en_L7 a :Line ;
     :alignsTo line:shangshanzaoxing_zh_L7 ;
     :lineNumber 7 ;
-    :text "the dream in Duling Tomb"@en .
+    :text "Duling Tomb"@en .
 
 line:shanjuqiuming_en_L7 a :Line ;
     :alignsTo line:shanjuqiuming_zh_L7 ;
-    :lineNumber 7 ;
-    :text "And what does it matter that"@en .
+    :lineNumber 7 .
 
 line:shanjuqiuming_zh_L8 a :Line ;
     :lineNumber 8 ;
@@ -6767,37 +6758,36 @@ line:shanjuqiuming_zh_L8 a :Line ;
 line:xiangsi_en_L1 a :Line ;
     :alignsTo line:xiangsi_zh_L1 ;
     :lineNumber 1 ;
-    :text "When those red berries come in"@en .
+    :text "red berries"@en .
 
 line:xiariannantingxinda_en_L1 a :Line ;
     :alignsTo line:xiariannantingxinda_zh_L1 ;
     :lineNumber 1 ;
-    :text "The mountain-light suddenly fails"@en .
+    :text "The mountain-light"@en .
 
 line:xiariannantingxinda_en_L2 a :Line ;
     :alignsTo line:xiariannantingxinda_zh_L2 ;
     :lineNumber 2 ;
-    :text "from the lake the slow moon rises"@en .
+    :text "the slow moon"@en .
 
 line:xiariannantingxinda_en_L4 a :Line ;
     :alignsTo line:xiariannantingxinda_zh_L4 ;
     :lineNumber 4 ;
-    :text "open my window and lie down"@en .
+    :text "my window"@en .
 
 line:xiariannantingxinda_en_L7 a :Line ;
     :alignsTo line:xiariannantingxinda_zh_L7 ;
     :lineNumber 7 ;
-    :text "I would take up my lute"@en .
+    :text "my lute"@en .
 
 line:xiariannantingxinda_en_L8 a :Line ;
     :alignsTo line:xiariannantingxinda_zh_L8 ;
-    :lineNumber 8 ;
-    :text "alas who here would understand"@en .
+    :lineNumber 8 .
 
 line:xiariannantingxinda_en_L9 a :Line ;
     :alignsTo line:xiariannantingxinda_zh_L9 ;
     :lineNumber 9 ;
-    :text "I think of you old friend"@en .
+    :text "old friend"@en .
 
 line:xiariannantingxinda_zh_L10 a :Line ;
     :lineNumber 10 ;
@@ -6806,27 +6796,27 @@ line:xiariannantingxinda_zh_L10 a :Line ;
 line:yeyujibei_en_L1 a :Line ;
     :alignsTo line:yeyujibei_zh_L1 ;
     :lineNumber 1 ;
-    :text "You ask me when I am"@en .
+    :text "You"@en .
 
 line:yueyeyishedi_en_L2 a :Line ;
     :alignsTo line:yueyeyishedi_zh_L2 ;
     :lineNumber 2 ;
-    :text "By the first call of autumn"@en .
+    :text "call of autumn …"@en .
 
 line:yueyeyishedi_en_L3 a :Line ;
     :alignsTo line:yueyeyishedi_zh_L3 ;
     :lineNumber 3 ;
-    :text "He knows that the dews tonight"@en .
+    :text "dews"@en .
 
 line:yueyeyishedi_en_L5 a :Line ;
     :alignsTo line:yueyeyishedi_zh_L5 ;
     :lineNumber 5 ;
-    :text "O my brothers, lost and scattered"@en .
+    :text "my brothers"@en .
 
 line:yueyeyishedi_en_L7 a :Line ;
     :alignsTo line:yueyeyishedi_zh_L7 ;
     :lineNumber 7 ;
-    :text "Yet if missives in time of"@en .
+    :text "missives"@en .
 
 line:yueyeyishedi_zh_L8 a :Line ;
     :lineNumber 8 ;
@@ -6835,22 +6825,22 @@ line:yueyeyishedi_zh_L8 a :Line ;
 line:zaofabaidicheng_en_L2 a :Line ;
     :alignsTo line:zaofabaidicheng_zh_L2 ;
     :lineNumber 2 ;
-    :text "A thousand miles to Jiangling, takes"@en .
+    :text "Jiangling"@en .
 
 line:zaofabaidicheng_en_L3 a :Line ;
     :alignsTo line:zaofabaidicheng_zh_L3 ;
     :lineNumber 3 ;
-    :text "In the endless cries of monkeys"@en .
+    :text "endless cries of …"@en .
 
 line:zhulikuan_en_L1 a :Line ;
     :alignsTo line:zhulikuan_zh_L1 ;
     :lineNumber 1 ;
-    :text "Leaning alone in the close bamboos"@en .
+    :text "close bamboos"@en .
 
 line:zhulikuan_en_L4 a :Line ;
     :alignsTo line:zhulikuan_zh_L4 ;
     :lineNumber 4 ;
-    :text "Except my comrade, the bright moon"@en .
+    :text "the bright moon"@en .
 
 per:du-mu a foaf:Person ;
     rdfs:label "Du Mu"@en,
@@ -6877,7 +6867,7 @@ img:sheng a :Image ;
 line:chan_en_L7 a :Line ;
     :alignsTo line:chan_zh_L7 ;
     :lineNumber 7 ;
-    :text "I bless you for your true"@en .
+    :text "you"@en .
 
 line:chan_zh_L2 a :Line ;
     :lineNumber 2 ;
@@ -6914,7 +6904,7 @@ line:chunwang_zh_L8 a :Line ;
 line:chunxiao_en_L4 a :Line ;
     :alignsTo line:chunxiao_zh_L4 ;
     :lineNumber 4 ;
-    :text "And I wonder how many blossoms"@en .
+    :text "blossoms"@en .
 
 line:chunxiao_zh_L1 a :Line ;
     :lineNumber 1 ;
@@ -6931,17 +6921,17 @@ line:chunxiao_zh_L3 a :Line ;
 line:denggao_en_L3 a :Line ;
     :alignsTo line:denggao_zh_L3 ;
     :lineNumber 3 ;
-    :text "Leaves are dropping down like the"@en .
+    :text "Leaves / spray of a …"@en .
 
 line:denggao_en_L5 a :Line ;
     :alignsTo line:denggao_zh_L5 ;
     :lineNumber 5 ;
-    :text "I have come three thousand miles"@en .
+    :text "I have come …"@en .
 
 line:denggao_en_L8 a :Line ;
     :alignsTo line:denggao_zh_L8 ;
     :lineNumber 8 ;
-    :text "Heart-ache and weariness are a thick"@en .
+    :text "wine / a thick dust"@en .
 
 line:denggao_zh_L3 a :Line ;
     :lineNumber 3 ;
@@ -6962,42 +6952,42 @@ line:denggao_zh_L8 a :Line ;
 line:fengqiaoyebo_en_L3 a :Line ;
     :alignsTo line:fengqiaoyebo_zh_L3 ;
     :lineNumber 3 ;
-    :text "the temple on Cold Mountain"@en .
+    :text "Suzhou / the temple on …"@en .
 
 line:fengqiaoyebo_en_L4 a :Line ;
     :alignsTo line:fengqiaoyebo_zh_L4 ;
     :lineNumber 4 ;
-    :text "here in my boat the midnight bell"@en .
+    :text "the midnight bell / my boat"@en .
 
 line:guohuaqinggong_en_L1 a :Line ;
     :alignsTo line:guohuaqinggong_zh_L1 ;
     :lineNumber 1 ;
-    :text "Viewed from afar, the hill's paved"@en .
+    :text "brocade in piles / hill"@en .
 
 line:huanghelousong_en_L1 a :Line ;
     :alignsTo line:huanghelousong_zh_L1 ;
     :lineNumber 1 ;
-    :text "You have left me behind, old"@en .
+    :text "old friend / Yellow Crane Terrace"@en .
 
 line:huanghelousong_en_L4 a :Line ;
     :alignsTo line:huanghelousong_zh_L4 ;
     :lineNumber 4 ;
-    :text "Till now I see only the"@en .
+    :text "the river / heaven"@en .
 
 line:jiangxue_en_L3 a :Line ;
     :alignsTo line:jiangxue_zh_L3 ;
     :lineNumber 3 ;
-    :text "A little boat, a bamboo cloak"@en .
+    :text "A little boat"@en .
 
 line:jingyesi_en_L1 a :Line ;
     :alignsTo line:jingyesi_zh_L1 ;
     :lineNumber 1 ;
-    :text "So bright a gleam"@en .
+    :text "bed / gleam"@en .
 
 line:jingyesi_en_L4 a :Line ;
     :alignsTo line:jingyesi_zh_L4 ;
     :lineNumber 4 ;
-    :text "I thought suddenly of home"@en .
+    :text "home"@en .
 
 line:jingyesi_zh_L2 a :Line ;
     :lineNumber 2 ;
@@ -7010,12 +7000,12 @@ line:jingyesi_zh_L3 a :Line ;
 line:niaomingjian_en_L3 a :Line ;
     :alignsTo line:niaomingjian_zh_L3 ;
     :lineNumber 3 ;
-    :text "The moon comes out and startles"@en .
+    :text "moon / birds"@en .
 
 line:niaomingjian_en_L4 a :Line ;
     :alignsTo line:niaomingjian_zh_L4 ;
     :lineNumber 4 ;
-    :text "They don't stop calling in the"@en .
+    :text "calling / spring ravine"@en .
 
 line:niaomingjian_zh_L2 a :Line ;
     :hasEmotionalTurn false ;
@@ -7025,32 +7015,32 @@ line:niaomingjian_zh_L2 a :Line ;
 line:qiuxi_en_L1 a :Line ;
     :alignsTo line:qiuxi_zh_L1 ;
     :lineNumber 1 ;
-    :text "Her candle-light is silvery on her"@en .
+    :text "candle-light / chill bright screen"@en .
 
 line:qiuxi_en_L2 a :Line ;
     :alignsTo line:qiuxi_zh_L2 ;
     :lineNumber 2 ;
-    :text "Her little silk fan is for"@en .
+    :text "little silk fan / fireflies"@en .
 
 line:qiuxi_en_L3 a :Line ;
     :alignsTo line:qiuxi_zh_L3 ;
     :lineNumber 3 ;
-    :text "She lies watching her staircase cold"@en .
+    :text "staircase / the moon"@en .
 
 line:shangshanzaoxing_en_L5 a :Line ;
     :alignsTo line:shangshanzaoxing_zh_L5 ;
     :lineNumber 5 ;
-    :text "Leaves of Mongolian oak fall"@en .
+    :text "Leaves of Mongolian … / mountain paths"@en .
 
 line:shangshanzaoxing_en_L6 a :Line ;
     :alignsTo line:shangshanzaoxing_zh_L6 ;
     :lineNumber 6 ;
-    :text "Citron flowers brighten the walls"@en .
+    :text "Citron flowers / walls of the …"@en .
 
 line:shangshanzaoxing_en_L8 a :Line ;
     :alignsTo line:shangshanzaoxing_zh_L8 ;
     :lineNumber 8 ;
-    :text "bobbing ducks filling the curving pool"@en .
+    :text "the curving pool / bobbing ducks"@en .
 
 line:shangshanzaoxing_zh_L1 a :Line ;
     :lineNumber 1 ;
@@ -7063,17 +7053,17 @@ line:shangshanzaoxing_zh_L7 a :Line ;
 line:shanjuqiuming_en_L1 a :Line ;
     :alignsTo line:shanjuqiuming_zh_L1 ;
     :lineNumber 1 ;
-    :text "After rain the empty mountain"@en .
+    :text "empty mountain / rain"@en .
 
 line:shanjuqiuming_en_L3 a :Line ;
     :alignsTo line:shanjuqiuming_zh_L3 ;
     :lineNumber 3 ;
-    :text "Moonlight in its groves of pine"@en .
+    :text "Moonlight / groves of pine"@en .
 
 line:shanjuqiuming_en_L4 a :Line ;
     :alignsTo line:shanjuqiuming_zh_L4 ;
     :lineNumber 4 ;
-    :text "Stones of crystal in its brooks"@en .
+    :text "brooks / Stones of crystal"@en .
 
 line:shanjuqiuming_zh_L2 a :Line ;
     :lineNumber 2 ;
@@ -7082,7 +7072,7 @@ line:shanjuqiuming_zh_L2 a :Line ;
 line:xiangsi_en_L4 a :Line ;
     :alignsTo line:xiangsi_zh_L4 ;
     :lineNumber 4 ;
-    :text "As a symbol of our love"@en .
+    :text "a symbol"@en .
 
 line:xiangsi_zh_L2 a :Line ;
     :lineNumber 2 ;
@@ -7095,17 +7085,17 @@ line:xiangsi_zh_L3 a :Line ;
 line:xiariannantingxinda_en_L3 a :Line ;
     :alignsTo line:xiariannantingxinda_zh_L3 ;
     :lineNumber 3 ;
-    :text "loosen my hair to enjoy the evening coolness"@en .
+    :text "my hair / the evening coolness"@en .
 
 line:xiariannantingxinda_en_L5 a :Line ;
     :alignsTo line:xiariannantingxinda_zh_L5 ;
     :lineNumber 5 ;
-    :text "The wind brings me odours of lotuses"@en .
+    :text "The wind / odours of lotuses"@en .
 
 line:xiariannantingxinda_en_L6 a :Line ;
     :alignsTo line:xiariannantingxinda_zh_L6 ;
     :lineNumber 6 ;
-    :text "bamboo-leaves drip with a music of dew"@en .
+    :text "dew / a music"@en .
 
 line:xiariannantingxinda_zh_L1 a :Line ;
     :lineNumber 1 ;
@@ -7136,17 +7126,17 @@ line:xiariannantingxinda_zh_L9 a :Line ;
 line:yeyujibei_en_L2 a :Line ;
     :alignsTo line:yeyujibei_zh_L2 ;
     :lineNumber 2 ;
-    :text "I dream of your mountains and"@en .
+    :text "the rain / autumn pools"@en .
 
 line:yeyujibei_en_L3 a :Line ;
     :alignsTo line:yeyujibei_zh_L3 ;
     :lineNumber 3 ;
-    :text "Oh, when shall we be trimming"@en .
+    :text "wicks"@en .
 
 line:yeyujibei_en_L4 a :Line ;
     :alignsTo line:yeyujibei_zh_L4 ;
     :lineNumber 4 ;
-    :text "When shall I be hearing your"@en .
+    :text "the rain / your voice"@en .
 
 line:yeyujibei_zh_L1 a :Line ;
     :lineNumber 1 ;
@@ -7159,22 +7149,22 @@ line:yeyujibei_zh_L4 a :Line ;
 line:yongliu_en_L1 a :Line ;
     :alignsTo line:yongliu_zh_L1 ;
     :lineNumber 1 ;
-    :text "Up to your crown, O willow"@en .
+    :text "green of jades / willow"@en .
 
 line:yongliu_en_L2 a :Line ;
     :alignsTo line:yongliu_zh_L2 ;
     :lineNumber 2 ;
-    :text "Myriads of twigs so verdant, droop"@en .
+    :text "silken braids / Myriads of twigs"@en .
 
 line:yongliu_en_L3 a :Line ;
     :alignsTo line:yongliu_zh_L3 ;
     :lineNumber 3 ;
-    :text "Who knows who the tailor is"@en .
+    :text "leaves so fine / tailor"@en .
 
 line:yongliu_en_L4 a :Line ;
     :alignsTo line:yongliu_zh_L4 ;
     :lineNumber 4 ;
-    :text "The vernal winds past February, sharp"@en .
+    :text "vernal winds / scissors’ blades"@en .
 
 line:yongliu_zh_L3 a :Line ;
     :hasEmotionalTurn false ;
@@ -7184,7 +7174,7 @@ line:yongliu_zh_L3 a :Line ;
 line:yueyeyishedi_en_L1 a :Line ;
     :alignsTo line:yueyeyishedi_zh_L1 ;
     :lineNumber 1 ;
-    :text "A wanderer hears drums portending battle"@en .
+    :text "drums portending battle / wanderer"@en .
 
 line:yueyeyishedi_zh_L2 a :Line ;
     :lineNumber 2 ;
@@ -7209,12 +7199,12 @@ line:yueyeyishedi_zh_L7 a :Line ;
 line:zaofabaidicheng_en_L1 a :Line ;
     :alignsTo line:zaofabaidicheng_zh_L1 ;
     :lineNumber 1 ;
-    :text "At dawn I left Baidi enwrapped"@en .
+    :text "Baidi / clouds aglow"@en .
 
 line:zaofabaidicheng_en_L4 a :Line ;
     :alignsTo line:zaofabaidicheng_zh_L4 ;
     :lineNumber 4 ;
-    :text "I’ve skiffed past myriads of mountains"@en .
+    :text "skiffed / myriads of mountains"@en .
 
 line:zaofabaidicheng_zh_L2 a :Line ;
     :hasEmotionalTurn false ;
@@ -7229,7 +7219,7 @@ line:zaofabaidicheng_zh_L3 a :Line ;
 line:zhulikuan_en_L3 a :Line ;
     :alignsTo line:zhulikuan_zh_L3 ;
     :lineNumber 3 ;
-    :text "Too softly for anyone to hear"@en .
+    :text "anyone"@en .
 
 line:zhulikuan_zh_L1 a :Line ;
     :hasEmotionalTurn false ;
@@ -7358,7 +7348,7 @@ img:zhu_candle a :Image ;
 line:chan_en_L6 a :Line ;
     :alignsTo line:chan_zh_L6 ;
     :lineNumber 6 ;
-    :text "I have let my garden fill"@en .
+    :text "my garden / weeds"@en .
 
 line:chan_zh_L7 a :Line ;
     :hasEmotionalTurn true ;
@@ -7369,12 +7359,12 @@ line:chan_zh_L7 a :Line ;
 line:chunwang_en_L2 a :Line ;
     :alignsTo line:chunwang_zh_L2 ;
     :lineNumber 2 ;
-    :text "And spring comes green again to"@en .
+    :text "grasses / trees"@en .
 
 line:chunwang_en_L3 a :Line ;
     :alignsTo line:chunwang_zh_L3 ;
     :lineNumber 3 ;
-    :text "Where petals have been shed like"@en .
+    :text "petals / tears"@en .
 
 line:chunxiao_zh_L4 a :Line ;
     :hasEmotionalTurn true ;
@@ -7385,7 +7375,7 @@ line:chunxiao_zh_L4 a :Line ;
 line:denggao_en_L6 a :Line ;
     :alignsTo line:denggao_zh_L6 ;
     :lineNumber 6 ;
-    :text "And with my hundred years of"@en .
+    :text "woe / this height"@en .
 
 line:denggao_zh_L5 a :Line ;
     :hasEmotionalTurn true ;
@@ -7406,12 +7396,12 @@ line:fengqiaoyebo_zh_L4 a :Line ;
 line:guohuaqinggong_en_L2 a :Line ;
     :alignsTo line:guohuaqinggong_zh_L2 ;
     :lineNumber 2 ;
-    :text "The palace doors on hilltops opened"@en .
+    :text "hilltops / palace doors"@en .
 
 line:guohuaqinggong_en_L4 a :Line ;
     :alignsTo line:guohuaqinggong_zh_L4 ;
     :lineNumber 4 ;
-    :text "How many steeds which brought her"@en .
+    :text "fruit / steeds"@en .
 
 line:guohuaqinggong_zh_L1 a :Line ;
     :connectionMode :Connected ;
@@ -7427,12 +7417,12 @@ line:guohuaqinggong_zh_L4 a :Line ;
 line:huanghelousong_en_L2 a :Line ;
     :alignsTo line:huanghelousong_zh_L2 ;
     :lineNumber 2 ;
-    :text "On your way to visit Yangzhou"@en .
+    :text "misty month of … / Yangzhou"@en .
 
 line:huanghelousong_en_L3 a :Line ;
     :alignsTo line:huanghelousong_zh_L3 ;
     :lineNumber 3 ;
-    :text "Your sail, a single shadow, becomes"@en .
+    :text "Your sail, a … / blue sky"@en .
 
 line:huanghelousong_zh_L1 a :Line ;
     :connectionMode :Connected ;
@@ -7447,12 +7437,12 @@ line:huanghelousong_zh_L4 a :Line ;
 line:jiangxue_en_L1 a :Line ;
     :alignsTo line:jiangxue_zh_L1 ;
     :lineNumber 1 ;
-    :text "A hundred mountains and no bird"@en .
+    :text "A hundred mountains / no bird"@en .
 
 line:jiangxue_en_L2 a :Line ;
     :alignsTo line:jiangxue_zh_L2 ;
     :lineNumber 2 ;
-    :text "A thousand paths without a footprint"@en .
+    :text "A thousand paths / footprint"@en .
 
 line:jingyesi_zh_L1 a :Line ;
     :connectionMode :Connected ;
@@ -7468,7 +7458,7 @@ line:jingyesi_zh_L4 a :Line ;
 line:niaomingjian_en_L1 a :Line ;
     :alignsTo line:niaomingjian_zh_L1 ;
     :lineNumber 1 ;
-    :text "I'm idle, as osmanthus flowers fall"@en .
+    :text "I / osmanthus flowers"@en .
 
 line:niaomingjian_zh_L3 a :Line ;
     :connectionMode :Connected ;
@@ -7491,7 +7481,7 @@ line:qiuxi_zh_L2 a :Line ;
 line:shangshanzaoxing_en_L2 a :Line ;
     :alignsTo line:shangshanzaoxing_zh_L2 ;
     :lineNumber 2 ;
-    :text "The traveler grieves for leaving home"@en .
+    :text "traveler / home"@en .
 
 line:shangshanzaoxing_zh_L5 a :Line ;
     :connectionMode :Connected ;
@@ -7506,12 +7496,12 @@ line:shangshanzaoxing_zh_L6 a :Line ;
 line:shanjuqiuming_en_L5 a :Line ;
     :alignsTo line:shanjuqiuming_zh_L5 ;
     :lineNumber 5 ;
-    :text "Bamboos whisper of washer-girls bound home"@en .
+    :text "Bamboos whisper / washer-girls"@en .
 
 line:shanjuqiuming_en_L6 a :Line ;
     :alignsTo line:shanjuqiuming_zh_L6 ;
     :lineNumber 6 ;
-    :text "Lotus-leaves yield before a fisher-boat"@en .
+    :text "Lotus-leaves / fisher-boat"@en .
 
 line:shanjuqiuming_zh_L1 a :Line ;
     :connectionMode :Connected ;
@@ -7537,7 +7527,7 @@ line:shanjuqiuming_zh_L7 a :Line ;
 line:xiangsi_en_L2 a :Line ;
     :alignsTo line:xiangsi_zh_L2 ;
     :lineNumber 2 ;
-    :text "Flushing on your southland branches"@en .
+    :text "your southland / branches / your"@en .
 
 line:xiangsi_zh_L1 a :Line ;
     :connectionMode :Connected ;
@@ -7597,7 +7587,7 @@ line:yongliu_zh_L4 a :Line ;
 line:yueyeyishedi_en_L4 a :Line ;
     :alignsTo line:yueyeyishedi_zh_L4 ;
     :lineNumber 4 ;
-    :text "How much brighter the moonlight is"@en .
+    :text "moonlight / home"@en .
 
 line:yueyeyishedi_zh_L1 a :Line ;
     :connectionMode :Connected ;
@@ -7619,7 +7609,7 @@ line:zaofabaidicheng_zh_L4 a :Line ;
 line:zhulikuan_en_L2 a :Line ;
     :alignsTo line:zhulikuan_zh_L2 ;
     :lineNumber 2 ;
-    :text "I am playing my lute and"@en .
+    :text "my lute / humming a song"@en .
 
 per:wang-wei a foaf:Person ;
     rdfs:label "Wang Wei"@en,
@@ -7634,7 +7624,7 @@ line:chan_zh_L6 a :Line ;
 line:chunwang_en_L1 a :Line ;
     :alignsTo line:chunwang_zh_L1 ;
     :lineNumber 1 ;
-    :text "Though a country be sundered, hills"@en .
+    :text "country / hills / rivers"@en .
 
 line:chunwang_zh_L3 a :Line ;
     :connectionMode :Connected ;
@@ -7646,12 +7636,12 @@ line:chunwang_zh_L3 a :Line ;
 line:denggao_en_L1 a :Line ;
     :alignsTo line:denggao_zh_L1 ;
     :lineNumber 1 ;
-    :text "In a sharp gale from the"@en .
+    :text "sharp gale / wide sky / apes are whimpering"@en .
 
 line:denggao_en_L2 a :Line ;
     :alignsTo line:denggao_zh_L2 ;
     :lineNumber 2 ;
-    :text "Birds are flying homeward over the"@en .
+    :text "clear lake / white sand / Birds"@en .
 
 line:denggao_zh_L6 a :Line ;
     :connectionMode :Juxtaposed ;
@@ -7661,7 +7651,7 @@ line:denggao_zh_L6 a :Line ;
 line:fengqiaoyebo_en_L1 a :Line ;
     :alignsTo line:fengqiaoyebo_zh_L1 ;
     :lineNumber 1 ;
-    :text "a crow caws through the frost"@en .
+    :text "the moon / a crow caws / the frost"@en .
 
 line:fengqiaoyebo_zh_L2 a :Line ;
     :connectionMode :Juxtaposed ;
@@ -7673,7 +7663,7 @@ line:fengqiaoyebo_zh_L2 a :Line ;
 line:guohuaqinggong_en_L3 a :Line ;
     :alignsTo line:guohuaqinggong_zh_L3 ;
     :lineNumber 3 ;
-    :text "A steed which raised red dust"@en .
+    :text "A steed / red dust / fair mistress"@en .
 
 line:guohuaqinggong_zh_L2 a :Line ;
     :connectionMode :Juxtaposed ;
@@ -7695,7 +7685,7 @@ line:huanghelousong_zh_L3 a :Line ;
 line:jiangxue_en_L4 a :Line ;
     :alignsTo line:jiangxue_zh_L4 ;
     :lineNumber 4 ;
-    :text "An old man fishing in the"@en .
+    :text "An old man … / cold river / snow"@en .
 
 line:jiangxue_zh_L1 a :Line ;
     :connectionMode :Juxtaposed ;
@@ -7730,7 +7720,7 @@ line:niaomingjian_zh_L1 a :Line ;
 line:qiuxi_en_L4 a :Line ;
     :alignsTo line:qiuxi_zh_L4 ;
     :lineNumber 4 ;
-    :text "And two stars parted by the"@en .
+    :text "two stars parted / two stars parted / River of Heaven"@en .
 
 line:qiuxi_zh_L1 a :Line ;
     :connectionMode :Connected ;
@@ -7753,12 +7743,12 @@ line:qiuxi_zh_L4 a :Line ;
 line:shangshanzaoxing_en_L3 a :Line ;
     :alignsTo line:shangshanzaoxing_zh_L3 ;
     :lineNumber 3 ;
-    :text "Cocks crow small inn and the moon"@en .
+    :text "Cocks crow / small inn / the moon"@en .
 
 line:shangshanzaoxing_en_L4 a :Line ;
     :alignsTo line:shangshanzaoxing_zh_L4 ;
     :lineNumber 4 ;
-    :text "Footprints boards of bridge and the frost"@en .
+    :text "Footprints / boards of bridge / the frost"@en .
 
 line:shangshanzaoxing_zh_L2 a :Line ;
     :connectionMode :Connected ;
@@ -7846,7 +7836,7 @@ line:denggao_zh_L2 a :Line ;
 line:fengqiaoyebo_en_L2 a :Line ;
     :alignsTo line:fengqiaoyebo_zh_L2 ;
     :lineNumber 2 ;
-    :text "a fisherman moves with his torch"@en .
+    :text "maple-trees / his torch / the shadows / a fisherman"@en .
 
 line:fengqiaoyebo_zh_L1 a :Line ;
     :connectionMode :Juxtaposed ;

@@ -48,6 +48,7 @@ def m_omitted_target(t):   row(t, "renderings", "r3")["target_realization_id"] =
 def m_added_source(t):     row(t, "renderings", "r5")["source_realization_id"] = "z1_moon"
 def m_unknown_image(t):    row(t, "realizations", "z1_moon")["image_id"] = "nope"
 def m_long_quote(t):       row(t, "translation_lines", "jingyesi_en_L1")["short_quote"] = "So bright a gleam on the foot of my bed"
+def m_not_image_quote(t):  row(t, "translation_lines", "jingyesi_en_L2")["short_quote"] = "already"
 def m_punctuation(t):      row(t, "lines", "jingyesi_zh_L1")["text_zh"] = "床前明月光，"
 def m_bad_boolean(t):      row(t, "lines", "jingyesi_zh_L3")["has_parallelism"] = "yes"
 def m_line_count(t):       row(t, "poems", "jingyesi")["line_count"] = "5"
@@ -77,7 +78,8 @@ MUTATIONS = [
     ("Omitted with a target (N1)", m_omitted_target, "(N1)"),
     ("Added with a source (N2)", m_added_source, "(N2)"),
     ("unknown image_id", m_unknown_image, "unknown image_id"),
-    ("quotation too long", m_long_quote, "short quotations only"),
+    ("quotation too long", m_long_quote, "store the image phrase only"),
+    ("quotation that is not an image phrase", m_not_image_quote, "not an image phrase"),
     ("punctuation in Chinese text", m_punctuation, "Chinese characters only"),
     ("boolean written as yes", m_bad_boolean, "must be true, false"),
     ("line_count mismatch", m_line_count, "line_count 5"),

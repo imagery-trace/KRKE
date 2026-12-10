@@ -71,6 +71,7 @@ REQUIRED = {
     "line_renderings": ["translation_id", "source_line_id", "annotation_method", "annotator"],
 }
 MAX_QUOTE_WORDS = 8      # copyright guard: quotations from translations stay short
+MAX_QUOTE_PART_WORDS = 3  # ... and short_quote keeps at most this many words per image phrase
 # images.csv wikidata_match -> how close the linked item is (written as skos:exactMatch, closeMatch, broadMatch)
 WIKIDATA_MATCH = ("exact", "close", "broad")
 MAX_CONNECTIVE_WORDS = 3
@@ -176,8 +177,18 @@ def check_tables(tables, vocab=None):
             err("translation_lines", r, f"unknown translation_id '{r['translation_id']}'")
         if r["aligns_to_line_id"] and r["aligns_to_line_id"] not in by_id["lines"]:
             err("translation_lines", r, f"unknown aligns_to_line_id '{r['aligns_to_line_id']}'")
-        if words(r["short_quote"]) > MAX_QUOTE_WORDS:
-            err("translation_lines", r, f"short_quote has more than {MAX_QUOTE_WORDS} words (store short quotations only)")
+        # Copyright guard: short_quote holds only the image phrases of this line (at most
+        # MAX_QUOTE_PART_WORDS words each, " / " between phrases, " …" after a cut), never the
+        # whole line; eight-word quotes added up to most of every translation.
+        forms = [x["surface_form"] for x in tables["realizations"]["rows"]
+                 if x["lang"] == "en" and x["line_id"] == r["line_id"]]
+        for part in filter(None, (p.strip() for p in r["short_quote"].split(" / "))):
+            cut = part.endswith("…")
+            text = part.rstrip("… ").strip()
+            if words(text) > MAX_QUOTE_PART_WORDS:
+                err("translation_lines", r, f"short_quote part '{part}' has more than {MAX_QUOTE_PART_WORDS} words (store the image phrase only)")
+            elif not any(f == text or (cut and f.startswith(text + " ")) for f in forms):
+                err("translation_lines", r, f"short_quote part '{part}' is not an image phrase of this line (realizations.csv)")
 
     wd = {}
     for r in tables["poems"]["rows"]:
