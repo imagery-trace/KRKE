@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Reasoner check recorded in the README: HermiT in Protégé finds the ontology plus data consistent, with no unsatisfiable class (2026-12-10).
 - README: removed the sentence on earlier course projects that informed the repository structure.
 - Documentation brought up to date: README (status 1.0, file table with `analysis/`, `ontology/shapes.ttl`, `index.html`, `imagery/`; removed the pointers to files that are not in the repository; outcome list), codebook (status, scope, the pilot-only statements, open decisions with how the data settled them, a "Changes after v0.3" section), a banner on annotator C's case notes, and the documentation page (tone list fixed, quotation rule, Wikidata match levels, reference-page link). `qin` gets its `SYMBOL:` note.
 - Symbolism: `denggao_r_L5_ke` filled (`symbolism_lost` and `symbolism_explained` both `false`) and the image 客 gets `conventional_connotation = Nostalgic`, which adds rows to query B3. Codebook 4.2: an Added rendering keeps both symbolism flags empty (the explanation is recorded on the image it explains); `check_data.py` now requires the flags on every symbolic rendering with a source and rejects them elsewhere (two new test cases). Codebook: 竹里馆 and 秋夕 are decided, not turns. The analysis results, figure 6 and `analysis/query_validation.md` are updated (symbolism loss 10 of 42, 23.81%).
