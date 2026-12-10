@@ -1,0 +1,11 @@
+rendering_id,translation_id,poem_id,title_zh,title_en,source_line_id,image_id,image_label,symbolism,source_form,target_form,outcome,symbolism_lost,symbolism_explained
+yueyeyishedi_r_L2_yansheng,yueyeyishedi_en,yueyeyishedi,月夜忆舍弟,Remembering My Brothers on a Moonlight Night,yueyeyishedi_zh_L2,yansheng,call of the wild goose,ConventionalSymbol,雁声,call of autumn from a wildgoose,Retained,true,false
+xiangsi_r_L1_hongdou,xiangsi_en,xiangsi,相思,Lovesickness,xiangsi_zh_L1,hongdou,red bean (love pea),ConventionalSymbol,红豆,red berries,Substituted,true,false
+zhulikuan_r_L2_qin,zhulikuan_en,zhulikuan,竹里馆,In a Retreat Among Bamboos,zhulikuan_zh_L2,qin,qin,ConventionalSymbol,琴,my lute,Substituted,true,false
+jiangxue_r_L3_weng,jiangxue_en,jiangxue,江雪,River-snow,jiangxue_zh_L3,weng,old man,ConventionalSymbol,蓑笠翁,An old man fishing,Retained,true,false
+chan_r_L7_jun_cicada,chan_en,chan,蝉,A Cicada,chan_zh_L7,jun_cicada,you (the cicada),ConventionalSymbol,君,you,Retained,true,false
+qiuxi_r_L2_shan_fan,qiuxi_en,qiuxi,秋夕,In the Autumn Night,qiuxi_zh_L2,shan_fan,fan,ConventionalSymbol,轻罗小扇,little silk fan,Explicated,true,false
+qiuxi_r_L2_ying,qiuxi_en,qiuxi,秋夕,In the Autumn Night,qiuxi_zh_L2,ying,firefly,ConventionalSymbol,流萤,fireflies,Retained,true,false
+jingyesi_r_L1_yue,jingyesi_en,jingyesi,静夜思,Thoughts in the Silent Night,jingyesi_zh_L1,yue,moon,ConventionalSymbol,明月,gleam,Generalized,true,false
+xiariannantingxinda_r_L7_qin,xiariannantingxinda_en,xiariannantingxinda,夏日南亭怀辛大,Thinking of Xin in South Pavilion on a Summer's Day,xiariannantingxinda_zh_L7,qin,qin,ConventionalSymbol,鸣琴,my lute,Substituted,true,false
+shangshanzaoxing_r_L8_yan,shangshanzaoxing_en,shangshanzaoxing,商山早行,Early Departure at Shang Mountain,shangshanzaoxing_zh_L8,yan,wild goose,ConventionalSymbol,雁,,Omitted,true,false

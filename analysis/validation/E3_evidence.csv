@@ -1,0 +1,180 @@
+poem_id,title_zh,title_en,translation_id,rendering_id,outcome,is_changed
+denggao,登高,A Long Climb ( Climbing High ),denggao_en,denggao_r_L1_feng_wind,Specified,true
+denggao,登高,A Long Climb ( Climbing High ),denggao_en,denggao_r_L1_tian,Retained,false
+denggao,登高,A Long Climb ( Climbing High ),denggao_en,denggao_r_L1_yuan,Retained,false
+denggao,登高,A Long Climb ( Climbing High ),denggao_en,denggao_r_L2_zhu_islet,Substituted,true
+denggao,登高,A Long Climb ( Climbing High ),denggao_en,denggao_r_L2_sha,Retained,false
+denggao,登高,A Long Climb ( Climbing High ),denggao_en,denggao_r_L2_niao,Retained,false
+denggao,登高,A Long Climb ( Climbing High ),denggao_en,denggao_r_L3_luomu,Retained,false
+denggao,登高,A Long Climb ( Climbing High ),denggao_en,denggao_r_L3_pubu,Added,true
+denggao,登高,A Long Climb ( Climbing High ),denggao_en,denggao_r_L4_changjiang,Generalized,true
+denggao,登高,A Long Climb ( Climbing High ),denggao_en,denggao_r_L5_ke,Generalized,true
+denggao,登高,A Long Climb ( Climbing High ),denggao_en,denggao_r_L6_bing_illness,Substituted,true
+denggao,登高,A Long Climb ( Climbing High ),denggao_en,denggao_r_L6_tai,Generalized,true
+denggao,登高,A Long Climb ( Climbing High ),denggao_en,denggao_r_L7_bin,Explicated,true
+denggao,登高,A Long Climb ( Climbing High ),denggao_en,denggao_r_L8_bei,Substituted,true
+denggao,登高,A Long Climb ( Climbing High ),denggao_en,denggao_r_L8_chentu,Added,true
+chunwang,春望,A Spring View,chunwang_en,chunwang_r_L1_guo,Retained,false
+chunwang,春望,A Spring View,chunwang_en,chunwang_r_L1_shan,Retained,false
+chunwang,春望,A Spring View,chunwang_en,chunwang_r_L1_he,Retained,false
+chunwang,春望,A Spring View,chunwang_en,chunwang_r_L2_cheng,Omitted,true
+chunwang,春望,A Spring View,chunwang_en,chunwang_r_L2_cao,Retained,false
+chunwang,春望,A Spring View,chunwang_en,chunwang_r_L2_mu,Retained,false
+chunwang,春望,A Spring View,chunwang_en,chunwang_r_L3_hua,Substituted,true
+chunwang,春望,A Spring View,chunwang_en,chunwang_r_L3_lei,Retained,false
+chunwang,春望,A Spring View,chunwang_en,chunwang_r_L4_niao,Explicated,true
+chunwang,春望,A Spring View,chunwang_en,chunwang_r_L5_fenghuo,Retained,false
+chunwang,春望,A Spring View,chunwang_en,chunwang_r_L6_jiashu,Generalized,true
+chunwang,春望,A Spring View,chunwang_en,chunwang_r_L7_baitou,Explicated,true
+chunwang,春望,A Spring View,chunwang_en,chunwang_r_L8_zan,Retained,false
+yueyeyishedi,月夜忆舍弟,Remembering My Brothers on a Moonlight Night,yueyeyishedi_en,yueyeyishedi_r_L1_shugu,Explicated,true
+yueyeyishedi,月夜忆舍弟,Remembering My Brothers on a Moonlight Night,yueyeyishedi_en,yueyeyishedi_r_L1_ren,Specified,true
+yueyeyishedi,月夜忆舍弟,Remembering My Brothers on a Moonlight Night,yueyeyishedi_en,yueyeyishedi_r_L2_yansheng,Retained,false
+yueyeyishedi,月夜忆舍弟,Remembering My Brothers on a Moonlight Night,yueyeyishedi_en,yueyeyishedi_r_L3_lu,Retained,false
+yueyeyishedi,月夜忆舍弟,Remembering My Brothers on a Moonlight Night,yueyeyishedi_en,yueyeyishedi_r_L4_yue,Retained,false
+yueyeyishedi,月夜忆舍弟,Remembering My Brothers on a Moonlight Night,yueyeyishedi_en,yueyeyishedi_r_L4_guxiang,Retained,false
+yueyeyishedi,月夜忆舍弟,Remembering My Brothers on a Moonlight Night,yueyeyishedi_en,yueyeyishedi_r_L5_di,Generalized,true
+yueyeyishedi,月夜忆舍弟,Remembering My Brothers on a Moonlight Night,yueyeyishedi_en,yueyeyishedi_r_L6_jia,Omitted,true
+yueyeyishedi,月夜忆舍弟,Remembering My Brothers on a Moonlight Night,yueyeyishedi_en,yueyeyishedi_r_L7_shu_letter,Retained,false
+xiangsi,相思,Lovesickness,xiangsi_en,xiangsi_r_L1_hongdou,Substituted,true
+xiangsi,相思,Lovesickness,xiangsi_en,xiangsi_r_L1_nanguo,Explicated,true
+xiangsi,相思,Lovesickness,xiangsi_en,xiangsi_r_L2_zhi,Retained,false
+xiangsi,相思,Lovesickness,xiangsi_en,xiangsi_r_L3_jun_addressee,Retained,false
+xiangsi,相思,Lovesickness,xiangsi_en,xiangsi_r_L4_hongdou,Substituted,true
+shanjuqiuming,山居秋暝,An Autumn Evening in the Mountains,shanjuqiuming_en,shanjuqiuming_r_L1_shan,Retained,false
+shanjuqiuming,山居秋暝,An Autumn Evening in the Mountains,shanjuqiuming_en,shanjuqiuming_r_L1_yu,Retained,false
+shanjuqiuming,山居秋暝,An Autumn Evening in the Mountains,shanjuqiuming_en,shanjuqiuming_r_L2_tianqi,Omitted,true
+shanjuqiuming,山居秋暝,An Autumn Evening in the Mountains,shanjuqiuming_en,shanjuqiuming_r_L3_yue,Retained,false
+shanjuqiuming,山居秋暝,An Autumn Evening in the Mountains,shanjuqiuming_en,shanjuqiuming_r_L3_song,Explicated,true
+shanjuqiuming,山居秋暝,An Autumn Evening in the Mountains,shanjuqiuming_en,shanjuqiuming_r_L4_quan,Substituted,true
+shanjuqiuming,山居秋暝,An Autumn Evening in the Mountains,shanjuqiuming_en,shanjuqiuming_r_L4_shi,Retained,false
+shanjuqiuming,山居秋暝,An Autumn Evening in the Mountains,shanjuqiuming_en,shanjuqiuming_r_L5_zhu_bamboo,Retained,false
+shanjuqiuming,山居秋暝,An Autumn Evening in the Mountains,shanjuqiuming_en,shanjuqiuming_r_L5_huannv,Retained,false
+shanjuqiuming,山居秋暝,An Autumn Evening in the Mountains,shanjuqiuming_en,shanjuqiuming_r_L6_lian,Substituted,true
+shanjuqiuming,山居秋暝,An Autumn Evening in the Mountains,shanjuqiuming_en,shanjuqiuming_r_L6_yuzhou,Retained,false
+shanjuqiuming,山居秋暝,An Autumn Evening in the Mountains,shanjuqiuming_en,shanjuqiuming_r_L7_chunfang,Omitted,true
+niaomingjian,鸟鸣涧,Birds Calling in the Ravine,niaomingjian_en,niaomingjian_r_L1_ren,Retained,false
+niaomingjian,鸟鸣涧,Birds Calling in the Ravine,niaomingjian_en,niaomingjian_r_L1_guihua,Retained,false
+niaomingjian,鸟鸣涧,Birds Calling in the Ravine,niaomingjian_en,niaomingjian_r_L2_shan,Retained,false
+niaomingjian,鸟鸣涧,Birds Calling in the Ravine,niaomingjian_en,niaomingjian_r_L3_yue,Retained,false
+niaomingjian,鸟鸣涧,Birds Calling in the Ravine,niaomingjian_en,niaomingjian_r_L3_niao,Retained,false
+niaomingjian,鸟鸣涧,Birds Calling in the Ravine,niaomingjian_en,niaomingjian_r_L4_ming,Retained,false
+niaomingjian,鸟鸣涧,Birds Calling in the Ravine,niaomingjian_en,niaomingjian_r_L4_jian,Retained,false
+zhulikuan,竹里馆,In a Retreat Among Bamboos,zhulikuan_en,zhulikuan_r_L1_zhu_bamboo,Retained,false
+zhulikuan,竹里馆,In a Retreat Among Bamboos,zhulikuan_en,zhulikuan_r_L2_qin,Substituted,true
+zhulikuan,竹里馆,In a Retreat Among Bamboos,zhulikuan_en,zhulikuan_r_L2_xiao,Substituted,true
+zhulikuan,竹里馆,In a Retreat Among Bamboos,zhulikuan_en,zhulikuan_r_L3_lin,Omitted,true
+zhulikuan,竹里馆,In a Retreat Among Bamboos,zhulikuan_en,zhulikuan_r_L3_ren,Retained,false
+zhulikuan,竹里馆,In a Retreat Among Bamboos,zhulikuan_en,zhulikuan_r_L4_yue,Explicated,true
+chunxiao,春晓,A Spring Morning,chunxiao_en,chunxiao_r_L1_mian,Substituted,true
+chunxiao,春晓,A Spring Morning,chunxiao_en,chunxiao_r_L2_niao,Retained,false
+chunxiao,春晓,A Spring Morning,chunxiao_en,chunxiao_r_L3_fengyusheng,Substituted,true
+chunxiao,春晓,A Spring Morning,chunxiao_en,chunxiao_r_L4_hua,Retained,false
+jiangxue,江雪,River-snow,jiangxue_en,jiangxue_r_L1_shan,Retained,false
+jiangxue,江雪,River-snow,jiangxue_en,jiangxue_r_L1_niao,Retained,false
+jiangxue,江雪,River-snow,jiangxue_en,jiangxue_r_L2_jing,Retained,false
+jiangxue,江雪,River-snow,jiangxue_en,jiangxue_r_L2_renzong,Specified,true
+jiangxue,江雪,River-snow,jiangxue_en,jiangxue_r_L3_zhou,Generalized,true
+jiangxue,江雪,River-snow,jiangxue_en,jiangxue_r_L3_weng,Retained,false
+jiangxue,江雪,River-snow,jiangxue_en,jiangxue_r_L4_jiang,Retained,false
+jiangxue,江雪,River-snow,jiangxue_en,jiangxue_r_L4_xue,Retained,false
+huanghelousong,黄鹤楼送孟浩然之广陵,A Farewell to Meng Haoran on His Way to Yangzhou,huanghelousong_en,huanghelousong_r_L1_guren,Retained,false
+huanghelousong,黄鹤楼送孟浩然之广陵,A Farewell to Meng Haoran on His Way to Yangzhou,huanghelousong_en,huanghelousong_r_L1_huanghelou,Retained,false
+huanghelousong,黄鹤楼送孟浩然之广陵,A Farewell to Meng Haoran on His Way to Yangzhou,huanghelousong_en,huanghelousong_r_L2_yanhua,Retained,false
+huanghelousong,黄鹤楼送孟浩然之广陵,A Farewell to Meng Haoran on His Way to Yangzhou,huanghelousong_en,huanghelousong_r_L2_yangzhou,Retained,false
+huanghelousong,黄鹤楼送孟浩然之广陵,A Farewell to Meng Haoran on His Way to Yangzhou,huanghelousong_en,huanghelousong_r_L3_fan,Explicated,true
+huanghelousong,黄鹤楼送孟浩然之广陵,A Farewell to Meng Haoran on His Way to Yangzhou,huanghelousong_en,huanghelousong_r_L3_tian,Retained,false
+huanghelousong,黄鹤楼送孟浩然之广陵,A Farewell to Meng Haoran on His Way to Yangzhou,huanghelousong_en,huanghelousong_r_L4_changjiang,Generalized,true
+huanghelousong,黄鹤楼送孟浩然之广陵,A Farewell to Meng Haoran on His Way to Yangzhou,huanghelousong_en,huanghelousong_r_L4_tianji,Substituted,true
+chan,蝉,A Cicada,chan_en,chan_r_L2_sheng,Specified,true
+chan,蝉,A Cicada,chan_en,chan_r_L3_huxi,Added,true
+chan,蝉,A Cicada,chan_en,chan_r_L4_shu_tree,Retained,false
+chan,蝉,A Cicada,chan_en,chan_r_L5_geng,Retained,false
+chan,蝉,A Cicada,chan_en,chan_r_L6_guyuan,Retained,false
+chan,蝉,A Cicada,chan_en,chan_r_L6_wu_weeds,Retained,false
+chan,蝉,A Cicada,chan_en,chan_r_L7_jun_cicada,Retained,false
+yeyujibei,夜雨寄北,Note On a Rainy Night to a Friend in the North,yeyujibei_en,yeyujibei_r_L1_jun_addressee,Retained,false
+yeyujibei,夜雨寄北,Note On a Rainy Night to a Friend in the North,yeyujibei_en,yeyujibei_r_L2_yeyu,Retained,false
+yeyujibei,夜雨寄北,Note On a Rainy Night to a Friend in the North,yeyujibei_en,yeyujibei_r_L2_chi,Retained,false
+yeyujibei,夜雨寄北,Note On a Rainy Night to a Friend in the North,yeyujibei_en,yeyujibei_r_L3_zhu_candle,Substituted,true
+yeyujibei,夜雨寄北,Note On a Rainy Night to a Friend in the North,yeyujibei_en,yeyujibei_r_L4_yeyu,Retained,false
+yeyujibei,夜雨寄北,Note On a Rainy Night to a Friend in the North,yeyujibei_en,yeyujibei_r_L4_sheng,Added,true
+yongliu,咏柳,An Ode to the Willow,yongliu_en,yongliu_r_L1_biyu,Retained,false
+yongliu,咏柳,An Ode to the Willow,yongliu_en,yongliu_r_L1_shu_tree,Specified,true
+yongliu,咏柳,An Ode to the Willow,yongliu_en,yongliu_r_L2_sitao,Substituted,true
+yongliu,咏柳,An Ode to the Willow,yongliu_en,yongliu_r_L2_tiao,Retained,false
+yongliu,咏柳,An Ode to the Willow,yongliu_en,yongliu_r_L3_ye,Retained,false
+yongliu,咏柳,An Ode to the Willow,yongliu_en,yongliu_r_L3_caifeng,Added,true
+yongliu,咏柳,An Ode to the Willow,yongliu_en,yongliu_r_L4_chunfeng,Retained,false
+yongliu,咏柳,An Ode to the Willow,yongliu_en,yongliu_r_L4_jiandao,Substituted,true
+guohuaqinggong,过华清宫绝句·其一,The Spring Palace I,guohuaqinggong_en,guohuaqinggong_r_L1_changan,Omitted,true
+guohuaqinggong,过华清宫绝句·其一,The Spring Palace I,guohuaqinggong_en,guohuaqinggong_r_L1_xiu,Retained,false
+guohuaqinggong,过华清宫绝句·其一,The Spring Palace I,guohuaqinggong_en,guohuaqinggong_r_L1_shan,Added,true
+guohuaqinggong,过华清宫绝句·其一,The Spring Palace I,guohuaqinggong_en,guohuaqinggong_r_L2_shanding,Retained,false
+guohuaqinggong,过华清宫绝句·其一,The Spring Palace I,guohuaqinggong_en,guohuaqinggong_r_L2_qianmen,Retained,false
+guohuaqinggong,过华清宫绝句·其一,The Spring Palace I,guohuaqinggong_en,guohuaqinggong_r_L3_qi,Substituted,true
+guohuaqinggong,过华清宫绝句·其一,The Spring Palace I,guohuaqinggong_en,guohuaqinggong_r_L3_chen,Retained,false
+guohuaqinggong,过华清宫绝句·其一,The Spring Palace I,guohuaqinggong_en,guohuaqinggong_r_L3_feizi,Substituted,true
+guohuaqinggong,过华清宫绝句·其一,The Spring Palace I,guohuaqinggong_en,guohuaqinggong_r_L4_lizhi,Generalized,true
+guohuaqinggong,过华清宫绝句·其一,The Spring Palace I,guohuaqinggong_en,guohuaqinggong_r_L4_ma,Added,true
+qiuxi,秋夕,In the Autumn Night,qiuxi_en,qiuxi_r_L1_zhu_candle,Substituted,true
+qiuxi,秋夕,In the Autumn Night,qiuxi_en,qiuxi_r_L1_qiuguang,Omitted,true
+qiuxi,秋夕,In the Autumn Night,qiuxi_en,qiuxi_r_L1_huaping,Retained,false
+qiuxi,秋夕,In the Autumn Night,qiuxi_en,qiuxi_r_L2_shan_fan,Explicated,true
+qiuxi,秋夕,In the Autumn Night,qiuxi_en,qiuxi_r_L2_ying,Retained,false
+qiuxi,秋夕,In the Autumn Night,qiuxi_en,qiuxi_r_L3_jie_step,Explicated,true
+qiuxi,秋夕,In the Autumn Night,qiuxi_en,qiuxi_r_L3_yese,Substituted,true
+qiuxi,秋夕,In the Autumn Night,qiuxi_en,qiuxi_r_L3_shui,Omitted,true
+qiuxi,秋夕,In the Autumn Night,qiuxi_en,qiuxi_r_L4_qianniu,Generalized,true
+qiuxi,秋夕,In the Autumn Night,qiuxi_en,qiuxi_r_L4_zhinv,Generalized,true
+qiuxi,秋夕,In the Autumn Night,qiuxi_en,qiuxi_r_L4_tianhe,Added,true
+zaofabaidicheng,早发白帝城,Early Departure from Baidi City,zaofabaidicheng_en,zaofabaidicheng_r_L1_baidi,Retained,false
+zaofabaidicheng,早发白帝城,Early Departure from Baidi City,zaofabaidicheng_en,zaofabaidicheng_r_L1_yun,Retained,false
+zaofabaidicheng,早发白帝城,Early Departure from Baidi City,zaofabaidicheng_en,zaofabaidicheng_r_L2_jiangling,Retained,false
+zaofabaidicheng,早发白帝城,Early Departure from Baidi City,zaofabaidicheng_en,zaofabaidicheng_r_L3_yuansheng,Substituted,true
+zaofabaidicheng,早发白帝城,Early Departure from Baidi City,zaofabaidicheng_en,zaofabaidicheng_r_L4_zhou,Specified,true
+zaofabaidicheng,早发白帝城,Early Departure from Baidi City,zaofabaidicheng_en,zaofabaidicheng_r_L4_shan,Retained,false
+jingyesi,静夜思,Thoughts in the Silent Night,jingyesi_en,jingyesi_r_L1_chuang,Retained,false
+jingyesi,静夜思,Thoughts in the Silent Night,jingyesi_en,jingyesi_r_L1_yue,Generalized,true
+jingyesi,静夜思,Thoughts in the Silent Night,jingyesi_en,jingyesi_r_L2_shuang,Retained,false
+jingyesi,静夜思,Thoughts in the Silent Night,jingyesi_en,jingyesi_r_L3_yue,Retained,false
+jingyesi,静夜思,Thoughts in the Silent Night,jingyesi_en,jingyesi_r_L4_guxiang,Retained,false
+shangshanzaoxing,商山早行,Early Departure at Shang Mountain,shangshanzaoxing_en,shangshanzaoxing_r_L1_zhengduo,Retained,false
+shangshanzaoxing,商山早行,Early Departure at Shang Mountain,shangshanzaoxing_en,shangshanzaoxing_r_L2_ke,Retained,false
+shangshanzaoxing,商山早行,Early Departure at Shang Mountain,shangshanzaoxing_en,shangshanzaoxing_r_L2_guxiang,Retained,false
+shangshanzaoxing,商山早行,Early Departure at Shang Mountain,shangshanzaoxing_en,shangshanzaoxing_r_L3_jisheng,Retained,false
+shangshanzaoxing,商山早行,Early Departure at Shang Mountain,shangshanzaoxing_en,shangshanzaoxing_r_L3_maodian,Explicated,true
+shangshanzaoxing,商山早行,Early Departure at Shang Mountain,shangshanzaoxing_en,shangshanzaoxing_r_L3_yue,Retained,false
+shangshanzaoxing,商山早行,Early Departure at Shang Mountain,shangshanzaoxing_en,shangshanzaoxing_r_L4_renji,Retained,false
+shangshanzaoxing,商山早行,Early Departure at Shang Mountain,shangshanzaoxing_en,shangshanzaoxing_r_L4_banqiao,Retained,false
+shangshanzaoxing,商山早行,Early Departure at Shang Mountain,shangshanzaoxing_en,shangshanzaoxing_r_L4_shuang,Retained,false
+shangshanzaoxing,商山早行,Early Departure at Shang Mountain,shangshanzaoxing_en,shangshanzaoxing_r_L5_huye,Retained,false
+shangshanzaoxing,商山早行,Early Departure at Shang Mountain,shangshanzaoxing_en,shangshanzaoxing_r_L5_shanlu,Retained,false
+shangshanzaoxing,商山早行,Early Departure at Shang Mountain,shangshanzaoxing_en,shangshanzaoxing_r_L6_zhihua,Substituted,true
+shangshanzaoxing,商山早行,Early Departure at Shang Mountain,shangshanzaoxing_en,shangshanzaoxing_r_L6_yiqiang,Retained,false
+shangshanzaoxing,商山早行,Early Departure at Shang Mountain,shangshanzaoxing_en,shangshanzaoxing_r_L7_duling,Explicated,true
+shangshanzaoxing,商山早行,Early Departure at Shang Mountain,shangshanzaoxing_en,shangshanzaoxing_r_L8_huitang,Retained,false
+fengqiaoyebo,枫桥夜泊,A Night-mooring Near Maple Bridge,fengqiaoyebo_en,fengqiaoyebo_r_L1_yue,Retained,false
+fengqiaoyebo,枫桥夜泊,A Night-mooring Near Maple Bridge,fengqiaoyebo_en,fengqiaoyebo_r_L1_wu_crow,Retained,false
+fengqiaoyebo,枫桥夜泊,A Night-mooring Near Maple Bridge,fengqiaoyebo_en,fengqiaoyebo_r_L1_shuang,Retained,false
+fengqiaoyebo,枫桥夜泊,A Night-mooring Near Maple Bridge,fengqiaoyebo_en,fengqiaoyebo_r_L2_feng_maple,Retained,false
+fengqiaoyebo,枫桥夜泊,A Night-mooring Near Maple Bridge,fengqiaoyebo_en,fengqiaoyebo_r_L2_yuhuo,Specified,true
+fengqiaoyebo,枫桥夜泊,A Night-mooring Near Maple Bridge,fengqiaoyebo_en,fengqiaoyebo_r_L3_gusucheng,Retained,false
+fengqiaoyebo,枫桥夜泊,A Night-mooring Near Maple Bridge,fengqiaoyebo_en,fengqiaoyebo_r_L3_hanshansi,Retained,false
+fengqiaoyebo,枫桥夜泊,A Night-mooring Near Maple Bridge,fengqiaoyebo_en,fengqiaoyebo_r_L4_zhongsheng,Retained,false
+fengqiaoyebo,枫桥夜泊,A Night-mooring Near Maple Bridge,fengqiaoyebo_en,fengqiaoyebo_r_L4_kechuan,Explicated,true
+xiariannantingxinda,夏日南亭怀辛大,Thinking of Xin in South Pavilion on a Summer's Day,xiariannantingxinda_en,xiariannantingxinda_r_L1_shanguang,Retained,false
+xiariannantingxinda,夏日南亭怀辛大,Thinking of Xin in South Pavilion on a Summer's Day,xiariannantingxinda_en,xiariannantingxinda_r_L2_yue,Retained,false
+xiariannantingxinda,夏日南亭怀辛大,Thinking of Xin in South Pavilion on a Summer's Day,xiariannantingxinda_en,xiariannantingxinda_r_L3_fa,Retained,false
+xiariannantingxinda,夏日南亭怀辛大,Thinking of Xin in South Pavilion on a Summer's Day,xiariannantingxinda_en,xiariannantingxinda_r_L3_xiliang,Retained,false
+xiariannantingxinda,夏日南亭怀辛大,Thinking of Xin in South Pavilion on a Summer's Day,xiariannantingxinda_en,xiariannantingxinda_r_L4_xuan,Retained,false
+xiariannantingxinda,夏日南亭怀辛大,Thinking of Xin in South Pavilion on a Summer's Day,xiariannantingxinda_en,xiariannantingxinda_r_L5_feng_wind,Retained,false
+xiariannantingxinda,夏日南亭怀辛大,Thinking of Xin in South Pavilion on a Summer's Day,xiariannantingxinda_en,xiariannantingxinda_r_L5_xiang_fragrance,Retained,false
+xiariannantingxinda,夏日南亭怀辛大,Thinking of Xin in South Pavilion on a Summer's Day,xiariannantingxinda_en,xiariannantingxinda_r_L6_lu,Retained,false
+xiariannantingxinda,夏日南亭怀辛大,Thinking of Xin in South Pavilion on a Summer's Day,xiariannantingxinda_en,xiariannantingxinda_r_L6_xiang_sound,Specified,true
+xiariannantingxinda,夏日南亭怀辛大,Thinking of Xin in South Pavilion on a Summer's Day,xiariannantingxinda_en,xiariannantingxinda_r_L7_qin,Substituted,true
+xiariannantingxinda,夏日南亭怀辛大,Thinking of Xin in South Pavilion on a Summer's Day,xiariannantingxinda_en,xiariannantingxinda_r_L9_guren,Retained,false
+shangshanzaoxing,商山早行,Early Departure at Shang Mountain,shangshanzaoxing_en,shangshanzaoxing_r_L8_fu,Generalized,true
+shangshanzaoxing,商山早行,Early Departure at Shang Mountain,shangshanzaoxing_en,shangshanzaoxing_r_L8_yan,Omitted,true
+fengqiaoyebo,枫桥夜泊,A Night-mooring Near Maple Bridge,fengqiaoyebo_en,fengqiaoyebo_r_L2_yingzi,Added,true
+fengqiaoyebo,枫桥夜泊,A Night-mooring Near Maple Bridge,fengqiaoyebo_en,fengqiaoyebo_r_L2_yufu,Added,true

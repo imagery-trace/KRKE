@@ -1,0 +1,3 @@
+rendering_id,translation_id,source_line_id,image_id,image_label,source_form,target_form,source_modality,target_modality,outcome
+yeyujibei_r_L2_yeyu,yeyujibei_en,yeyujibei_zh_L2,yeyu,night rain,巴山夜雨,the rain,Auditory,Visual,Retained
+fengqiaoyebo_r_L1_shuang,fengqiaoyebo_en,fengqiaoyebo_zh_L1,shuang,frost,霜,the frost,Tactile,Visual,Retained

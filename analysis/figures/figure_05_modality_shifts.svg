@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="662.034844pt" height="547.798359pt" viewBox="0 0 662.034844 547.798359" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T22:18:35.088080</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 547.798359 
+L 662.034844 547.798359 
+L 662.034844 0 
+L 0 0 
+z
+" style="fill: #faf9f6"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 185.691873 165.185813 
+C 172.330876 166.405848 159.332844 170.207809 147.420457 176.380311 
+C 135.50807 182.552812 124.906272 190.979297 116.204516 201.191259 
+C 107.50276 211.403221 100.865362 223.207827 96.661356 235.948747 
+C 92.45735 248.689668 90.766122 262.126317 91.681702 275.511623 
+C 92.597282 288.89693 96.102382 301.97814 102.00212 314.027946 
+C 107.901857 326.077752 116.084828 336.868616 126.096064 345.800575 
+C 136.107301 354.732533 147.757759 361.636922 160.399682 366.129862 
+C 173.041605 370.622803 186.436274 372.619454 199.838954 372.008804 
+C 213.241634 371.398153 226.399241 368.191732 238.580222 362.567815 
+C 250.761202 356.943898 261.735541 349.008682 270.893073 339.20336 
+C 280.050604 329.398038 287.218406 317.907764 291.997953 305.371391 
+C 296.7775 292.835017 299.078539 279.489269 298.773135 266.076162 
+C 298.467731 252.663054 295.561649 239.435868 290.216468 227.130025 
+C 284.871286 214.824182 277.187937 203.672056 267.593611 194.293697 
+C 257.999284 184.915338 246.67515 177.487838 234.250822 172.424161 
+C 221.826495 167.360485 208.536584 164.75625 195.12 164.75625 
+L 195.12 193.78665 
+C 204.779941 193.78665 214.348676 195.661699 223.294192 199.307546 
+C 232.239708 202.953393 240.393084 208.301193 247.301 215.053612 
+C 254.208915 221.80603 259.740926 229.835561 263.589457 238.695768 
+C 267.437988 247.555975 269.530366 257.079549 269.750257 266.736986 
+C 269.970148 276.394424 268.3134 286.003362 264.872126 295.029551 
+C 261.430852 304.05574 256.270035 312.328737 249.676612 319.388569 
+C 243.08319 326.448401 235.181666 332.161757 226.41136 336.210977 
+C 217.641054 340.260197 208.167576 342.56882 198.517647 343.008489 
+C 188.867717 343.448157 179.223555 342.010568 170.121371 338.775651 
+C 161.019186 335.540734 152.630856 330.569574 145.422766 324.138564 
+C 138.214676 317.707554 132.322937 309.938131 128.075126 301.262271 
+C 123.827315 292.586411 121.303643 283.16794 120.644425 273.530519 
+C 119.985208 263.893098 121.202892 254.218711 124.229776 245.045248 
+C 127.25666 235.871785 132.035587 227.372469 138.300852 220.019856 
+C 144.566116 212.667244 152.199411 206.600174 160.776329 202.155974 
+C 169.353247 197.711773 178.711831 194.97436 188.331749 194.095935 
+z
+" style="fill: #668578; stroke: #faf9f6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 195.12 164.75625 
+C 193.546404 164.75625 191.973012 164.792075 190.401046 164.863696 
+C 188.829081 164.935318 187.25895 165.042718 185.691873 165.185813 
+L 188.331749 194.095935 
+C 189.460044 193.992907 190.590538 193.915579 191.722353 193.864011 
+C 192.854168 193.812444 193.987011 193.78665 195.12 193.78665 
+z
+" style="fill: #bb9275; stroke: #faf9f6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 31px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #34443d" x="195.12" y="268.194584" transform="rotate(-0 195.12 268.194584)">1.45%</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #68766d" x="195.12" y="286.846102" transform="rotate(-0 195.12 286.846102)">Modality shifted</text>
+   </g>
+  </g>
+  <g id="text_3">
+   <text style="font-weight: 700; font-size: 24px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #34443d" x="18" y="36.23625" transform="rotate(-0 18 36.23625)">Sensory Modality Shifts</text>
+  </g>
+  <g id="text_4">
+   <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #68766d" x="18" y="65.93625" transform="rotate(-0 18 65.93625)">Sensory transformations in Tang poetry translation</text>
+  </g>
+  <g id="text_5">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #34443d" x="18" y="95.63625" transform="rotate(-0 18 95.63625)">138 comparable image renderings</text>
+  </g>
+  <g id="text_6">
+   <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #668578" x="432.72" y="149.63625" transform="rotate(-0 432.72 149.63625)">136 unchanged (98.55%)</text>
+  </g>
+  <g id="text_7">
+   <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #bb9275" x="432.72" y="182.03625" transform="rotate(-0 432.72 182.03625)">2 shifted (1.45%)</text>
+  </g>
+  <g id="text_8">
+   <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #34443d" x="432.72" y="236.03625" transform="rotate(-0 432.72 236.03625)">Observed Modality Shifts</text>
+  </g>
+  <g id="text_9">
+   <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #34443d" x="432.72" y="268.43625" transform="rotate(-0 432.72 268.43625)">Auditory → Visual  (1)</text>
+  </g>
+  <g id="text_10">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #68766d" x="450" y="292.73625" transform="rotate(-0 450 292.73625)">night rain</text>
+  </g>
+  <g id="text_11">
+   <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #34443d" x="432.72" y="333.23625" transform="rotate(-0 432.72 333.23625)">Tactile → Visual  (1)</text>
+  </g>
+  <g id="text_12">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #68766d" x="450" y="357.53625" transform="rotate(-0 450 357.53625)">frost</text>
+  </g>
+  <g id="text_13">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #34443d" x="18" y="454.73625" transform="rotate(-0 18 454.73625)">Comparable records: 138/179</text>
+  </g>
+  <g id="text_14">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #68766d" x="18" y="481.73625" transform="rotate(-0 18 481.73625)">Excluded: 19 unpaired records and 22 records with missing modalities.</text>
+  </g>
+  <g id="text_15">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #68766d" x="18" y="503.33625" transform="rotate(-0 18 503.33625)">The shift rate includes only paired renderings with both modalities annotated.</text>
+  </g>
+  <g id="text_16">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #68766d" x="18" y="527.63625" transform="rotate(-0 18 527.63625)">Source: B1 validation | Imagery Trace / KRKE</text>
+  </g>
+ </g>
+</svg>

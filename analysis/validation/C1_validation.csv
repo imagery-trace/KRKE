@@ -1,0 +1,11 @@
+poem_label,image_label,symbolism,source_form,outcome,csv_count,sparql_count,status
+A Cicada,you (the cicada),https://imagery-trace.github.io/KRKE/imagery#ConventionalSymbol,君,https://imagery-trace.github.io/KRKE/imagery#Retained,1,1,PASS
+Early Departure at Shang Mountain,wild goose,https://imagery-trace.github.io/KRKE/imagery#ConventionalSymbol,雁,https://imagery-trace.github.io/KRKE/imagery#Omitted,1,1,PASS
+In a Retreat Among Bamboos,qin,https://imagery-trace.github.io/KRKE/imagery#ConventionalSymbol,琴,https://imagery-trace.github.io/KRKE/imagery#Substituted,1,1,PASS
+In the Autumn Night,fan,https://imagery-trace.github.io/KRKE/imagery#ConventionalSymbol,轻罗小扇,https://imagery-trace.github.io/KRKE/imagery#Explicated,1,1,PASS
+In the Autumn Night,firefly,https://imagery-trace.github.io/KRKE/imagery#ConventionalSymbol,流萤,https://imagery-trace.github.io/KRKE/imagery#Retained,1,1,PASS
+Lovesickness,red bean (love pea),https://imagery-trace.github.io/KRKE/imagery#ConventionalSymbol,红豆,https://imagery-trace.github.io/KRKE/imagery#Substituted,1,1,PASS
+Remembering My Brothers on a Moonlight Night,call of the wild goose,https://imagery-trace.github.io/KRKE/imagery#ConventionalSymbol,雁声,https://imagery-trace.github.io/KRKE/imagery#Retained,1,1,PASS
+River-snow,old man,https://imagery-trace.github.io/KRKE/imagery#ConventionalSymbol,蓑笠翁,https://imagery-trace.github.io/KRKE/imagery#Retained,1,1,PASS
+Thinking of Xin in South Pavilion on a Summer's Day,qin,https://imagery-trace.github.io/KRKE/imagery#ConventionalSymbol,鸣琴,https://imagery-trace.github.io/KRKE/imagery#Substituted,1,1,PASS
+Thoughts in the Silent Night,moon,https://imagery-trace.github.io/KRKE/imagery#ConventionalSymbol,明月,https://imagery-trace.github.io/KRKE/imagery#Generalized,1,1,PASS

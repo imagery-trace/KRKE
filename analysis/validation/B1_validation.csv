@@ -1,0 +1,3 @@
+image_label,from_modality,to_modality,csv_count,sparql_count,status
+frost,https://imagery-trace.github.io/KRKE/imagery#Tactile,https://imagery-trace.github.io/KRKE/imagery#Visual,1,1,PASS
+night rain,https://imagery-trace.github.io/KRKE/imagery#Auditory,https://imagery-trace.github.io/KRKE/imagery#Visual,1,1,PASS

@@ -1,0 +1,3 @@
+imageLabel,fromModality,toModality
+frost,https://imagery-trace.github.io/KRKE/imagery#Tactile,https://imagery-trace.github.io/KRKE/imagery#Visual
+night rain,https://imagery-trace.github.io/KRKE/imagery#Auditory,https://imagery-trace.github.io/KRKE/imagery#Visual

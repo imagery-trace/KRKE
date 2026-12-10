@@ -1,0 +1,12 @@
+imageLabel,fromTone,toTone
+bamboo,https://imagery-trace.github.io/KRKE/imagery#Joyful,https://imagery-trace.github.io/KRKE/imagery#Serene
+flower,https://imagery-trace.github.io/KRKE/imagery#Grieving,https://imagery-trace.github.io/KRKE/imagery#Puzzled
+grass,https://imagery-trace.github.io/KRKE/imagery#Desolate,https://imagery-trace.github.io/KRKE/imagery#Joyful
+horizon,https://imagery-trace.github.io/KRKE/imagery#Grieving,https://imagery-trace.github.io/KRKE/imagery#Lonely
+moon,https://imagery-trace.github.io/KRKE/imagery#Desolate,https://imagery-trace.github.io/KRKE/imagery#Lonely
+person,https://imagery-trace.github.io/KRKE/imagery#Desolate,https://imagery-trace.github.io/KRKE/imagery#Anxious
+sleep,https://imagery-trace.github.io/KRKE/imagery#Serene,https://imagery-trace.github.io/KRKE/imagery#Joyful
+traveler,https://imagery-trace.github.io/KRKE/imagery#Lonely,https://imagery-trace.github.io/KRKE/imagery#Grieving
+traveler,https://imagery-trace.github.io/KRKE/imagery#Lonely,https://imagery-trace.github.io/KRKE/imagery#Grieving
+tree,https://imagery-trace.github.io/KRKE/imagery#Desolate,https://imagery-trace.github.io/KRKE/imagery#Joyful
+washerwoman,https://imagery-trace.github.io/KRKE/imagery#Joyful,https://imagery-trace.github.io/KRKE/imagery#Serene

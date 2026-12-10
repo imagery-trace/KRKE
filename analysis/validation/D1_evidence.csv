@@ -1,0 +1,17 @@
+line_rendering_id,translation_id,poem_id,title_zh,source_line_id,target_line_id,source_text,connection_mode,added_connective,juxtaposition_broken
+denggao_lr_L1,denggao_en,denggao,登高,denggao_zh_L1,denggao_en_L1,风急天高猿啸哀,Juxtaposed,in; from,true
+denggao_lr_L2,denggao_en,denggao,登高,denggao_zh_L2,denggao_en_L2,渚清沙白鸟飞回,Juxtaposed,over,true
+denggao_lr_L6,denggao_en,denggao,登高,denggao_zh_L6,denggao_en_L6,百年多病独登台,Juxtaposed,with,true
+chunwang_lr_L1,chunwang_en,chunwang,春望,chunwang_zh_L1,chunwang_en_L1,国破山河在,Juxtaposed,though,true
+shanjuqiuming_lr_L5,shanjuqiuming_en,shanjuqiuming,山居秋暝,shanjuqiuming_zh_L5,shanjuqiuming_en_L5,竹喧归浣女,Juxtaposed,whisper of,true
+shanjuqiuming_lr_L6,shanjuqiuming_en,shanjuqiuming,山居秋暝,shanjuqiuming_zh_L6,shanjuqiuming_en_L6,莲动下渔舟,Juxtaposed,before,true
+niaomingjian_lr_L1,niaomingjian_en,niaomingjian,鸟鸣涧,niaomingjian_zh_L1,niaomingjian_en_L1,人闲桂花落,Juxtaposed,as,true
+jiangxue_lr_L2,jiangxue_en,jiangxue,江雪,jiangxue_zh_L2,jiangxue_en_L2,万径人踪灭,Juxtaposed,without,true
+huanghelousong_lr_L2,huanghelousong_en,huanghelousong,黄鹤楼送孟浩然之广陵,huanghelousong_zh_L2,huanghelousong_en_L2,烟花三月下扬州,Juxtaposed,in,true
+huanghelousong_lr_L3,huanghelousong_en,huanghelousong,黄鹤楼送孟浩然之广陵,huanghelousong_zh_L3,huanghelousong_en_L3,孤帆远影碧空尽,Juxtaposed,becomes one with,true
+chan_lr_L6,chan_en,chan,蝉,chan_zh_L6,chan_en_L6,故园芜已平,Juxtaposed,fill with,true
+guohuaqinggong_lr_L2,guohuaqinggong_en,guohuaqinggong,过华清宫绝句·其一,guohuaqinggong_zh_L2,guohuaqinggong_en_L2,山顶千门次第开,Juxtaposed,on,true
+guohuaqinggong_lr_L3,guohuaqinggong_en,guohuaqinggong,过华清宫绝句·其一,guohuaqinggong_zh_L3,guohuaqinggong_en_L3,一骑红尘妃子笑,Juxtaposed,raised; won,true
+qiuxi_lr_L4,qiuxi_en,qiuxi,秋夕,qiuxi_zh_L4,qiuxi_en_L4,卧看牵牛织女星,Juxtaposed,parted by,true
+fengqiaoyebo_lr_L1,fengqiaoyebo_en,fengqiaoyebo,枫桥夜泊,fengqiaoyebo_zh_L1,fengqiaoyebo_en_L1,月落乌啼霜满天,Juxtaposed,while; through,true
+fengqiaoyebo_lr_L2,fengqiaoyebo_en,fengqiaoyebo,枫桥夜泊,fengqiaoyebo_zh_L2,fengqiaoyebo_en_L2,江枫渔火对愁眠,Juxtaposed,under; with,true
