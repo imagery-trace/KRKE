@@ -26,7 +26,7 @@ IDs: `<poem>_zh` is the Chinese text, `<poem>_en` the translation, `<poem>_zh_L<
 
 Chinese text was copied on 2026-12-01 from the simplified-character version on cn-poetry.com (the poems themselves are public domain). Lines are split at punctuation; punctuation is not stored.
 
-English texts: kept locally in `extraction/source-translations/` (git-ignored, recreate with `python3 extraction/fetch_translations.py`). Translators: two pages name one (李商隐《蝉》: Xu Yuan-chong; 夏日南亭怀辛大: Kiang Kanghu), and `translator` is filled for those. The other 18 pages name no translator, so `translator` is empty; `translator_basis` says whether the wording appears to match Witter Bynner's *The Jade Mountain* (1929). Fill `translator` for those only after checking the book, and cite the edition and page in `translator_basis`.
+English texts: kept locally in `extraction/source-translations/` (git-ignored, recreate with `python3 extraction/fetch_translations.py`). Translators, checked line by line against Witter Bynner's *The Jade Mountain* (1929) on 2026-12-10: 14 translations are Bynner's (13 pages name no translator; the page of 夏日南亭怀辛大 credits Kiang Kanghu, from whose texts Bynner translated), `year` 1929; 1 page credits Xu Yuan-chong (李商隐《蝉》; that page no longer exists); 5 translators are unidentified (早发白帝城 is in the book in a different version, the other four are not in it). `translator_basis` gives the page in the book, or the reason, for every poem. Fill `translator` only where the page names one or a printed source confirms it, and cite the edition and page.
 
 Rules:
 
