@@ -32,6 +32,6 @@ Rules:
 
 - Every annotation records its method (`Manual`, `LLMDrafted`, `HumanVerified`).
 - English text comes only from cn-poetry.com (CC BY-NC 4.0). Every `Translation` carries `dcterms:source` (web address) and `dcterms:license`; credit the site when publishing. Record a translator only where the page names one or the printed source confirms it, always with a `translator_basis`; do not guess a translator or year.
-- Annotator disagreements are settled in the spreadsheet; the graph holds only the final value. Keep the agreement report in `extraction/evaluation.md`.
-- First version: annotate only the labels that Core questions need; leave Stretch labels empty.
+- Annotator disagreements are settled in the adjudication records (`extraction/adjudication/`); the graph holds only the final value. The agreement between annotators is in `extraction/agreement-results.md`.
+- Columns that were not annotated stay empty: `has_parallelism`, `paradoxical_logic` and `connecting_device` in `lines.csv`, and `presentation_mode` in `realizations.csv` (the Stretch questions D3 to D5 that need them are not answered). Every other column is filled for the 20 poems, except where the rule says to leave it empty (for example `connection_mode` on a line with fewer than two images).
 - Run `python3 test/run_queries.py` after changes. Invented data stays in `test/`, never here.
