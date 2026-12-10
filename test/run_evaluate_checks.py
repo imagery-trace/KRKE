@@ -4,7 +4,7 @@
 2. Image matching on invented lines: the best partner wins whatever the order of the ids, each
    realization is used once, and different lines never match.
 3. The real tables: the per-group counts agree with extraction/adjudication/differences.md (--check),
-   and the committed extraction/agreement-results.md is what the script writes now.
+   the committed results are what the script writes now, and two runs give the same files.
 
 Usage (from the repository root):  python3 test/run_evaluate_checks.py
 """
@@ -105,6 +105,41 @@ report(res.returncode == 0 and last == "check: all counts agree",
        "the counts agree with extraction/adjudication/differences.md", last)
 for p, old in before.items():
     report(old == p.read_bytes(), f"{p.relative_to(ROOT)} is up to date (re-run extraction/evaluate.py and commit it)")
+
+# the output must not depend on Python's string hashing, which changes from run to run
+import os  # noqa: E402
+outputs = []
+for seed in ("1", "2"):
+    subprocess.run([sys.executable, str(ROOT / "extraction" / "evaluate.py")], capture_output=True, cwd=ROOT,
+                   env={**os.environ, "PYTHONHASHSEED": seed})
+    outputs.append([p.read_bytes() for p in (OUT_MD, OUT_CSV)])
+report(outputs[0] == outputs[1], "two runs with different hash seeds write the same files")
+
+# --check must notice a wrong count: change one count and one explained tie, and expect a failure each time
+import contextlib  # noqa: E402
+import io  # noqa: E402
+import evaluate  # noqa: E402
+captured = {}
+real_check = evaluate.check
+evaluate.check = lambda rep: captured.setdefault("rep", rep) and 0
+with contextlib.redirect_stdout(io.StringIO()):
+    evaluate.main(["--check"])
+evaluate.check = real_check
+rep = captured["rep"]
+with contextlib.redirect_stdout(io.StringIO()):
+    real_result = real_check(rep)
+report(real_result == 0, "--check passes on the real counts")
+for key in (("Group 1", "outcome"), ("Group 2", "symbolism")):
+    saved = rep.check[key]
+    rep.check[key] = {**saved, "agree": saved["agree"] - 1}
+    with contextlib.redirect_stdout(io.StringIO()):
+        result = real_check(rep)
+    rep.check[key] = saved
+    report(result == 1, f"--check fails when the {key[0]} {key[1]} count is changed")
+
+for p, old in before.items():
+    if old is not None:
+        p.write_bytes(old)
 
 print(f"\n{failures} failure(s)" if failures else "\nall checks passed")
 sys.exit(1 if failures else 0)
