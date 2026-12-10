@@ -21,6 +21,7 @@ Status: draft v0.1. The ontology and queries are in place. The pilot set of 20 p
 | `extraction/` | Prompts, raw LLM output and evaluation of the extraction step, the script that fetches the English texts, the annotation codebook (`codebook.md`) and the pilot log. See "Extraction workflow". |
 | `extraction/annotations/` | The tables of each annotator before adjudication (main annotation and pilot). See `extraction/annotations/README.md`. |
 | `extraction/adjudication/` | The adjudication record of each group (`group1.md`-`group3.md`) and the differences between annotators they started from (`differences.md`). |
+| `extraction/evaluate.py` | Agreement between the annotators, with the final data, in the pilot and for a dictionary baseline. Writes `extraction/agreement-results.md` (the numbers) and `extraction/agreement-disagreements.csv` (every disagreement). |
 | `sources/` | Local copies of the source articles and books (PDF). Git-ignored: they are copyrighted and must not be published. |
 | `CHANGELOG.md` | What changed in each version. |
 
@@ -34,13 +35,14 @@ Open `ontology/imagery.ttl` in [Protégé](https://protege.stanford.edu/). To op
 2. **Draft**: an LLM proposes image realizations, labels and renderings from the ontology and a few worked examples. Keep the prompt in `extraction/prompts/` and the raw output in `extraction/raw/`.
 3. **Verify**: a person checks every draft against the text. Disagreements are settled in the CSV files; only the final value goes into the graph (`HumanVerified`).
 4. **Convert**: `python3 data/check_data.py` validates the CSV files and `python3 data/csv_to_rdf.py` writes `data/imagery-data.ttl` (nothing is written if validation fails).
-5. **Evaluate**: compare drafts with the verified annotations and report agreement in `extraction/evaluation.md`.
+5. **Evaluate**: compare drafts with the verified annotations and report agreement in `extraction/evaluation.md`. The numbers come from `python3 extraction/evaluate.py`, which writes `extraction/agreement-results.md`.
 
 ## Tests
 
 ```bash
 python3 test/run_queries.py       # queries against the ontology and invented test data
 python3 test/run_data_checks.py    # CSV validator and CSV-to-Turtle converter
+python3 test/run_evaluate_checks.py   # agreement script: statistics, image matching, counts against the adjudication records
 python3 test/run_shacl.py          # SHACL shapes on the data (needs: pip install pyshacl)
 ```
 
