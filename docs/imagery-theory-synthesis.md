@@ -1,6 +1,6 @@
 # Imagery in Tang Poetry and Its English Translations: Theory Synthesis and Annotation Scheme
 
-Status: draft v0.1. Working language is English; Chinese terms are given in parentheses.
+Status: final version for the project (the labels below are those used in the annotation of all 20 poems; see `extraction/codebook.md`). Working language is English; Chinese terms are given in parentheses.
 Purpose: fix which parts of the imagery (意象) theory become formal labels in the ontology, and where each label comes from. Following the KRKE principle of *selective formalization*, only what a competency question needs is formalized (see `competency-questions.md`).
 
 ## 1. Sources
