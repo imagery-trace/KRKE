@@ -9,7 +9,7 @@ This document checks two things:
 
 It combines an automated comparison, computed independently of RDF and SPARQL, with manual spot-checks of selected cases.
 
-It evaluates the **correctness of the queries and of the conversion**, not the accuracy of the annotations themselves, and not the accuracy of the LLM drafts. The comparison of LLM drafts with the verified annotations is a separate task (`extraction/evaluation.md`).
+It evaluates the **correctness of the queries and of the conversion**, not the accuracy of the annotations themselves, and not the accuracy of the LLM drafts. The comparison of LLM drafts with the verified annotations is documented separately in [Annotation Evaluation](../extraction/evaluation.md), with detailed statistical results available in [Agreement Results](../extraction/agreement-results.md).
 
 ## 2. Dataset
 
@@ -89,6 +89,8 @@ For each validated query, one or more records were traced back to the source lin
 | E3 | Non-Retained renderings per poem | 20 poem rows | PASS |
 
 All six queries agree with the CSV reconstruction. No missing or unexpected record was found. The per-query comparison is in `analysis/validation/*_validation.csv`; the overall result is in `validation_summary.csv`.
+
+The B3 query (Connotation vs. Context) returns 25 records in the current dataset. These results were generated successfully but were not independently reconstructed from the CSV files.
 
 The D1 consistency check found no violation (`D1_consistency_issues.csv` contains only its header).
 
@@ -207,7 +209,6 @@ From the repository root:
 
 ```bash
 python -m pip install -r requirements.txt
-python -m pip install matplotlib        # needed only for visualize_results.py
 
 python test/run_queries.py              # queries on the invented test data
 python analysis/run_real_queries.py     # 1. queries on the real data
@@ -215,7 +216,7 @@ python analysis/validate_results.py     # 2. comparison with the CSV files
 python analysis/visualize_results.py    # 3. figures
 ```
 
-Run steps 1–3 in this order: each step reads the output of the step before. After `data/imagery-data.ttl` is regenerated, run all three again. Repeated runs on the same data produce identical result files.
+Run steps 1–3 in this order: each step reads the output of the step before. After `data/imagery-data.ttl` is regenerated, run all three again. Repeated runs using the same data and code reproduce the same numerical results, although figure metadata and internal identifiers may differ.
 
 Generated files:
 
@@ -235,7 +236,7 @@ Generated files:
 **Scope of the validation**
 
 - Six of the thirteen research queries were reconstructed independently. A3, A4, B2, B3, B5, C2 and D2 were run but not reconstructed.
-- Where a query filters records out, the reconstruction applies the same filter, so an error in a filtered-out record would not show in the comparison. For D1 this is covered by the consistency check (Section 3.4); C1 has no such automated check.
+- Where a query filters records out, errors in excluded records may not appear in the comparison. D1 includes additional consistency checks (Section 3.4), while the completeness of applicable symbolism flags for C1 is checked separately by `data/check_data.py`. These checks do not establish the correctness of literary interpretations.
 - Agreement between the CSV files and the queries does not show that the annotations are correct. Manual spot-checks covered selected records, not the whole dataset.
 
 **Annotations**
