@@ -120,7 +120,7 @@ li:target code{{color:var(--seal)}}
 footer{{margin-top:96px;border-top:1px solid var(--ink);padding:24px 0 48px;font-family:var(--mono);font-size:12px;color:var(--mute)}}
 @media (max-width:820px){{body{{padding:0 16px}}.intro,.meta{{margin-left:0}}section>*{{grid-column:1/-1}}.lab{{margin-bottom:8px}}.ent{{grid-template-columns:1fr}}.bd li{{grid-template-columns:1fr}}}}
 </style></head><body><div class="wrap">
-<div class="top"><span><a href="../">Imagery Trace</a></span><span>Ontology v1.0</span></div>
+<div class="top"><span><a href="../index.html">Imagery Trace</a></span><span>Ontology v1.0</span></div>
 <h1>Imagery<br><i>Trace</i> ontology</h1>
 <p class="intro">Classes, properties and controlled vocabularies for images (意象) in Tang poems and what an English translation does to them. Every entry below is addressable: <code>{NS}Image</code> opens at <em>Image</em>.</p>
 <p class="meta">IRI {NS[:-1]}<br>Version IRI {NS[:-1]}/1.0<br>Serialisation <a href="../ontology/imagery.ttl">ontology/imagery.ttl</a> (Turtle)</p>
@@ -138,5 +138,5 @@ os.makedirs("imagery/1.0", exist_ok=True)
 open("imagery/index.html", "w").write(page)
 open("imagery/1.0/index.html", "w").write(
     '<!DOCTYPE html><html lang="en"><meta charset="utf-8"><title>Imagery Trace ontology 1.0</title>'
-    '<meta http-equiv="refresh" content="0; url=../"><p>Version 1.0 is the current version: <a href="../">reference</a>.</p></html>\n')
+    '<meta http-equiv="refresh" content="0; url=../index.html"><p>Version 1.0 is the current version: <a href="../index.html">reference</a>.</p></html>\n')
 print("classes", len(classes) - len(vocab_classes), "props", len(props), "vocabs", len(vocab_classes))

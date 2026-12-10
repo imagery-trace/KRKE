@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Queries and expected results — Imagery Trace</title>
+<style>
+:root{--paper:#f5f2eb;--ink:#1c1b18;--mute:#76726a;--rule:#cfc9bc;--seal:#b23a1c;--code:#ebe6da;
+  --serif:"Newsreader","Songti SC","Noto Serif SC",Georgia,serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;--u:8px}
+@media (prefers-color-scheme:dark){:root{--paper:#161513;--ink:#ece8de;--mute:#968f82;--rule:#3a3732;--seal:#e0674a;--code:#201f1c}}
+*{box-sizing:border-box;margin:0}
+html{background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:18px;line-height:calc(var(--u)*3);-webkit-text-size-adjust:100%}
+body{padding:0 calc(var(--u)*4)}
+a{color:inherit;text-underline-offset:3px}
+a:hover{color:var(--seal)}
+.wrap{max-width:1120px;margin:0 auto;padding-bottom:calc(var(--u)*12)}
+.nav{position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;gap:var(--u) calc(var(--u)*4);align-items:baseline;padding:calc(var(--u)*2) 0;background:var(--paper);border-bottom:1px solid var(--rule);font-family:var(--mono);font-size:13px}
+.nav .brand{margin-right:auto;color:var(--mute)}
+.nav a{text-decoration:none}
+.nav a:hover{color:var(--seal);text-decoration:underline}
+h1{font-weight:400;font-size:clamp(40px,7vw,80px);line-height:1;letter-spacing:-.03em;margin-top:calc(var(--u)*8)}
+h1 i{color:var(--seal)}
+.lede{max-width:46em;font-size:20px;line-height:calc(var(--u)*4);margin-top:calc(var(--u)*4)}
+.idx{font-family:var(--mono);font-size:13px;margin-top:calc(var(--u)*4);display:flex;flex-wrap:wrap;gap:var(--u) calc(var(--u)*2)}
+section{display:grid;grid-template-columns:repeat(12,1fr);column-gap:calc(var(--u)*3);padding-top:calc(var(--u)*10);scroll-margin-top:calc(var(--u)*8)}
+.lab{grid-column:1/3;font-family:var(--mono);font-size:13px;color:var(--seal);padding-top:6px}
+.lab b{font-weight:400}
+.body{grid-column:3/13;min-width:0}
+h2{font-weight:400;font-size:28px;line-height:calc(var(--u)*4);letter-spacing:-.01em}
+dl{display:grid;grid-template-columns:9em 1fr;gap:6px calc(var(--u)*2);margin-top:calc(var(--u)*3);font-size:15px;line-height:calc(var(--u)*3)}
+dt{font-family:var(--mono);font-size:12px;color:var(--mute);padding-top:3px}
+dd{margin:0}
+pre{background:var(--code);padding:calc(var(--u)*2);margin-top:calc(var(--u)*3);overflow-x:auto;border-left:3px solid var(--rule)}
+code{font-family:var(--mono);font-size:13px;line-height:calc(var(--u)*2.5)}
+.res{font-size:15px;margin-top:calc(var(--u)*3)}
+table{border-collapse:collapse;margin-top:var(--u);width:100%;font-size:14px;display:block;overflow-x:auto}
+th{font-family:var(--mono);font-weight:400;font-size:12px;color:var(--mute);text-align:left;padding:6px 16px 6px 0;border-bottom:1px solid var(--ink);white-space:nowrap}
+td{padding:6px 16px 6px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+footer{margin-top:calc(var(--u)*12);padding-top:calc(var(--u)*3);border-top:1px solid var(--ink);font-size:14px;color:var(--mute)}
+@media (max-width:640px){.nav .brand{display:none}.nav{gap:var(--u) calc(var(--u)*3);font-size:12px}}
+@media (max-width:760px){section{display:block}.lab{margin-bottom:var(--u)}dl{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="nav" aria-label="Sections">
+  <a class="brand" href="../index.html">Imagery Trace</a>
+  <a href="../imagery/index.html">Reference</a>
+  <a href="../index.html#structure">Ontology</a>
+  <a href="../index.html#graph">Graph</a>
+  <a href="../index.html#queries">Query</a>
+  <a href="../index.html#evaluation">Evaluation</a>
+</nav>
+
+<h1>Queries and <i>expected results</i></h1>
+<p class="lede">17 SPARQL queries answer the competency questions (A1 to E3) or check the data for mistakes (N1 to N4, which must return nothing). For each one: the question, what it should return, the query itself and its result on the real data. The queries are the files in <a href="https://github.com/imagery-trace/KRKE/tree/main/queries"><code>queries/</code></a>; the results are produced by <code>analysis/run_real_queries.py</code> and checked against the CSV files by <code>analysis/validate_results.py</code>. The prefix <code>:</code> is <code>https://imagery-trace.github.io/KRKE/imagery#</code>.</p>
+<div class="idx"><a href="#A1">A1</a> <a href="#A2">A2</a> <a href="#A3">A3</a> <a href="#A4">A4</a> <a href="#B1">B1</a> <a href="#B2">B2</a> <a href="#B3">B3</a> <a href="#B5">B5</a> <a href="#C1">C1</a> <a href="#C2">C2</a> <a href="#D1">D1</a> <a href="#D2">D2</a> <a href="#E3">E3</a> <a href="#N1">N1</a> <a href="#N2">N2</a> <a href="#N3">N3</a> <a href="#N4">N4</a></div>
+
+<section id="A1">
+  <div class="lab"><b>A1</b></div>
+  <div class="body">
+    <h2>Which source images are omitted in the translation, and how many per poem?</h2>
+    <dl><dt>Purpose</dt><dd>Count omitted images per poem (the project uses one translation per poem, so there is no per-translator count).</dd><dt>Graph pattern</dt><dd>ImageRendering -&gt; outcome -&gt; Omitted; ImageRendering -&gt; sourceRealization -&gt; inLine -&gt; Line &lt;- hasLine &lt;- SourceText &lt;- hasText &lt;- Poem</dd><dt>Expected</dt><dd>One row per poem with the number of omitted images.</dd><dt>Test checks</dt><dd>1 rows on the invented test data</dd></dl>
+    <pre><code>PREFIX :     &lt;https://imagery-trace.github.io/KRKE/imagery#&gt;
+PREFIX rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt;
+
+SELECT ?poemLabel (COUNT(?rendering) AS ?omitted)
+WHERE {
+  ?rendering a :ImageRendering ;
+             :outcome :Omitted ;
+             :sourceRealization ?realization .
+  ?realization :inLine ?line .
+  ?text :hasLine ?line .
+  ?poem :hasText ?text ;
+        rdfs:label ?poemLabel .
+  FILTER(lang(?poemLabel) = &quot;en&quot;)
+}
+GROUP BY ?poemLabel
+ORDER BY DESC(?omitted)</code></pre>
+    <p class="res"><b>Real data:</b> 7 rows, first 5 shown</p>
+    <table><thead><tr><th>poemLabel</th><th>omitted</th></tr></thead><tbody><tr><td>In the Autumn Night</td><td>2</td></tr><tr><td>An Autumn Evening in the Mountains</td><td>2</td></tr><tr><td>A Spring View</td><td>1</td></tr><tr><td>The Spring Palace I</td><td>1</td></tr><tr><td>Early Departure at Shang Mountain</td><td>1</td></tr></tbody></table>
+  </div>
+</section>
+<section id="A2">
+  <div class="lab"><b>A2</b></div>
+  <div class="body">
+    <h2>Which images are substituted by a different English image, and by what?</h2>
+    <dl><dt>Purpose</dt><dd>List every source image whose English counterpart is a different concept of a similar level, with both wordings.</dd><dt>Graph pattern</dt><dd>ImageRendering -&gt; outcome Substituted; sourceRealization / targetRealization -&gt; surfaceForm; realizesImage -&gt; Image</dd><dt>Expected</dt><dd>One row per Substituted rendering: the image, the source wording, the English wording.</dd><dt>Test checks</dt><dd>1 rows on the invented test data</dd></dl>
+    <pre><code>PREFIX :     &lt;https://imagery-trace.github.io/KRKE/imagery#&gt;
+PREFIX rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt;
+
+SELECT ?imageLabel ?sourceForm ?targetForm
+WHERE {
+  ?rendering a :ImageRendering ;
+             :outcome :Substituted ;
+             :sourceRealization ?source ;
+             :targetRealization ?target .
+  ?source :realizesImage ?image ;
+          :surfaceForm ?sourceForm .
+  ?target :surfaceForm ?targetForm .
+  ?image rdfs:label ?imageLabel .
+  FILTER(lang(?imageLabel) = &quot;en&quot;)
+}
+ORDER BY ?imageLabel ?sourceForm</code></pre>
+    <p class="res"><b>Real data:</b> 23 rows, first 5 shown</p>
+    <table><thead><tr><th>imageLabel</th><th>sourceForm</th><th>targetForm</th></tr></thead><tbody><tr><td>ape calls</td><td>猿声</td><td>endless cries of monkeys</td></tr><tr><td>candle</td><td>西窗烛</td><td>wicks</td></tr><tr><td>candle</td><td>银烛</td><td>candle-light</td></tr><tr><td>cup</td><td>浊酒杯</td><td>wine</td></tr><tr><td>flower</td><td>花</td><td>petals</td></tr></tbody></table>
+  </div>
+</section>
+<section id="A3">
+  <div class="lab"><b>A3</b></div>
+  <div class="body">
+    <h2>Which English images were added that have no counterpart in the Chinese text?</h2>
+    <dl><dt>Purpose</dt><dd>List the images that exist only in a translation, with the poem they were added to.</dd><dt>Graph pattern</dt><dd>ImageRendering -&gt; outcome Added (no sourceRealization); targetRealization -&gt; surfaceForm, realizesImage; inTranslation &lt;- hasText &lt;- Poem</dd><dt>Expected</dt><dd>One row per Added rendering: the poem, the image and its English wording.</dd><dt>Test checks</dt><dd>1 rows on the invented test data</dd></dl>
+    <pre><code>PREFIX :     &lt;https://imagery-trace.github.io/KRKE/imagery#&gt;
+PREFIX rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt;
+
+SELECT ?poemLabel ?imageLabel ?targetForm
+WHERE {
+  ?rendering a :ImageRendering ;
+             :outcome :Added ;
+             :inTranslation ?translation ;
+             :targetRealization ?target .
+  ?poem :hasText ?translation ;
+        rdfs:label ?poemLabel .
+  ?target :realizesImage ?image ;
+          :surfaceForm ?targetForm .
+  ?image rdfs:label ?imageLabel .
+  FILTER(lang(?poemLabel) = &quot;en&quot; &amp;&amp; lang(?imageLabel) = &quot;en&quot;)
+}
+ORDER BY ?poemLabel ?imageLabel</code></pre>
+    <p class="res"><b>Real data:</b> 10 rows, first 5 shown</p>
+    <table><thead><tr><th>poemLabel</th><th>imageLabel</th><th>targetForm</th></tr></thead><tbody><tr><td>A Cicada</td><td>breath</td><td>broken indrawn breath</td></tr><tr><td>A Long Climb ( Climbing High )</td><td>dust</td><td>a thick dust</td></tr><tr><td>A Long Climb ( Climbing High )</td><td>waterfall</td><td>spray of a waterfall</td></tr><tr><td>A Night-mooring Near Maple Bridge</td><td>fisherman</td><td>a fisherman</td></tr><tr><td>A Night-mooring Near Maple Bridge</td><td>shadow</td><td>the shadows</td></tr></tbody></table>
+  </div>
+</section>
+<section id="A4">
+  <div class="lab"><b>A4</b></div>
+  <div class="body">
+    <h2>For a given concept (e.g. 月), which English words does the translation use across different poems?</h2>
+    <dl><dt>Purpose</dt><dd>For every image, list the English wordings used for it and in how many poems each occurs. To look at one concept, add FILTER(?image = &lt;the image&gt;) or FILTER(?imageLabel = &quot;moon&quot;).</dd><dt>Graph pattern</dt><dd>Image &lt;- realizesImage &lt;- ImageRealization (English) ; ImageRendering -&gt; targetRealization; inTranslation &lt;- hasText &lt;- Poem</dd><dt>Expected</dt><dd>One row per image and English wording, with the number of poems and of renderings. Omitted images have no English wording and do not appear; Added images do.</dd><dt>Test checks</dt><dd>4 rows on the invented test data</dd></dl>
+    <pre><code>PREFIX :     &lt;https://imagery-trace.github.io/KRKE/imagery#&gt;
+PREFIX rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt;
+
+SELECT ?imageLabel ?targetForm (COUNT(DISTINCT ?poem) AS ?poems) (COUNT(?rendering) AS ?renderings)
+WHERE {
+  ?rendering a :ImageRendering ;
+             :inTranslation ?translation ;
+             :targetRealization ?target .
+  ?poem :hasText ?translation .
+  ?target :realizesImage ?image ;
+          :surfaceForm ?targetForm .
+  ?image rdfs:label ?imageLabel .
+  FILTER(lang(?imageLabel) = &quot;en&quot;)
+}
+GROUP BY ?imageLabel ?targetForm
+ORDER BY ?imageLabel DESC(?poems) ?targetForm</code></pre>
+    <p class="res"><b>Real data:</b> 161 rows, first 5 shown</p>
+    <table><thead><tr><th>imageLabel</th><th>targetForm</th><th>poems</th><th>renderings</th></tr></thead><tbody><tr><td>Altair (Cowherd star)</td><td>two stars parted</td><td>1</td><td>1</td></tr><tr><td>Baidi City</td><td>Baidi</td><td>1</td><td>1</td></tr><tr><td>Cold Mountain Temple</td><td>the temple on Cold Mountain</td><td>1</td><td>1</td></tr><tr><td>Duling</td><td>Duling Tomb</td><td>1</td><td>1</td></tr><tr><td>Jiangling</td><td>Jiangling</td><td>1</td><td>1</td></tr></tbody></table>
+  </div>
+</section>
+<section id="B1">
+  <div class="lab"><b>B1</b></div>
+  <div class="body">
+    <h2>Do translations change the sensory modality of an image (e.g. smell rendered as sight)?</h2>
+    <dl><dt>Purpose</dt><dd>List images whose sensory modality differs between source and target realization.</dd><dt>Graph pattern</dt><dd>ImageRendering -&gt; sourceRealization / targetRealization -&gt; sensoryModality (shift is derived, not stored)</dd><dt>Expected</dt><dd>One row per image rendering with a differing modality.</dd><dt>Test checks</dt><dd>1 rows on the invented test data</dd></dl>
+    <pre><code>PREFIX :     &lt;https://imagery-trace.github.io/KRKE/imagery#&gt;
+PREFIX rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt;
+
+SELECT ?imageLabel ?fromModality ?toModality
+WHERE {
+  ?rendering a :ImageRendering ;
+             :sourceRealization ?source ;
+             :targetRealization ?target .
+  ?source :realizesImage ?image ;
+          :sensoryModality ?fromModality .
+  ?target :sensoryModality ?toModality .
+  FILTER(?fromModality != ?toModality)
+  ?image rdfs:label ?imageLabel .
+  FILTER(lang(?imageLabel) = &quot;en&quot;)
+}
+ORDER BY ?imageLabel</code></pre>
+    <p class="res"><b>Real data:</b> 2 rows</p>
+    <table><thead><tr><th>imageLabel</th><th>fromModality</th><th>toModality</th></tr></thead><tbody><tr><td>frost</td><td>:Tactile</td><td>:Visual</td></tr><tr><td>night rain</td><td>:Auditory</td><td>:Visual</td></tr></tbody></table>
+  </div>
+</section>
+<section id="B2">
+  <div class="lab"><b>B2</b></div>
+  <div class="body">
+    <h2>Which tone shifts occur between source and translation?</h2>
+    <dl><dt>Purpose</dt><dd>List images whose contextual tone differs between source and target realization.</dd><dt>Graph pattern</dt><dd>ImageRendering -&gt; sourceRealization / targetRealization -&gt; contextualTone (shift is derived, not stored)</dd><dt>Expected</dt><dd>One row per image rendering with a differing tone.</dd><dt>Test checks</dt><dd>1 rows on the invented test data</dd></dl>
+    <pre><code>PREFIX :     &lt;https://imagery-trace.github.io/KRKE/imagery#&gt;
+PREFIX rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt;
+
+SELECT ?imageLabel ?fromTone ?toTone
+WHERE {
+  ?rendering a :ImageRendering ;
+             :sourceRealization ?source ;
+             :targetRealization ?target .
+  ?source :realizesImage ?image ;
+          :contextualTone ?fromTone .
+  ?target :contextualTone ?toTone .
+  FILTER(?fromTone != ?toTone)
+  ?image rdfs:label ?imageLabel .
+  FILTER(lang(?imageLabel) = &quot;en&quot;)
+}
+ORDER BY ?imageLabel</code></pre>
+    <p class="res"><b>Real data:</b> 11 rows, first 5 shown</p>
+    <table><thead><tr><th>imageLabel</th><th>fromTone</th><th>toTone</th></tr></thead><tbody><tr><td>bamboo</td><td>:Joyful</td><td>:Serene</td></tr><tr><td>flower</td><td>:Grieving</td><td>:Puzzled</td></tr><tr><td>grass</td><td>:Desolate</td><td>:Joyful</td></tr><tr><td>horizon</td><td>:Grieving</td><td>:Lonely</td></tr><tr><td>moon</td><td>:Desolate</td><td>:Lonely</td></tr></tbody></table>
+  </div>
+</section>
+<section id="B3">
+  <div class="lab"><b>B3</b></div>
+  <div class="body">
+    <h2>For images with a traditional connotation, how often does the contextual tone in a text differ from it?</h2>
+    <dl><dt>Purpose</dt><dd>Test the disagreement between Yuan (meaning fixed by tradition) and Sun (meaning set by context).</dd><dt>Graph pattern</dt><dd>Image -&gt; conventionalConnotation; ImageRealization -&gt; realizesImage + contextualTone</dd><dt>Expected</dt><dd>One row per realization whose contextual tone differs from the image&#x27;s conventional connotation.</dd><dt>Test checks</dt><dd>2 rows on the invented test data</dd></dl>
+    <pre><code>PREFIX :     &lt;https://imagery-trace.github.io/KRKE/imagery#&gt;
+PREFIX rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt;
+
+SELECT ?imageLabel ?conventionalTone ?contextualTone
+WHERE {
+  ?realization a :ImageRealization ;
+               :realizesImage ?image ;
+               :contextualTone ?contextualTone .
+  ?image :conventionalConnotation ?conventionalTone ;
+         rdfs:label ?imageLabel .
+  FILTER(?conventionalTone != ?contextualTone)
+  FILTER(lang(?imageLabel) = &quot;en&quot;)
+}
+ORDER BY ?imageLabel</code></pre>
+    <p class="res"><b>Real data:</b> 25 rows, first 5 shown</p>
+    <table><thead><tr><th>imageLabel</th><th>conventionalTone</th><th>contextualTone</th></tr></thead><tbody><tr><td>ape calls</td><td>:Grieving</td><td>:Joyful</td></tr><tr><td>ape calls</td><td>:Grieving</td><td>:Joyful</td></tr><tr><td>call of the wild goose</td><td>:Nostalgic</td><td>:Lonely</td></tr><tr><td>firefly</td><td>:Desolate</td><td>:Lonely</td></tr><tr><td>frost</td><td>:Desolate</td><td>:Puzzled</td></tr></tbody></table>
+  </div>
+</section>
+<section id="B5">
+  <div class="lab"><b>B5</b></div>
+  <div class="body">
+    <h2>Does a translation change whether an image is perceived, remembered or imagined?</h2>
+    <dl><dt>Purpose</dt><dd>List images whose presence differs between source and target realization (for example a remembered place that the English presents as seen).</dd><dt>Graph pattern</dt><dd>ImageRendering -&gt; sourceRealization / targetRealization -&gt; presence (shift is derived, not stored)</dd><dt>Expected</dt><dd>One row per image rendering with a differing presence.</dd><dt>Test checks</dt><dd>1 rows on the invented test data</dd></dl>
+    <pre><code>PREFIX :     &lt;https://imagery-trace.github.io/KRKE/imagery#&gt;
+PREFIX rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt;
+
+SELECT ?imageLabel ?fromPresence ?toPresence
+WHERE {
+  ?rendering a :ImageRendering ;
+             :sourceRealization ?source ;
+             :targetRealization ?target .
+  ?source :realizesImage ?image ;
+          :presence ?fromPresence .
+  ?target :presence ?toPresence .
+  FILTER(?fromPresence != ?toPresence)
+  ?image rdfs:label ?imageLabel .
+  FILTER(lang(?imageLabel) = &quot;en&quot;)
+}
+ORDER BY ?imageLabel</code></pre>
+    <p class="res"><b>Real data:</b> 4 rows</p>
+    <table><thead><tr><th>imageLabel</th><th>fromPresence</th><th>toPresence</th></tr></thead><tbody><tr><td>letter</td><td>:Perceived</td><td>:Imagined</td></tr><tr><td>night rain</td><td>:Perceived</td><td>:Imagined</td></tr><tr><td>pond</td><td>:Perceived</td><td>:Imagined</td></tr><tr><td>you (respectful address)</td><td>:Remembered</td><td>:Perceived</td></tr></tbody></table>
+  </div>
+</section>
+<section id="C1">
+  <div class="lab"><b>C1</b></div>
+  <div class="body">
+    <h2>Which conventional or personal symbols lose their symbolic force in translation?</h2>
+    <dl><dt>Purpose</dt><dd>List the renderings of symbolic images whose symbolism an English reader cannot recover from the aligned line. The facet is judged line by line, so one image can be lost in one line and kept in another.</dd><dt>Graph pattern</dt><dd>ImageRendering -&gt; symbolismLost true; sourceRealization -&gt; realizesImage -&gt; Image -&gt; symbolism ConventionalSymbol or PersonalSymbol</dd><dt>Expected</dt><dd>One row per rendering: the poem, the image, its symbolism type, the source wording and the outcome.</dd><dt>Test checks</dt><dd>2 rows on the invented test data</dd></dl>
+    <pre><code>PREFIX :     &lt;https://imagery-trace.github.io/KRKE/imagery#&gt;
+PREFIX rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt;
+
+SELECT ?poemLabel ?imageLabel ?symbolism ?sourceForm ?outcome
+WHERE {
+  ?rendering a :ImageRendering ;
+             :symbolismLost true ;
+             :outcome ?outcome ;
+             :inTranslation ?translation ;
+             :sourceRealization ?source .
+  ?poem :hasText ?translation ;
+        rdfs:label ?poemLabel .
+  ?source :realizesImage ?image ;
+          :surfaceForm ?sourceForm .
+  ?image :symbolism ?symbolism ;
+         rdfs:label ?imageLabel .
+  FILTER(?symbolism IN (:ConventionalSymbol, :PersonalSymbol))
+  FILTER(lang(?poemLabel) = &quot;en&quot; &amp;&amp; lang(?imageLabel) = &quot;en&quot;)
+}
+ORDER BY ?poemLabel ?imageLabel ?sourceForm</code></pre>
+    <p class="res"><b>Real data:</b> 10 rows, first 5 shown</p>
+    <table><thead><tr><th>poemLabel</th><th>imageLabel</th><th>symbolism</th><th>sourceForm</th><th>outcome</th></tr></thead><tbody><tr><td>A Cicada</td><td>you (the cicada)</td><td>:ConventionalSymbol</td><td>君</td><td>:Retained</td></tr><tr><td>Early Departure at Shang Mountain</td><td>wild goose</td><td>:ConventionalSymbol</td><td>雁</td><td>:Omitted</td></tr><tr><td>In a Retreat Among Bamboos</td><td>qin</td><td>:ConventionalSymbol</td><td>琴</td><td>:Substituted</td></tr><tr><td>In the Autumn Night</td><td>fan</td><td>:ConventionalSymbol</td><td>轻罗小扇</td><td>:Explicated</td></tr><tr><td>In the Autumn Night</td><td>firefly</td><td>:ConventionalSymbol</td><td>流萤</td><td>:Retained</td></tr></tbody></table>
+  </div>
+</section>
+<section id="C2">
+  <div class="lab"><b>C2</b></div>
+  <div class="body">
+    <h2>Which symbols are explained in the translation (note, gloss, added words)?</h2>
+    <dl><dt>Purpose</dt><dd>List the renderings in which the translation adds words that state the symbolic meaning or the allusion, with both wordings.</dd><dt>Graph pattern</dt><dd>ImageRendering -&gt; symbolismExplained true; sourceRealization / targetRealization -&gt; surfaceForm; Image -&gt; symbolism</dd><dt>Expected</dt><dd>One row per rendering: the poem, the image, the source wording and the English wording.</dd><dt>Test checks</dt><dd>1 rows on the invented test data</dd></dl>
+    <pre><code>PREFIX :     &lt;https://imagery-trace.github.io/KRKE/imagery#&gt;
+PREFIX rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt;
+
+SELECT ?poemLabel ?imageLabel ?sourceForm ?targetForm
+WHERE {
+  ?rendering a :ImageRendering ;
+             :symbolismExplained true ;
+             :inTranslation ?translation ;
+             :sourceRealization ?source ;
+             :targetRealization ?target .
+  ?poem :hasText ?translation ;
+        rdfs:label ?poemLabel .
+  ?source :realizesImage ?image ;
+          :surfaceForm ?sourceForm .
+  ?target :surfaceForm ?targetForm .
+  ?image :symbolism ?symbolism ;
+         rdfs:label ?imageLabel .
+  FILTER(?symbolism IN (:ConventionalSymbol, :PersonalSymbol))
+  FILTER(lang(?poemLabel) = &quot;en&quot; &amp;&amp; lang(?imageLabel) = &quot;en&quot;)
+}
+ORDER BY ?poemLabel ?imageLabel</code></pre>
+    <p class="res"><b>Real data:</b> 3 rows</p>
+    <table><thead><tr><th>poemLabel</th><th>imageLabel</th><th>sourceForm</th><th>targetForm</th></tr></thead><tbody><tr><td>In the Autumn Night</td><td>Altair (Cowherd star)</td><td>牵牛</td><td>two stars parted</td></tr><tr><td>In the Autumn Night</td><td>Vega (Weaver Girl star)</td><td>织女</td><td>two stars parted</td></tr><tr><td>Lovesickness</td><td>red bean (love pea)</td><td>此物</td><td>a symbol</td></tr></tbody></table>
+  </div>
+</section>
+<section id="D1">
+  <div class="lab"><b>D1</b></div>
+  <div class="body">
+    <h2>In which lines are juxtaposed images joined by an English connective, and which one?</h2>
+    <dl><dt>Purpose</dt><dd>List source lines whose juxtaposition was broken in translation, with the added connective.</dd><dt>Graph pattern</dt><dd>LineRendering -&gt; juxtapositionBroken, addedConnective, sourceLine -&gt; text</dd><dt>Expected</dt><dd>One row per broken juxtaposition.</dd><dt>Test checks</dt><dd>1 rows on the invented test data</dd></dl>
+    <pre><code>PREFIX :     &lt;https://imagery-trace.github.io/KRKE/imagery#&gt;
+
+SELECT ?sourceText ?connective
+WHERE {
+  ?lineRendering a :LineRendering ;
+                 :juxtapositionBroken true ;
+                 :addedConnective ?connective ;
+                 :sourceLine ?line .
+  ?line :text ?sourceText .
+}
+ORDER BY ?sourceText</code></pre>
+    <p class="res"><b>Real data:</b> 16 rows, first 5 shown</p>
+    <table><thead><tr><th>sourceText</th><th>connective</th></tr></thead><tbody><tr><td>一骑红尘妃子笑</td><td>raised; won</td></tr><tr><td>万径人踪灭</td><td>without</td></tr><tr><td>人闲桂花落</td><td>as</td></tr><tr><td>卧看牵牛织女星</td><td>parted by</td></tr><tr><td>国破山河在</td><td>though</td></tr></tbody></table>
+  </div>
+</section>
+<section id="D2">
+  <div class="lab"><b>D2</b></div>
+  <div class="body">
+    <h2>Which emotional turns in the Chinese poem are kept or lost in each translation?</h2>
+    <dl><dt>Purpose</dt><dd>For every source line with an emotional turn, show whether the translation lost it.</dd><dt>Graph pattern</dt><dd>Line -&gt; hasEmotionalTurn; LineRendering -&gt; sourceLine, turnLost</dd><dt>Expected</dt><dd>One row per source line with a turn and its rendering.</dd><dt>Test checks</dt><dd>1 rows on the invented test data</dd></dl>
+    <pre><code>PREFIX :     &lt;https://imagery-trace.github.io/KRKE/imagery#&gt;
+
+SELECT ?sourceText ?turnLost
+WHERE {
+  ?line :hasEmotionalTurn true ;
+        :text ?sourceText .
+  ?lineRendering a :LineRendering ;
+                 :sourceLine ?line ;
+                 :turnLost ?turnLost .
+}
+ORDER BY ?sourceText</code></pre>
+    <p class="res"><b>Real data:</b> 14 rows, first 5 shown</p>
+    <table><thead><tr><th>sourceText</th><th>turnLost</th></tr></thead><tbody><tr><td>万里悲秋常作客</td><td>false</td></tr><tr><td>低头思故乡</td><td>false</td></tr><tr><td>何当共剪西窗烛</td><td>false</td></tr><tr><td>孤帆远影碧空尽</td><td>false</td></tr><tr><td>客行悲故乡</td><td>false</td></tr></tbody></table>
+  </div>
+</section>
+<section id="E3">
+  <div class="lab"><b>E3</b></div>
+  <div class="body">
+    <h2>Which source poems have the highest number of non-Retained renderings?</h2>
+    <dl><dt>Purpose</dt><dd>Rank the poems by how many image renderings are anything other than Retained (Omitted, Substituted, Added, Explicated, Generalized, Specified), next to the total number of renderings.</dd><dt>Graph pattern</dt><dd>ImageRendering -&gt; outcome, inTranslation &lt;- hasText &lt;- Poem (Added renderings have no source realization, so the poem is reached through the translation)</dd><dt>Expected</dt><dd>One row per poem: renderings, non-Retained renderings, and the share of non-Retained ones.</dd><dt>Test checks</dt><dd>2 rows on the invented test data</dd></dl>
+    <pre><code>PREFIX :     &lt;https://imagery-trace.github.io/KRKE/imagery#&gt;
+PREFIX rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt;
+PREFIX xsd:  &lt;http://www.w3.org/2001/XMLSchema#&gt;
+
+SELECT ?poemLabel (COUNT(?rendering) AS ?renderings)
+       (SUM(IF(?outcome != :Retained, 1, 0)) AS ?changed)
+       (ROUND(100 * SUM(IF(?outcome != :Retained, 1, 0)) / COUNT(?rendering)) AS ?percentChanged)
+WHERE {
+  ?rendering a :ImageRendering ;
+             :outcome ?outcome ;
+             :inTranslation ?translation .
+  ?poem :hasText ?translation ;
+        rdfs:label ?poemLabel .
+  FILTER(lang(?poemLabel) = &quot;en&quot;)
+}
+GROUP BY ?poemLabel
+ORDER BY DESC(?changed) DESC(?percentChanged) ?poemLabel</code></pre>
+    <p class="res"><b>Real data:</b> 20 rows, first 5 shown</p>
+    <table><thead><tr><th>poemLabel</th><th>renderings</th><th>changed</th><th>percentChanged</th></tr></thead><tbody><tr><td>A Long Climb ( Climbing High )</td><td>15</td><td>10</td><td>67</td></tr><tr><td>In the Autumn Night</td><td>11</td><td>9</td><td>82</td></tr><tr><td>The Spring Palace I</td><td>10</td><td>6</td><td>60</td></tr><tr><td>An Autumn Evening in the Mountains</td><td>12</td><td>5</td><td>42</td></tr><tr><td>A Spring View</td><td>13</td><td>5</td><td>38</td></tr></tbody></table>
+  </div>
+</section>
+<section id="N1">
+  <div class="lab"><b>N1</b></div>
+  <div class="body">
+    <h2>Is any omitted image given a target realization?</h2>
+    <dl><dt>Purpose</dt><dd>An omission means the image has no counterpart in the translation.</dd><dt>Graph pattern</dt><dd>ImageRendering with outcome Omitted must not have targetRealization.</dd><dt>Expected</dt><dd>0 rows.</dd><dt>Test checks</dt><dd>0 rows on the valid test data, 1 on the deliberately wrong test data</dd></dl>
+    <pre><code>PREFIX :     &lt;https://imagery-trace.github.io/KRKE/imagery#&gt;
+
+SELECT ?rendering
+WHERE {
+  ?rendering a :ImageRendering ;
+             :outcome :Omitted ;
+             :targetRealization ?target .
+}</code></pre>
+    <p class="res"><b>Real data:</b> 0 rows. Passes: nothing is wrong.</p>
+    
+  </div>
+</section>
+<section id="N2">
+  <div class="lab"><b>N2</b></div>
+  <div class="body">
+    <h2>Is any added image given a source realization?</h2>
+    <dl><dt>Purpose</dt><dd>An addition is a target image with no counterpart in the source text.</dd><dt>Graph pattern</dt><dd>ImageRendering with outcome Added must not have sourceRealization.</dd><dt>Expected</dt><dd>0 rows.</dd><dt>Test checks</dt><dd>0 rows on the valid test data, 1 on the deliberately wrong test data</dd></dl>
+    <pre><code>PREFIX :     &lt;https://imagery-trace.github.io/KRKE/imagery#&gt;
+
+SELECT ?rendering
+WHERE {
+  ?rendering a :ImageRendering ;
+             :outcome :Added ;
+             :sourceRealization ?source .
+}</code></pre>
+    <p class="res"><b>Real data:</b> 0 rows. Passes: nothing is wrong.</p>
+    
+  </div>
+</section>
+<section id="N3">
+  <div class="lab"><b>N3</b></div>
+  <div class="body">
+    <h2>Is any image rendering recorded with neither a source nor a target realization?</h2>
+    <dl><dt>Purpose</dt><dd>A rendering must refer to at least one image realization.</dd><dt>Graph pattern</dt><dd>ImageRendering needs sourceRealization or targetRealization.</dd><dt>Expected</dt><dd>0 rows.</dd><dt>Test checks</dt><dd>0 rows on the valid test data, 1 on the deliberately wrong test data</dd></dl>
+    <pre><code>PREFIX :     &lt;https://imagery-trace.github.io/KRKE/imagery#&gt;
+
+SELECT ?rendering
+WHERE {
+  ?rendering a :ImageRendering .
+  FILTER NOT EXISTS { ?rendering :sourceRealization ?source }
+  FILTER NOT EXISTS { ?rendering :targetRealization ?target }
+}</code></pre>
+    <p class="res"><b>Real data:</b> 0 rows. Passes: nothing is wrong.</p>
+    
+  </div>
+</section>
+<section id="N4">
+  <div class="lab"><b>N4</b></div>
+  <div class="body">
+    <h2>Is any image rendering recorded without an outcome?</h2>
+    <dl><dt>Purpose</dt><dd>Every rendering must say what happened to the image.</dd><dt>Graph pattern</dt><dd>ImageRendering needs exactly one outcome.</dd><dt>Expected</dt><dd>0 rows.</dd><dt>Test checks</dt><dd>0 rows on the valid test data, 1 on the deliberately wrong test data</dd></dl>
+    <pre><code>PREFIX :     &lt;https://imagery-trace.github.io/KRKE/imagery#&gt;
+
+SELECT ?rendering
+WHERE {
+  ?rendering a :ImageRendering .
+  FILTER NOT EXISTS { ?rendering :outcome ?outcome }
+}</code></pre>
+    <p class="res"><b>Real data:</b> 0 rows. Passes: nothing is wrong.</p>
+    
+  </div>
+</section>
+
+<footer>Authors: Haopu Yin, Xinrui Li, Yixuan Qu. Academic course project; the English texts are third-party and are not reproduced, only the image phrases of each line.</footer>
+</div>
+</body>
+</html>
