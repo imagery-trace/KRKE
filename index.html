@@ -327,10 +327,11 @@ footer div:nth-child(3){grid-column:9/13}
   <div class="vocab">
     <dl>
       <dt>Modality</dt><dd>Visual, Auditory, Tactile, Olfactory, Gustatory <span>— which sense the image appeals to</span></dd>
-      <dt>Tone</dt><dd>Lonely, Nostalgic, Desolate, Serene, Lofty, Joyful, Anxious, Grieving, Puzzled <span>— nine values, provisional</span></dd>
+      <dt>Tone</dt><dd>Lonely, Nostalgic, Desolate, Serene, Lofty, Joyful, Anxious, Grieving, Puzzled <span>— nine values, fixed for the final annotation</span></dd>
       <dt>Presence</dt><dd>Perceived, Remembered, Imagined <span>— is the speaker seeing it, recalling it, or supposing it</span></dd>
       <dt>Referent</dt><dd>Natural, Social, Artifact, Human body or mind, Person figure, Fictional <span>— what kind of thing the image points to</span></dd>
       <dt>Outcome</dt><dd>The seven values in the chart above</dd>
+      <dt>Wikidata match</dt><dd>exact, close, broad <span>— how closely the linked item fits the image; written as skos:exactMatch, closeMatch or broadMatch. 131 of 140 images are linked</span></dd>
       <dt>Annotation method</dt><dd>Manual, LLMDrafted, HumanVerified <span>— recorded on every annotation, with the annotator</span></dd>
     </dl>
   </div>
@@ -372,13 +373,13 @@ SELECT ?image ?outcome WHERE {
     <li><b>Translators partly unconfirmed.</b><span>Thirteen attributions to Witter Bynner are tentative and five are unidentified. The basis is recorded per poem.</span></li>
     <li><b>Four poems verified less strictly.</b><span>The pilot poems were merged from several annotators and carry the annotator “ALL”. The other sixteen carry “A+B+C”.</span></li>
     <li><b>Few axioms.</b><span>The ontology has domain, range, disjointness and one functional property. The rules that matter, such as an omitted image having no target, are SHACL shapes and a CSV validator, not OWL axioms.</span></li>
-    <li><b>English texts are not published.</b><span>The translations are third-party and partly in copyright. The graph holds ids, judgements and quotations of at most eight words.</span></li>
+    <li><b>English texts are not published.</b><span>The translations are third-party and partly in copyright. The graph holds ids, judgements and the image phrases of the English lines (one to three words each).</span></li>
   </ol>
 </section>
 
 <footer>
-  <div>Ontology<br><a href="ontology/imagery.ttl">ontology/imagery.ttl</a></div>
-  <div>Data<br><a href="data/imagery-data.ttl">data/imagery-data.ttl</a> · 7,133 triples</div>
+  <div>Ontology<br><a href="imagery/">reference page</a> · <a href="ontology/imagery.ttl">imagery.ttl</a></div>
+  <div>Data<br><a href="data/imagery-data.ttl">data/imagery-data.ttl</a> · 7,134 triples</div>
   <div>Source<br><a href="https://github.com/imagery-trace/KRKE">github.com/imagery-trace/KRKE</a></div>
   <div style="grid-column:1/5;margin-top:24px">Authors<br>Haopu Yin<br>Xinrui Li<br>Yixuan Qu</div>
   <div style="grid-column:5/13;margin-top:24px">Academic project for <i>Knowledge Representation and Extraction</i>, made for study and research, without warranty. © 2026 the authors; no licence is granted and all rights are reserved except what copyright law allows. The Chinese poems are in the public domain. The English translations belong to their translators and publishers and are not reproduced here.</div>

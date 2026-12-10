@@ -1,5 +1,7 @@
 # Case: 山居秋暝 (Autumn Evening in the Mountains)
 
+> Annotator C's working note, written before adjudication. The final values are in `data/` and the decisions in `extraction/adjudication/`; where they differ, the data counts. The "Case status" checklist below comes from the template and was not filled in; the poem is part of the final set of 20.
+
 ## Case status
 
 Decision:

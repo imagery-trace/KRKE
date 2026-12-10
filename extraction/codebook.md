@@ -1,9 +1,9 @@
-# Codebook v0.3 (pilot draft)
+# Codebook v0.3
 
-Status: **v0.3, for the pilot only.** v0.3 settles the points on which the three pilot annotations (B, C and the Claude draft) disagreed; the pilot meeting may still revise it. After the meeting this becomes v1 and is frozen: later edits may add examples but not change definitions.
+Status: **v0.3, used for the final annotation of all 20 poems** (the four pilot poems and the sixteen of the main annotation). v0.3 settled the points on which the three pilot annotations (B, C and the Claude draft) disagreed. Rules that were added or made precise during the final annotation and its review are listed under "Changes after v0.3" at the end. The pilot log (`pilot-log.md`), the prompts and the raw LLM output that this text mentions are not part of the published repository.
 Supersedes `codebook-outcome.md` (section 7 below contains it). Changes from v0.2, v0.1 and v0 are listed at the end.
 
-Scope: only the **Core** labels (see `docs/competency-questions.md`). These columns stay **empty** in the pilot: `referent_category`, `presentation_mode`, `connecting_device`, `has_parallelism`, `parallelism_lost`, `paradoxical_logic`.
+Scope: only the **Core** labels (see `docs/competency-questions.md`) and a few Stretch labels that were cheap to add (`presence`, `contextual_tone`). These columns stay **empty** in the final data: `presentation_mode`, `connecting_device`, `has_parallelism`, `parallelism_lost`, `paradoxical_logic`. `referent_category` was left empty in the pilot round and is filled in the final data.
 
 Sources: S2 = Yuan Xingpei, S3 = Sun Shaozhen (see `docs/imagery-theory-synthesis.md`). S2 was read through OCR; every claim attributed to S2 below follows the synthesis and **must be checked against the printed book** (add page numbers) before the report cites it.
 
@@ -82,9 +82,9 @@ An excluded item needs **no row and no note**: the rule is what excludes it. Whe
 - **English realizations** (`lang=en`) use the same `image_id` as the source image they render. Their `surface_form` is the English word or phrase, a few words only (at most 8).
 - **Images that exist only in English** (section 7, Added) get their own row in `images.csv`: `label_zh` is your Chinese gloss of the English word, `label_en` the English word, and `note` in the realization says `ADDED`. *(invented: an added "waterfall" → `pubu`, label_zh 瀑布.)*
 
-## 3. `referent_category` (S2, coarse index): not annotated in the pilot
+## 3. `referent_category` (S2, coarse index)
 
-Where the object comes from, not what it means (S3 warns that classifying by object misses what matters). This label is not compared across annotators, so the pilot leaves it empty; it is filled during the main annotation.
+Where the object comes from, not what it means (S3 warns that classifying by object misses what matters). This label was not compared across annotators in the pilot, which left it empty; it is filled for all 140 images of the final data.
 
 | Value | Use for | Examples |
 |-------|---------|----------|
@@ -155,7 +155,7 @@ Whether the image is in front of the speaker. Judge it on **each realization**, 
 
 - Default is **Perceived**. Use another value only when the line or its neighbours say so (思, 忆, 梦, 欲).
 - Dream contents are **Imagined** unless the poem says they are a memory.
-- Remembered and Imagined are sometimes hard to tell apart. Follow the word in the line (忆, 思 → Remembered; 梦, 欲 → Imagined) and write `PRESENCE?: <the other value>` in `note`. The pilot tests whether the two can be told apart; if they cannot, they merge into one "not present" value.
+- Remembered and Imagined are sometimes hard to tell apart. Follow the word in the line (忆, 思 → Remembered; 梦, 欲 → Imagined) and write `PRESENCE?: <the other value>` in `note`. The final data keeps all three values (Perceived 273, Imagined 48, Remembered 18 realizations), so the two were not merged.
 - English realizations get their own value, judged from the English line; it is usually the same as the source.
 - **Now a column.** `presence` is a column of `realizations.csv` and an object property of the ontology (open decision 9, done). The earlier `PRESENCE: <value>` tag in `note` was moved into the column by `extraction/add_presence.py`; a realization without a tag is Perceived. `PRESENCE?: <other value>` stays in `note` as the annotators' doubt.
 
@@ -163,7 +163,7 @@ Whether the image is in front of the speaker. Judge it on **each realization**, 
 
 Tone **in this poem and this line**, set by the annotator. It may differ from `conventional_connotation` (S2): record both, the difference is what question B3 asks.
 
-Provisional list (to be revised at the meeting; **write any missing value in the pilot log, do not invent one in the CSV**):
+The nine values below are the list used for the final annotation of all 20 poems and are fixed (**do not invent a value in the CSV**; a missing one is a proposal for the list):
 
 | Value | Meaning |
 |-------|---------|
@@ -272,23 +272,23 @@ An added word that only modifies the head word of a source image is not Added: s
 |-------|--------|
 | image definition, five categories, symbolism, juxtaposition | S2 |
 | widened image (persons, senses, bodily states), contextual tone, emotional turn | S3 |
-| outcome values and decision order, `symbolism_lost` and `symbolism_explained` (and their line scope), ID rules, the rules added in v0.2 | project (to be tested on the pilot) |
-| time, allusion and dream words; `presence`; modifier vs coordinate structure; the Added vs Explicated questions; the three kinds of turn; what breaks a juxtaposition (v0.3) | project, drawn from the disagreements of the three pilot annotations (to be tested) |
+| outcome values and decision order, `symbolism_lost` and `symbolism_explained` (and their line scope), ID rules, the rules added in v0.2 | project (tested on the pilot, used for the final annotation) |
+| time, allusion and dream words; `presence`; modifier vs coordinate structure; the Added vs Explicated questions; the three kinds of turn; what breaks a juxtaposition (v0.3) | project, drawn from the disagreements of the three pilot annotations (used for the final annotation) |
 
-## 10. Open decisions for the pilot meeting
+## 10. Open decisions of the pilot, and how the final data settled them
 
-1. Do place names, persons who are only thought of, abstract nouns and bodily actions count (BORDERLINE group, section 1)? *(v0.3 settles time words, allusion words and dream words: they do not.)*
+1. Do place names, persons who are only thought of, abstract nouns and bodily actions count (BORDERLINE group, section 1)? *Settled in practice: they are annotated and flagged `BORDERLINE` in `note` (杜陵, 寒山寺, 客).* *(v0.3 settles time words, allusion words and dream words: they do not.)*
 2. How to split subject-predicate pairs whose sensory content is in the verb (乌啼, 月落).
 3. Boundaries of Generalized, Specified, Substituted, Explicated.
-4. Final tone list and its definitions (Puzzled was added in v0.2 for the pilot; keep it or not).
-5. Whether `symbolism` should be decided on the concept or on each realization (月 is nostalgic in 静夜思, closer to serene in 竹里馆).
-6. Whether one image can have two modalities in the data.
+4. Final tone list and its definitions (Puzzled was added in v0.2 for the pilot; keep it or not). *Settled: nine values including Puzzled, in the ontology.*
+5. Whether `symbolism` should be decided on the concept or on each realization (月 is nostalgic in 静夜思, closer to serene in 竹里馆). *Settled: `symbolism` is on the concept (`images.csv`); the tone of the poem is on the realization (`contextual_tone`).*
+6. Whether one image can have two modalities in the data. *Settled: one value per realization; the other reading goes in `note`.*
 7. Whether `conventional_connotation` needs its own value list for associations that are not feelings (integrity, parting, love), instead of the tone list.
 8. Where to record allusions that are not images (知音, 伯牙). Questions C1 and C2 ask about allusions lost in translation, and these words have no rendering. Options: keep the pilot-log notes and count them after the pilot; add an `Allusion` class with its own outcome.
 9. Adding `presence` (Perceived, Remembered, Imagined) to `realizations.csv`, `data/check_data.py`, `data/csv_to_rdf.py`, the ontology (one property, three values) and the tests, then filling it for the four pilot poems.
-10. Whether Remembered and Imagined can be told apart in practice (section 5.1); if not, merge them into one "not present" value.
+10. Whether Remembered and Imagined can be told apart in practice (section 5.1); if not, merge them into one "not present" value. *Settled: kept as two values.*
 
-Everything the pilot teaches goes into `extraction/pilot-log.md` first; the codebook is edited once, after the meeting.
+For decisions 2, 3 and 8 this repository records no separate ruling: the data follows sections 2, 7 and 1, the case decisions are in `extraction/adjudication/`, and allusion words that are not images stay outside the graph. Decision 7 (a value list for associations that are not feelings) is still open: such associations are written as `SYMBOL:` in `note`.
 
 **Decided during the pilot (v0.2)**, after B's first poem (静夜思); A and C follow these from now on:
 
@@ -369,3 +369,14 @@ Decided by the group after B annotated 静夜思 (see the table at the end of se
 - Section 4.1: associations that are not feelings go into `note` (`SYMBOL: ...`); open decision 7 added.
 - Section 3: `referent_category` is not annotated in the pilot.
 - Section 8: every line is judged separately; the line-rendering columns say when to write `true`, `false` or nothing.
+
+## Changes after v0.3
+
+Made during the final annotation and its review.
+
+- Section 3: the referent value `Imagined` was renamed `Fictional` (the name is used by `presence`); `referent_category` is filled in the final data.
+- Section 4.2: an **Added** rendering keeps `symbolism_lost` and `symbolism_explained` empty (nothing in the source can be lost; the explanation is recorded on the image it explains). `data/check_data.py` requires both flags on every symbolic rendering that has a source realization and rejects them elsewhere.
+- Section 4.1: a symbolic image whose association is not a feeling carries a `SYMBOL:` note on its first Chinese realization (so `qin` has one); `conventional_connotation` is filled only for feelings (客 is Nostalgic).
+- Section 5.1: `presence` is a column and an ontology property (open decision 9, done).
+- Section 8: an empty `has_emotional_turn` means "not the turn line of a poem that has one", `false` on every line means "judged, no turn" (江雪, 早发白帝城, 鸟鸣涧, 咏柳, 竹里馆, 秋夕). 竹里馆 and 秋夕 were considered and are not turns.
+- Copyright: `short_quote` in `translation_lines.csv` keeps only the image phrases of each English line (at most 3 words each), taken from the English realizations; the validator enforces it. `surface_form` of an English realization stays at most 8 words.

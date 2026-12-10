@@ -3,23 +3,27 @@
 Imagery in Tang poems and their English translations.
 
 An ontology and knowledge graph for the course *Knowledge Representation and Extraction*.
-It models **images (意象)** in Tang poems as language-neutral concepts, records how each image is expressed in the Chinese source and in its English translation (one translation per poem, from cn-poetry.com), and records **what happens to each image in translation** (retained, substituted, omitted, added, explained). Questions such as "which images are omitted in each poem?" can then be asked in SPARQL.
+It models **images (意象)** in Tang poems as language-neutral concepts, records how each image is expressed in the Chinese source and in its English translation (one translation per poem, from cn-poetry.com), and records **what happens to each image in translation** (retained, substituted, omitted, added, explicated, generalized or specified). Questions such as "which images are omitted in each poem?" can then be asked in SPARQL.
 
-Status: draft v0.1. The ontology and queries are in place. The pilot set of 20 poems is chosen and their Chinese text, line structure and translation sources are in `data/`; all 20 poems are annotated (140 images, 179 image renderings; the final tables are built from the annotators' work in `extraction/`). Invented test data stays in `test/`.
+Status: version 1.0. The ontology, the data and the queries are complete for the 20 poems: 140 images, 179 image renderings and 339 image realizations, annotated by three annotators and adjudicated (`extraction/`), with 131 of the 140 images linked to Wikidata and the ten poets linked as well. Invented test data stays in `test/`. A documentation page is in `index.html`; with GitHub Pages enabled it is served at https://imagery-trace.github.io/KRKE/ and the ontology's reference page at https://imagery-trace.github.io/KRKE/imagery/.
 
 ## Repository contents
 
 | Path | Description |
 |------|-------------|
 | `ontology/imagery.ttl` | The TBox: classes, controlled vocabularies, object and datatype properties. Schema labels are English only; Chinese appears in the instance data. |
+| `ontology/shapes.ttl` | SHACL shapes for the data (outcome rules, image identity, line membership, cardinalities), run by `test/run_shacl.py`. |
+| `ontology/build_ontology_page.py`, `ontology/build_overview.py` | Generate the ontology reference page `imagery/index.html` (served at the ontology IRI) and the overview diagram `docs/ontology-overview.svg`. |
+| `index.html`, `imagery/` | The documentation page and the ontology reference page, for GitHub Pages. |
 | `data/` | The ABox as CSV files (one per ontology class), `check_data.py` (validator), `csv_to_rdf.py` (converter) and the generated `imagery-data.ttl`. All tables are filled: the 20 poems are annotated. See `data/README.md`. |
 | `queries/` | One SPARQL file per competency question (`A1`, `B1`, ...) and per negative competency question (`N1`-`N4`). Each file has a header with the question, purpose, graph pattern and expected result. |
 | `test/` | Invented test data, deliberately wrong data, a catalog for offline import resolution, a test runner and the stored results. See "Tests" below. |
-| `case-notes/` | One note per annotated poem: which passages, which decisions, and why. Start from `_TEMPLATE.md`. |
+| `analysis/` | The queries run on the full data (`results/`), their validation against the CSV files (`validate_results.py`, `query_validation.md`, `validation/`) and seven figures (`visualize_results.py`, needs `matplotlib`). |
 | `docs/imagery-theory-synthesis.md` | Which parts of the imagery theory become labels, and where each label comes from. |
 | `docs/competency-questions.md` | The competency questions, the pilot poems and open design points. |
-| `extraction/` | Prompts, raw LLM output and evaluation of the extraction step, the script that fetches the English texts, the annotation codebook (`codebook.md`) and the pilot log. See "Extraction workflow". |
-| `extraction/annotations/` | The tables of each annotator before adjudication (main annotation and pilot). See `extraction/annotations/README.md`. |
+| `docs/ontology-overview.svg` | Overview diagram of the classes and their main properties. |
+| `extraction/` | The annotation codebook (`codebook.md`), the script that fetches the English texts (`fetch_translations.py`), the Wikidata link table (`wikidata-candidates.md`) and the material below. See "Extraction workflow". |
+| `extraction/annotations/` | The tables of each annotator before adjudication (main annotation and pilot), and annotator C's case notes (`main/annotator-C/case-notes/`, one note per poem). See `extraction/annotations/README.md`. |
 | `extraction/adjudication/` | The adjudication record of each group (`group1.md`-`group3.md`) and the differences between annotators they started from (`differences.md`). |
 | `extraction/evaluate.py` | Agreement between the annotators, with the final data, in the pilot and for a dictionary baseline. Writes `extraction/agreement-results.md` (the numbers) and `extraction/agreement-disagreements.csv` (every disagreement). |
 | `sources/` | Local copies of the source articles and books (PDF). Git-ignored: they are copyrighted and must not be published. |
@@ -32,10 +36,10 @@ Open `ontology/imagery.ttl` in [Protégé](https://protege.stanford.edu/). To op
 ## Extraction workflow
 
 1. **Collect**: the Chinese text is in `data/lines.csv`; `python3 extraction/fetch_translations.py` saves the English texts into `extraction/source-translations/` (local only, git-ignored).
-2. **Draft**: an LLM proposes image realizations, labels and renderings from the ontology and a few worked examples. Keep the prompt in `extraction/prompts/` and the raw output in `extraction/raw/`.
-3. **Verify**: a person checks every draft against the text. Disagreements are settled in the CSV files; only the final value goes into the graph (`HumanVerified`).
+2. **Draft**: an LLM proposed image realizations, labels and renderings from the ontology and a few worked examples (the prompts and the raw output are not part of this repository; the pilot draft that was used is in `extraction/annotations/pilot/claude-v0.3/`).
+3. **Verify**: people annotate and check against the text; disagreements are settled by adjudication (`extraction/adjudication/`) and only the final value goes into the graph.
 4. **Convert**: `python3 data/check_data.py` validates the CSV files and `python3 data/csv_to_rdf.py` writes `data/imagery-data.ttl` (nothing is written if validation fails).
-5. **Evaluate**: compare drafts with the verified annotations and report agreement in `extraction/evaluation.md`. The numbers come from `python3 extraction/evaluate.py`, which writes `extraction/agreement-results.md`.
+5. **Evaluate**: the agreement between the annotators, with the final data, is computed by `python3 extraction/evaluate.py`, which writes `extraction/agreement-results.md` and `extraction/agreement-disagreements.csv`.
 
 ## Tests
 
@@ -46,7 +50,7 @@ python3 test/run_evaluate_checks.py   # agreement script: statistics, image matc
 python3 test/run_shacl.py          # SHACL shapes on the data (needs: pip install pyshacl)
 ```
 
-The runner needs `rdflib`. It runs every query in `queries/`:
+The runners need `rdflib`; `test/run_shacl.py` also needs `pyshacl` and `analysis/visualize_results.py` needs `matplotlib`. It runs every query in `queries/`:
 
 - On `test/example-test-data.ttl` each query must return the row count stated in its header (`# Test data rows: N`). The results are written to `test/results/`.
 - Each negative query (`N*.rq`) must also return the row count stated in `# Bad data rows: N` on `test/bad-test-data.ttl`, which breaks one rule per query. This shows that the negative queries really detect the violation.
@@ -75,4 +79,4 @@ Chinese poems of the Tang period are in the public domain. The English translati
 
 **Academic statement.** This is a coursework project for *Knowledge Representation and Extraction*, made for study and research. It is not a product and carries no warranty.
 
-**Copyright.** © 2026 Haopu Yin, Xinrui Li, Yixuan Qu. No open licence is granted; all rights are reserved except what copyright law allows (quotation, study). The Chinese poems are in the public domain. The English translations belong to their translators and publishers and are not reproduced here; the repository holds only links, judgements and short quotations (at most 8 words).
+**Copyright.** © 2026 Haopu Yin, Xinrui Li, Yixuan Qu. No open licence is granted; all rights are reserved except what copyright law allows (quotation, study). The Chinese poems are in the public domain. The English translations belong to their translators and publishers and are not reproduced here; the repository holds only links, judgements and the image phrases of the English lines (1 to 3 words each).

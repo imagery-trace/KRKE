@@ -5729,6 +5729,7 @@ real:zhulikuan_zh_L1_zhu_bamboo a :ImageRealization ;
 
 real:zhulikuan_zh_L2_qin a :ImageRealization ;
     :annotationMethod :HumanVerified ;
+    :annotationNote "SYMBOL: refined solitude and the friend who understands (知音)" ;
     :annotator "A+B+C" ;
     :contextualTone :Serene ;
     :inLine line:zhulikuan_zh_L2 ;

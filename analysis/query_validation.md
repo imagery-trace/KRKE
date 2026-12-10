@@ -19,7 +19,7 @@ It evaluates the **correctness of the queries and of the conversion**, not the a
 | Images (`images.csv`) | 140 |
 | Image renderings (`renderings.csv`) | 179 |
 | Line renderings (`line_renderings.csv`) | 36 |
-| RDF triples (ontology + data) | 8,001 |
+| RDF triples (ontology + data) | 8,002 |
 
 The ontology (`ontology/imagery.ttl`) and the data (`data/imagery-data.ttl`) were loaded into one RDFLib graph. Both are needed: several queries read labels (for example the English poem titles) defined together with the data and the vocabulary.
 
