@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- 轩 (xuan): `label_en` set to "window" (was "veranda or window", from the LLM draft; the pilot tables of B and C both give "window", the English text has "my window") and linked to Wikidata Q35473 (window), close. 132 of 140 images are now linked. `imagery-data.ttl` regenerated; the one affected line of `analysis/results/A4_english_words_per_image.csv` regenerated with `analysis/run_real_queries.py`. Checked by Haopu Yin.
 - Translators checked line by line against *The Jade Mountain* (Knopf, 1929; Wikisource transcription of the 1945 printing) by Haopu Yin: 14 translations are Witter Bynner's (`translator` and `year` 1929 filled, page and title in `translator_basis`), including 夏日南亭怀辛大, whose page credits Kiang Kanghu, from whose texts Bynner translated; 早发白帝城 is in the book in a different version, and 商山早行, 过华清宫, 鸟鸣涧 and 咏柳 are not in it (translators still unidentified). The page of 李商隐《蝉》 (credited to Xu Yuan-chong) now returns 404 and has no Wayback Machine capture. README, data README and the documentation page updated.
 - References: James J. Y. Liu, *The Art of Chinese Poetry* (1962), and Matsuura Tomohisa, 唐诗语汇意象论 (Chinese translation, 中华书局 1992), added to the README and to the source table of the theory synthesis (S4, S5).
 - Reasoner check recorded in the README: HermiT in Protégé finds the ontology plus data consistent, with no unsatisfiable class (2026-12-10).

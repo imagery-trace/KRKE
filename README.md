@@ -5,7 +5,7 @@ Imagery in Tang poems and their English translations.
 An ontology and knowledge graph for the course *Knowledge Representation and Extraction*.
 It models **images (意象)** in Tang poems as language-neutral concepts, records how each image is expressed in the Chinese source and in its English translation (one translation per poem, from cn-poetry.com), and records **what happens to each image in translation** (retained, substituted, omitted, added, explicated, generalized or specified). Questions such as "which images are omitted in each poem?" can then be asked in SPARQL.
 
-Status: version 1.0. The ontology, the data and the queries are complete for the 20 poems: 140 images, 179 image renderings and 339 image realizations, annotated by three annotators and adjudicated (`extraction/`), with 131 of the 140 images linked to Wikidata and the ten poets linked as well. Invented test data stays in `test/`. A documentation page is in `index.html`; with GitHub Pages enabled it is served at https://imagery-trace.github.io/KRKE/ and the ontology's reference page at https://imagery-trace.github.io/KRKE/imagery/.
+Status: version 1.0. The ontology, the data and the queries are complete for the 20 poems: 140 images, 179 image renderings and 339 image realizations, annotated by three annotators and adjudicated (`extraction/`), with 132 of the 140 images linked to Wikidata and the ten poets linked as well. Invented test data stays in `test/`. A documentation page is in `index.html`; with GitHub Pages enabled it is served at https://imagery-trace.github.io/KRKE/ and the ontology's reference page at https://imagery-trace.github.io/KRKE/imagery/.
 
 ## Repository contents
 

@@ -130,7 +130,7 @@ kechuan,客船,traveler's boat,Artifact,NoSymbolism,,,https://www.wikidata.org/e
 shanguang,山光,mountain light,Natural,NoSymbolism,,,,
 fa,发,hair,HumanBodyOrMind,NoSymbolism,,,https://www.wikidata.org/entity/Q28472,exact
 xiliang,夕凉,evening coolness,Natural,NoSymbolism,,,,
-xuan,轩,veranda or window,Social,NoSymbolism,,,,
+xuan,轩,window,Social,NoSymbolism,,,https://www.wikidata.org/entity/Q35473,close
 xiang_fragrance,香,fragrance,Natural,NoSymbolism,,,https://www.wikidata.org/entity/Q485537,broad
 xiang_sound,响,sound,Natural,NoSymbolism,,,https://www.wikidata.org/entity/Q11461,broad
 zhengduo,征铎,travelling bell,Artifact,NoSymbolism,,,https://www.wikidata.org/entity/Q101401,broad

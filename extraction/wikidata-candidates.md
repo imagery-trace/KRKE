@@ -1,6 +1,6 @@
 # Wikidata links of the images (`data/images.csv`)
 
-Every image concept in `data/images.csv` is linked to a Wikidata item where one fits: 131 of 140 images. The column `wikidata_or_wordnet` holds the link and `wikidata_match` says how close it is; `data/csv_to_rdf.py` writes it as `skos:exactMatch`, `skos:closeMatch` or `skos:broadMatch`. 9 images have no link, for the reasons given in the table.
+Every image concept in `data/images.csv` is linked to a Wikidata item where one fits: 132 of 140 images. The column `wikidata_or_wordnet` holds the link and `wikidata_match` says how close it is; `data/csv_to_rdf.py` writes it as `skos:exactMatch`, `skos:closeMatch` or `skos:broadMatch`. 8 images have no link, for the reasons given in the table.
 
 ## How the links were found and checked
 
@@ -22,8 +22,9 @@ Every image concept in `data/images.csv` is linked to a Wikidata item where one 
 - 33 links added: 落木 (luomu), 客 (ke), 尘土 (chentu), 尘 (chen), 雁声 (yansheng), 南国 (nanguo), 浣女 (huannv), 春芳 (chunfang), 烟花 (yanhua), 鸣 (ming), 啸 (xiao), 风雨声 (fengyusheng), 响 (xiang_sound), 人踪 (renzong), 人迹 (renji), 翁 (weng), 故人 (guren), 呼吸 (huxi), 梗 (geng), 夜雨 (yeyu), 丝绦 (sitao), 春风 (chunfeng), 骑 (qi), 鸡声 (jisheng), 茅店 (maodian), 板桥 (banqiao), 槲叶 (huye), 山路 (shanlu), 回塘 (huitang), 钟声 (zhongsheng), 客船 (kechuan), 香 (xiang_fragrance), 征铎 (zhengduo).
 - 6 links replaced, because the earlier item fitted less well (each note names the old item and says why): 鬓 (bin), 池 (chi), 妃子 (feizi), 荔枝 (lizhi), 江陵 (jiangling), 凫 (fu).
 - `wikidata_match` added for every link. Before, every link was written as `skos:closeMatch`.
+- 轩 (xuan): `label_en` changed from "veranda or window" to "window" and linked to Q35473 (window), close. The pilot tables of annotators B and C both give "window", the image occurs once (开轩卧闲敞, 孟浩然《夏日南亭怀辛大》), and the English text has "my window". The earlier label came from the LLM draft (claude-v0.3).
 
-Levels: exact 67, close 45, broad 19, no link 9.
+Levels: exact 67, close 46, broad 19, no link 8.
 
 ## All images
 
@@ -162,7 +163,7 @@ In the order of `data/images.csv`.
 | shanguang | 山光 | mountain light | – | – | none | no item for mountain light |
 | fa | 发 | hair | [Q28472](https://www.wikidata.org/entity/Q28472) | hair | exact | hair |
 | xiliang | 夕凉 | evening coolness | – | – | none | no item for the coolness of evening |
-| xuan | 轩 | veranda or window | – | – | none | label_en is undecided between veranda and window; choosing an item would decide the annotation |
+| xuan | 轩 | window | [Q35473](https://www.wikidata.org/entity/Q35473) | window | close | window; 轩 can also mean a veranda or a carriage, here (开轩) the window |
 | xiang_fragrance | 香 | fragrance | [Q485537](https://www.wikidata.org/entity/Q485537) | odor | broad | odor; 香 is fragrance |
 | xiang_sound | 响 | sound | [Q11461](https://www.wikidata.org/entity/Q11461) | sound | broad | sound; 响 is the sound of dripping dew (as for 声) |
 | zhengduo | 征铎 | travelling bell | [Q101401](https://www.wikidata.org/entity/Q101401) | bell | broad | bell; 征铎 are the bells of travellers' horses |

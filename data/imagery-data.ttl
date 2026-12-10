@@ -6486,8 +6486,9 @@ img:xiu a :Image ;
     :symbolism :NoSymbolism .
 
 img:xuan a :Image ;
-    rdfs:label "veranda or window"@en,
+    rdfs:label "window"@en,
         "轩"@zh ;
+    skos:closeMatch <https://www.wikidata.org/entity/Q35473> ;
     :referentCategory :Social ;
     :symbolism :NoSymbolism .
 
