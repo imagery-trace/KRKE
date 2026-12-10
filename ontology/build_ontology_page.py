@@ -8,7 +8,8 @@ import os
 import sys
 sys.path.insert(0, "ontology")
 from build_overview import svg as overview_svg
-from rdflib import Graph, RDF, RDFS, OWL, URIRef, Namespace
+from rdflib import BNode, Graph, RDF, RDFS, OWL, URIRef, Namespace
+from rdflib.collection import Collection
 
 NS = "https://imagery-trace.github.io/KRKE/imagery#"
 N = Namespace(NS)
@@ -31,6 +32,10 @@ def e(x):
 
 
 def ref(u):
+    if isinstance(u, BNode):  # an anonymous class: show a union of named classes, never the blank node id
+        for lst in g.objects(u, OWL.unionOf):
+            return " or ".join(sorted(ref(m) for m in Collection(g, lst)))
+        return "(anonymous class)"
     return f'<a href="#{ln(u)}">{ln(u)}</a>' if str(u).startswith(NS) else f"<code>{e(ln(u))}</code>"
 
 
@@ -48,6 +53,7 @@ for c in classes:
         f'<div class="ent" id="{ln(c)}"><div class="nm">{ln(c)}</div><div class="bd">'
         f'<p>{e(lit(c, SKOS.definition))}</p>'
         + (f'<p class="x">{e(lit(c, SKOS.example))}</p>' if lit(c, SKOS.example) else "")
+        + (f'<p class="x">Note: {e(lit(c, RDFS.comment))}</p>' if lit(c, RDFS.comment) else "")
         + (f'<p class="r">subclass of {", ".join(ref(o) for o in sup)}</p>' if sup else "")
         + "</div></div>"
     )
@@ -55,14 +61,15 @@ classes_html = "\n".join(out)
 
 out = []
 for p in props:
-    d = ", ".join(ref(o) for o in g.objects(p, RDFS.domain))
-    r = ", ".join(ref(o) for o in g.objects(p, RDFS.range))
+    d = ", ".join(sorted(ref(o) for o in g.objects(p, RDFS.domain)))
+    r = ", ".join(sorted(ref(o) for o in g.objects(p, RDFS.range)))
     func = " · functional" if (p, RDF.type, OWL.FunctionalProperty) in g else ""
     kind = "object" if (p, RDF.type, OWL.ObjectProperty) in g else "datatype"
     out.append(
         f'<div class="ent" id="{ln(p)}"><div class="nm">{ln(p)}</div><div class="bd">'
         f'<p>{e(lit(p, SKOS.definition))}</p>'
         + (f'<p class="x">{e(lit(p, SKOS.example))}</p>' if lit(p, SKOS.example) else "")
+        + (f'<p class="x">Note: {e(lit(p, RDFS.comment))}</p>' if lit(p, RDFS.comment) else "")
         + f'<p class="r">{kind}{func} · {d or "—"} → {r or "—"}</p></div></div>'
     )
 props_html = "\n".join(out)

@@ -53,7 +53,7 @@
 
 :Image a owl:Class ;
     rdfs:label "Image"@en ;
-    rdfs:comment "A language-neutral image concept, e.g. the moon. Meaning in a particular text is recorded on its realizations, not here (S3). Link to Wikidata or WordNet with skos:exactMatch / skos:closeMatch."@en .
+    rdfs:comment "A language-neutral image concept, e.g. the moon. Meaning in a particular text is recorded on its realizations, not here (S3). Link to Wikidata or WordNet with skos:exactMatch, skos:closeMatch or skos:broadMatch, according to how closely the external concept fits (a broadMatch concept is wider than the image)."@en .
 
 # Provenance superclass for everything that is annotated by a person or tool.
 :Annotation a owl:Class ;

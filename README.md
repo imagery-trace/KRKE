@@ -12,7 +12,7 @@ Status: draft v0.1. The ontology and queries are in place. The pilot set of 20 p
 | Path | Description |
 |------|-------------|
 | `ontology/imagery.ttl` | The TBox: classes, controlled vocabularies, object and datatype properties. Schema labels are English only; Chinese appears in the instance data. |
-| `data/` | The ABox as CSV files (one per ontology class), `check_data.py` (validator), `csv_to_rdf.py` (converter) and the generated `imagery-data.ttl`. Poems, Chinese lines and translation sources are filled; annotation tables are empty. See `data/README.md`. |
+| `data/` | The ABox as CSV files (one per ontology class), `check_data.py` (validator), `csv_to_rdf.py` (converter) and the generated `imagery-data.ttl`. All tables are filled: the 20 poems are annotated. See `data/README.md`. |
 | `queries/` | One SPARQL file per competency question (`A1`, `B1`, ...) and per negative competency question (`N1`-`N4`). Each file has a header with the question, purpose, graph pattern and expected result. |
 | `test/` | Invented test data, deliberately wrong data, a catalog for offline import resolution, a test runner and the stored results. See "Tests" below. |
 | `case-notes/` | One note per annotated poem: which passages, which decisions, and why. Start from `_TEMPLATE.md`. |

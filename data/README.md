@@ -1,6 +1,6 @@
 # data/
 
-This folder will hold the ABox: annotations of real poems and their translations.
+This folder holds the ABox: the annotation of 20 poems and their English translations, as CSV tables and the Turtle generated from them.
 
 Working format: one CSV file per ontology class, converted into Turtle by `csv_to_rdf.py` (output `imagery-data.ttl`, which imports `../ontology/imagery.ttl`). Never edit the Turtle by hand.
 
