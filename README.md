@@ -19,6 +19,8 @@ Status: draft v0.1. The ontology and queries are in place. The pilot set of 20 p
 | `docs/imagery-theory-synthesis.md` | Which parts of the imagery theory become labels, and where each label comes from. |
 | `docs/competency-questions.md` | The competency questions, the pilot poems and open design points. |
 | `extraction/` | Prompts, raw LLM output and evaluation of the extraction step, the script that fetches the English texts, the annotation codebook (`codebook.md`) and the pilot log. See "Extraction workflow". |
+| `extraction/annotations/` | The tables of each annotator before adjudication (main annotation and pilot). See `extraction/annotations/README.md`. |
+| `extraction/adjudication/` | The adjudication record of each group (`group1.md`-`group3.md`) and the differences between annotators they started from (`differences.md`). |
 | `sources/` | Local copies of the source articles and books (PDF). Git-ignored: they are copyrighted and must not be published. |
 | `CHANGELOG.md` | What changed in each version. |
 
