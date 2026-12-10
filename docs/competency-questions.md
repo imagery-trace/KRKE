@@ -1,4 +1,4 @@
-# Competency Questions (draft v0.1)
+# Competency Questions
 
 Project: imagery in Tang poems and their English translations.
 These questions define the scope of the ontology. If a label in `imagery-theory-synthesis.md` supports no question here, it should be dropped. If a question cannot be answered with the labels there, the scheme needs a new label.

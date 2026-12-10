@@ -30,7 +30,7 @@ AI assistance statement: not recorded in the original.
 
 ## 3. Agreement and tendencies
 
-Not computed in the original record. The agreement of all groups, computed in the same way, is in `extraction/evaluation.md`.
+Not computed in the original record. The agreement of all groups, computed in the same way, is in `extraction/agreement-results.md`.
 
 ## 4. Decisions
 
