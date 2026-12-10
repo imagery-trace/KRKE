@@ -47,10 +47,15 @@ Open `ontology/imagery.ttl` in [Protégé](https://protege.stanford.edu/). To op
 python3 test/run_queries.py       # queries against the ontology and invented test data
 python3 test/run_data_checks.py    # CSV validator and CSV-to-Turtle converter
 python3 test/run_evaluate_checks.py   # agreement script: statistics, image matching, counts against the adjudication records
-python3 test/run_shacl.py          # SHACL shapes on the data (needs: pip install pyshacl)
+python3 test/run_shacl.py          # SHACL shapes on the data (optional: needs pyshacl)
 ```
 
-The runners need `rdflib`; `test/run_shacl.py` also needs `pyshacl` and `analysis/visualize_results.py` needs `matplotlib`. It runs every query in `queries/`:
+**Requirements.** `pip install -r requirements.txt` installs `rdflib`, which is all that is needed to open the data, run the queries and run the validators. Two packages are optional:
+
+- to run the SHACL check (`test/run_shacl.py`), install `pyshacl`: `pip install pyshacl`;
+- to draw the figures (`analysis/visualize_results.py`), install `matplotlib`: `pip install matplotlib`.
+
+`test/run_queries.py` runs every query in `queries/`:
 
 - On `test/example-test-data.ttl` each query must return the row count stated in its header (`# Test data rows: N`). The results are written to `test/results/`.
 - Each negative query (`N*.rq`) must also return the row count stated in `# Bad data rows: N` on `test/bad-test-data.ttl`, which breaks one rule per query. This shows that the negative queries really detect the violation.
