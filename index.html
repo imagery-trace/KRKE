@@ -29,6 +29,11 @@ a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-und
 a:hover{color:var(--seal)}
 code,.m{font-family:var(--mono);font-size:13px;letter-spacing:0}
 .wrap{max-width:1120px;margin:0 auto}
+.nav{position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;gap:calc(var(--u)*1) calc(var(--u)*4);align-items:baseline;padding:calc(var(--u)*2) 0;background:var(--paper);border-bottom:1px solid var(--rule);font-family:var(--mono);font-size:13px}
+.nav .brand{margin-right:auto;color:var(--mute)}
+.nav a{text-decoration:none}
+.nav a:hover{color:var(--seal);text-decoration:underline}
+section[id]{scroll-margin-top:calc(var(--u)*8)}
 
 /* 12-column grid; every block states its own span */
 .g{display:grid;grid-template-columns:repeat(12,1fr);column-gap:calc(var(--u)*3)}
@@ -139,6 +144,15 @@ footer div:nth-child(3){grid-column:9/13}
 </head>
 <body>
 <div class="wrap">
+
+<nav class="nav" aria-label="Sections">
+  <span class="brand">Imagery Trace</span>
+  <a href="imagery/">Reference</a>
+  <a href="#structure">Ontology</a>
+  <a href="#outcomes">Graph</a>
+  <a href="#queries">Query</a>
+  <a href="#limits">Evaluation</a>
+</nav>
 
 <header>
   <div class="top"><span>KRKE — Knowledge Representation and Extraction</span><span>Ontology v1.0 · 20 poems</span></div>
@@ -371,7 +385,6 @@ SELECT ?image ?outcome WHERE {
   <ol class="lim" style="padding:0">
     <li><b>One translation per poem.</b><span>Translators differ between poems, so a pattern across poems may be a pattern across people.</span></li>
     <li><b>Five translators not named.</b><span>Fourteen translations are Witter Bynner’s, checked line by line against <i>The Jade Mountain</i> (1929); one page credits Xu Yuan-chong and no longer exists; five pages name no translator and none could be identified from other sources. The basis is recorded per poem.</span></li>
-    <li><b>Four poems verified less strictly.</b><span>The pilot poems were merged from several annotators and carry the annotator “ALL”. The other sixteen carry “A+B+C”.</span></li>
     <li><b>Few axioms.</b><span>The ontology has domain, range, disjointness and one functional property. The rules that matter, such as an omitted image having no target, are SHACL shapes and a CSV validator, not OWL axioms.</span></li>
     <li><b>English texts are not published.</b><span>The translations are third-party and partly in copyright. The graph holds ids, judgements and the image phrases of the English lines (one to three words each).</span></li>
   </ol>

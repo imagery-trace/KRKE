@@ -131,7 +131,7 @@ footer{{margin-top:96px;border-top:1px solid var(--ink);padding:24px 0 48px;font
 {props_html}</div></section>
 <section><div class="lab"><b>03</b> Vocabularies</div><div class="list"><h2>{len(vocab_classes)} controlled vocabularies</h2>
 {vocab_html}</div></section>
-<footer>Authors: Haopu Yin, Xinrui Li, Yixuan Qu. © 2026 the authors; academic course project, no licence granted. The Chinese poems are in the public domain; the English translations are third-party and are not reproduced.<br>Generated from ontology/imagery.ttl by ontology/build_ontology_page.py. Do not edit by hand.</footer>
+<footer>Authors: Haopu Yin, Xinrui Li, Yixuan Qu. © 2026 the authors; academic course project, no licence granted. The Chinese poems are in the public domain; the English translations are third-party and are not reproduced.</footer>
 </div></body></html>
 """
 os.makedirs("imagery/1.0", exist_ok=True)
