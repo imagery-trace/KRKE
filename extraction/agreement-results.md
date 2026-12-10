@@ -183,10 +183,10 @@ Share of matched images whose value the adjudication kept, per annotator over bo
 | tone, English | 81% | 74% | 87% |
 | presence, English | 93% | 96% | 89% |
 | outcome | 88% | 91% | 85% |
-| symbolism_lost | 93% | 96% | 84% |
-| symbolism_explained | 95% | 95% | 92% |
+| symbolism_lost | 93% | 95% | 84% |
+| symbolism_explained | 95% | 94% | 92% |
 | symbolism (image) | 93% | 94% | 66% |
-| conventional_connotation (image) | 100% | 98% | 96% |
+| conventional_connotation (image) | 100% | 96% | 96% |
 | referent_category (image) | 96% | 100% | 99% |
 
 ## 3. Pilot (4 poems): LLM draft and annotators
@@ -217,7 +217,7 @@ Share of matched images whose value is the same in the final data:
 | symbolism_lost | 81% | 90% | 78% |
 | symbolism_explained | 81% | 93% | 93% |
 | symbolism (image) | 31% | 93% | 83% |
-| conventional_connotation (image) | 86% | 100% | 98% |
+| conventional_connotation (image) | 83% | 98% | 95% |
 | referent_category (image) | not annotated | not annotated | not annotated |
 
 *Not annotated*: the codebook leaves `referent_category` empty in the pilot (codebook section 3), and `presence` entered the codebook in v0.3 (section 5.1), after B and C had annotated the pilot with v0.2. These fields are left out of *unchanged* and *changed* above, of the pairwise tables below and of the disagreement list. The LLM draft left `symbolism` empty for most images, where the final data writes a value; that row counts each of these as a change.
