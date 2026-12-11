@@ -184,7 +184,7 @@ footer div:nth-child(3){grid-column:9/13}
 <header>
   <div class="g">
     <h1>Imagery<br><i>Trace</i></h1>
-    <p class="lede">An ontology and knowledge graph that records which images appear in twenty Tang poems, how each is realised in English, and what the translation does to it. What counts as an image follows the theory of Yuan Xingpei and Sun Shaozhen (section 01).</p>
+    <p class="lede">An ontology and knowledge graph that records which images appear in twenty Tang poems, how each is realised in English, and what the translation does to it. What counts as an image follows Yuan Xingpei’s theory of imagery (section 01).</p>
     <div class="nums" style="margin-top:calc(var(--u)*10)">
       <div><strong>20</strong>poems, one translation each</div>
       <div><strong>140</strong>images</div>
@@ -205,14 +205,14 @@ footer div:nth-child(3){grid-column:9/13}
     <div class="row"><span>Omitted</span><span>no target realization</span><span class="mute">The image is in the Chinese and nowhere in the English.</span></div>
     <div class="row"><span>Added</span><span>no source realization</span><span class="mute">The English brings an image the Chinese does not have.</span></div>
   </div>
-  <p class="side" style="grid-column:3/10;margin-top:calc(var(--u)*8);font-size:17px;color:var(--ink)"><b>What is an image?</b> The labels of the ontology come from two essays that disagree with each other, and the ontology keeps both positions as separate properties so that the disagreement can be tested on data.</p>
+  <p class="side" style="grid-column:3/10;margin-top:calc(var(--u)*8);font-size:17px;color:var(--ink)"><b>What is an image?</b> The labels of the ontology follow Yuan Xingpei’s theory of imagery. Sun Shaozhen’s critique of Yuan is added where the two disagree, and the ontology keeps both positions as separate properties so that the disagreement can be tested on data.</p>
   <div class="ex" style="margin-top:calc(var(--u)*2)">
     <div class="row"><span>Yuan Xingpei</span><span>object + feeling</span><span class="mute">An image (意象) is an object (物象) fused with the poet’s feeling. Repeated use deposits a meaning in it (情韵义), as with 东篱 or 杜鹃. Kept as <code>conventionalConnotation</code> and the symbolism flag of an image.</span></div>
-    <div class="row"><span>Sun Shaozhen</span><span>meaning from context</span><span class="mute">A critique of Yuan. Feeling and object change together; repetition alone does not fix a meaning, so the tone depends on the poem. Images also include persons, the poet himself and non-visual senses. Kept as <code>contextualTone</code>, <code>sensoryModality</code> and the category Person.</span></div>
-    <div class="row"><span>Both essays</span><span>how images combine</span><span class="mute">Images stand side by side without connectives (Yuan); an emotional thread (意脉) runs beneath them (Sun). Kept as the connection mode and the emotional turn of a line.</span></div>
-    <div class="row"><span>This project</span><span>what a translation does</span><span class="mute">The sources say almost nothing about translation. The outcomes (seven in all, four shown above) are the project’s own derivation from this theory, tested on a pilot set. The pattern of the graph (poem, text, line, image) follows Zhou Lina et al.</span></div>
+    <div class="row"><span>Yuan Xingpei</span><span>how images combine</span><span class="mute">Images stand side by side without connectives, and their relation is left open. Kept as the connection mode of a line.</span></div>
+    <div class="row"><span>added from Sun Shaozhen</span><span>meaning from context</span><span class="mute">Repetition alone does not fix a meaning; the tone depends on the poem. Images also include persons, the poet himself and non-visual senses, and an emotional thread (意脉) runs beneath them. Kept as <code>contextualTone</code>, <code>sensoryModality</code>, the category Person and the emotional turn of a line.</span></div>
+    <div class="row"><span>This project</span><span>what a translation does</span><span class="mute">The sources say almost nothing about translation. The seven outcomes are the project’s own derivation from this theory, tested on a pilot set.</span></div>
   </div>
-  <p class="side" style="grid-column:3/13;margin-top:calc(var(--u)*2)">Sources: Yuan Xingpei, <i>中国诗歌艺术研究</i>, essays on imagery, 意境 and ambiguity; Sun Shaozhen, 中国古典诗歌的意象和意脉, <i>文艺争鸣</i> 2015(5); Zhou Lina, Hong Liang, Gao Ziyang, 唐诗知识图谱的构建及其智能知识服务设计, <i>图书情报工作</i> 2019, 63(2). Full references in section 08; which label comes from which source is in <a href="https://github.com/imagery-trace/KRKE/blob/main/docs/imagery-theory-synthesis.md">docs/imagery-theory-synthesis.md</a>.</p>
+  <p class="side" style="grid-column:3/13;margin-top:calc(var(--u)*2)">References are at the bottom of the page (section 10). Which label comes from which source is in <a href="https://github.com/imagery-trace/KRKE/blob/main/docs/imagery-theory-synthesis.md">docs/imagery-theory-synthesis.md</a>.</p>
 </section>
 
 <section id="model" class="g">
@@ -524,16 +524,6 @@ ORDER BY DESC(?omitted)</pre>
       <h3 style="margin-top:calc(var(--u)*4)">Texts</h3>
       <p>The Chinese poems are in the public domain. The English texts come from cn-poetry.com; fourteen are Witter Bynner’s translations from <i>The Jade Mountain</i> (1929), checked line by line, one credited Xu Yuan-chong (seen on 2026-12-01), and five name no translator.</p>
     </div>
-    <div>
-      <h3>Sources of the theory</h3>
-      <ol>
-        <li>Zhou Lina, Hong Liang, Gao Ziyang. 唐诗知识图谱的构建及其智能知识服务设计. <i>图书情报工作</i> 2019, 63(2): 24–33.</li>
-        <li>Yuan Xingpei (袁行霈). <i>中国诗歌艺术研究</i>.</li>
-        <li>Sun Shaozhen (孙绍振). 中国古典诗歌的意象和意脉——评袁行霈古典诗学观念和文本解读. <i>文艺争鸣</i> 2015(5): 24–40.</li>
-        <li>James J. Y. Liu. <i>The Art of Chinese Poetry</i>. London: Routledge &amp; Kegan Paul, 1962.</li>
-        <li>Matsuura Tomohisa (松浦友久). 唐诗语汇意象论. Translated from the Japanese by Chen Zhi’e (陈植锷) and Wang Xiaoping (王晓平). Beijing: 中华书局, 1992.</li>
-      </ol>
-    </div>
   </div>
 </section>
 
@@ -546,6 +536,20 @@ ORDER BY DESC(?omitted)</pre>
     <li><b>Few axioms.</b><span>The ontology has domain, range, disjointness and one functional property. The rules that matter, such as an omitted image having no target, are SHACL shapes and a CSV validator, not OWL axioms.</span></li>
     <li><b>English texts are not published.</b><span>The translations are third-party and partly in copyright. The graph holds ids, judgements and the image phrases of the English lines (one to three words each).</span></li>
   </ol>
+</section>
+
+<section id="references" class="g">
+  <div class="lab"><b>10</b> References</div>
+  <h2 style="grid-column:3/11">Sources of the theory</h2>
+  <div style="grid-column:3/12">
+    <ol>
+        <li>Zhou Lina, Hong Liang, Gao Ziyang. 唐诗知识图谱的构建及其智能知识服务设计. <i>图书情报工作</i> 2019, 63(2): 24–33.</li>
+        <li>Yuan Xingpei (袁行霈). <i>中国诗歌艺术研究</i>.</li>
+        <li>Sun Shaozhen (孙绍振). 中国古典诗歌的意象和意脉——评袁行霈古典诗学观念和文本解读. <i>文艺争鸣</i> 2015(5): 24–40.</li>
+        <li>James J. Y. Liu. <i>The Art of Chinese Poetry</i>. London: Routledge &amp; Kegan Paul, 1962.</li>
+        <li>Matsuura Tomohisa (松浦友久). 唐诗语汇意象论. Translated from the Japanese by Chen Zhi’e (陈植锷) and Wang Xiaoping (王晓平). Beijing: 中华书局, 1992.</li>
+      </ol>
+  </div>
 </section>
 
 <footer>
