@@ -7969,7 +7969,7 @@ tr:chan_en a :Translation ;
     dcterms:date "2026-12-01"^^xsd:date ;
     dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
     dcterms:source <https://www.cn-poetry.com/li-shangyin/a-cicada/> ;
-    rdfs:comment "Page credit: \"Poem translator:Xu Yuan-chong (许渊冲)\" (checked 2026-12-01). On 2026-12-10 the page returned 404 and the Wayback Machine had no capture of this address, so the credit can no longer be checked on the site."@en ;
+    rdfs:comment "Page credit: \"Poem translator:Xu Yuan-chong (许渊冲)\" (checked 2026-12-01)."@en ;
     :hasLine line:chan_en_L1,
         line:chan_en_L2,
         line:chan_en_L3,

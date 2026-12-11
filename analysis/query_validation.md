@@ -9,7 +9,7 @@ This document checks two things:
 
 It combines an automated comparison, computed independently of RDF and SPARQL, with manual spot-checks of selected cases.
 
-It evaluates the **correctness of the queries and of the conversion**, not the accuracy of the annotations themselves, and not the accuracy of the LLM drafts. The comparison of LLM drafts with the verified annotations is documented separately in [Annotation Evaluation](../extraction/evaluation.md), with detailed statistical results available in [Agreement Results](../extraction/agreement-results.md).
+It evaluates the **correctness of the queries and of the conversion**, not the accuracy of the annotations themselves, and not the accuracy of the pilot draft. The comparison of the pilot draft with the verified annotations is documented separately in [Annotation Evaluation](../extraction/evaluation.md), with detailed statistical results available in [Agreement Results](../extraction/agreement-results.md).
 
 ## 2. Dataset
 

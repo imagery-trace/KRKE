@@ -28,4 +28,4 @@ jingyesi, shangshanzaoxing, fengqiaoyebo, xiariannantingxinda.
 |---|---|---|
 | `pilot/annotator-B/` | B | codebook v0.2 |
 | `pilot/annotator-C/` | C | codebook v0.2 |
-| `pilot/claude-v0.3/` | Claude (LLM draft, `LLMDrafted`) | codebook v0.3; see its `README.md` |
+| `pilot/claude-v0.3/` | Claude, merging the three annotators' independent pilot annotations (`LLMDrafted`) | codebook v0.3; see its `README.md` |

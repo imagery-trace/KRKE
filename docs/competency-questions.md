@@ -52,9 +52,9 @@ Sources in brackets refer to S1 (Zhou et al. 2019), S2 (Yuan Xingpei), S3 (Sun S
 | E2 | ~~Which translation derives from another, and do derived translations share the same omissions?~~ | Dropped: one translation per poem. `derivedFrom` stays in the ontology for future work [S2: Pound via Fenollosa]. | Future work |
 | E3 | Which source poems have the highest number of non-Retained renderings? | counts over `ImageRendering` | Core |
 
-## Pilot corpus (proposal, to be confirmed)
+## Pilot corpus
 
-Choose poems that the theory sources themselves analyze, so every annotation has a documented rationale. Candidates and what they test:
+The pilot poems were chosen among poems that the theory sources themselves analyze, so every annotation has a documented rationale. The four poems of the pilot annotation were 静夜思, 商山早行, 枫桥夜泊 and 夏日南亭怀辛大; the final set has 20 poems (`data/poems.csv`). Candidates considered and what they test:
 
 | Poem | Why it is useful |
 |------|------------------|
@@ -66,7 +66,7 @@ Choose poems that the theory sources themselves analyze, so every annotation has
 | 早发白帝城 (Li Bai) | Emotional turns and sense shifts (S3) |
 | 秋夕 (Du Mu) | Playful-to-brooding turn; symbolism of the fan (S3) |
 
-Decided: the English text comes from one source, cn-poetry.com, with one translation per poem (CC BY-NC 4.0: credit the site, no commercial use; store the web address in `dcterms:source` and the licence in `dcterms:license`). Most pages do not name the translator; two do (Xu Yuan-chong, Kiang Kanghu) and many others appear to be Witter Bynner's (*The Jade Mountain*, 1929; to be confirmed). The translator is recorded per poem in `data/translations.csv`; comparing translators is not a research question, but the translator is reported as a factor when results are discussed. Because there is only one translation per poem, use more poems (5-8) instead of more translations. Not yet decided: which poems exactly (check each is on cn-poetry.com), and who annotates.
+Decided: the English text comes from one source, cn-poetry.com, with one translation per poem (CC BY-NC 4.0: credit the site, no commercial use; store the web address in `dcterms:source` and the licence in `dcterms:license`). Most pages do not name the translator; two do (Xu Yuan-chong, Kiang Kanghu). Compared line by line with Witter Bynner's *The Jade Mountain* (1929), 14 of the 20 translations are Bynner's; five name no translator and could not be identified (see `data/translations.csv` and `extraction/evaluation.md`, section 6.2). The translator is recorded per poem in `data/translations.csv`; comparing translators is not a research question, but the translator is reported as a factor when results are discussed. Because there is only one translation per poem, use more poems (5-8) instead of more translations. Not yet decided: which poems exactly (check each is on cn-poetry.com), and who annotates.
 
 ### Availability on cn-poetry.com (checked 2026-11-30)
 
@@ -106,7 +106,7 @@ Licence note: the site footer states CC BY-NC 4.0, but its Copyright page says t
 
 ## Sketch queries
 
-Assumed prefixes: `ex:` project vocabulary, `poem:` instances. Names are provisional and follow the synthesis file. The schema shown earlier in the conversation attached the outcome to the target realization; here it is attached to `ImageRendering`, because an omitted image has no target.
+Assumed prefixes: `ex:` project vocabulary, `poem:` instances. Names are provisional and follow the synthesis file. An earlier draft of the schema attached the outcome to the target realization; here it is attached to `ImageRendering`, because an omitted image has no target.
 
 A1: omitted images per poem
 

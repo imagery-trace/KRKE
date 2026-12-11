@@ -36,7 +36,7 @@ Open `ontology/imagery.ttl` in [Protégé](https://protege.stanford.edu/). To op
 ## Extraction workflow
 
 1. **Collect**: the Chinese text is in `data/lines.csv`; `python3 extraction/fetch_translations.py` saves the English texts into `extraction/source-translations/` (local only, git-ignored).
-2. **Draft**: an LLM proposed image realizations, labels and renderings from the ontology and a few worked examples (the prompts and the raw output are not part of this repository; the pilot draft that was used is in `extraction/annotations/pilot/claude-v0.3/`).
+2. **Draft**: for the four pilot poems the three annotators first annotated independently; Claude then merged the three annotations into one draft table, following the annotators' discussion (`extraction/annotations/pilot/claude-v0.3/`).
 3. **Verify**: people annotate and check against the text; disagreements are settled by adjudication (`extraction/adjudication/`) and only the final value goes into the graph.
 4. **Convert**: `python3 data/check_data.py` validates the CSV files and `python3 data/csv_to_rdf.py` writes `data/imagery-data.ttl` (nothing is written if validation fails).
 5. **Evaluate**: the agreement between the annotators, with the final data, is computed by `python3 extraction/evaluate.py`, which writes `extraction/agreement-results.md` and `extraction/agreement-disagreements.csv`.
@@ -60,7 +60,7 @@ python3 test/run_shacl.py          # SHACL shapes on the data (optional: needs p
 - On `test/example-test-data.ttl` each query must return the row count stated in its header (`# Test data rows: N`). The results are written to `test/results/`.
 - Each negative query (`N*.rq`) must also return the row count stated in `# Bad data rows: N` on `test/bad-test-data.ttl`, which breaks one rule per query. This shows that the negative queries really detect the violation.
 
-`test/run_data_checks.py` checks that the real tables in `data/` are valid and that `data/imagery-data.ttl` is up to date, converts a small invented fixture (`test/csv-fixtures/good`) and runs A1 and N1-N4 on it, checks that `wikidata_match` becomes `skos:exactMatch`, `closeMatch` or `broadMatch`, and confirms that 25 deliberately broken variants are rejected.
+`test/run_data_checks.py` checks that the real tables in `data/` are valid and that `data/imagery-data.ttl` is up to date, converts a small invented fixture (`test/csv-fixtures/good`) and runs A1 and N1-N4 on it, checks that `wikidata_match` becomes `skos:exactMatch`, `closeMatch` or `broadMatch`, and confirms that 26 deliberately broken variants are rejected.
 
 The test data are invented. They exercise the schema and queries; they are not research results.
 

@@ -482,15 +482,20 @@ ORDER BY DESC(?omitted)</pre>
     </div>
 
     <div class="blk">
-      <h3>A language-model draft helped, and was changed a lot</h3>
-      <p>For the four pilot poems a language model drafted the annotation first. All 42 Chinese image realizations of the draft were found in the final data (F1 1.00), but 30 of them (71%) had at least one field changed in review. The two human pilot annotators, B and C, reach F1 0.91 and 0.95 against the final data. The final pilot data grew out of the draft, so these figures describe the workflow, not the model’s accuracy.</p>
+      <h3>The pilot draft was revised a lot</h3>
+      <p>For the four pilot poems the three annotators first annotated independently; Claude then merged the three annotations into one draft, following the annotators’ discussion. All 42 Chinese image realizations of the draft are in the final data (F1 1.00), but 30 of them (71%) had at least one field changed in review. The pilot tables of B and C, made under an earlier version of the codebook, reach F1 0.91 and 0.95 against the final data. The final pilot data grew out of the draft, so these figures describe the workflow, not the accuracy of any one annotator.</p>
+    </div>
+
+    <div class="blk">
+      <h3>Wikidata links and translators were checked one by one</h3>
+      <p>Every Wikidata link was fetched again from Wikidata: all 132 items exist and none is a redirect or a disambiguation page. In this check 33 links were added and 6 replaced, and each link records how close its item is. Each English text was compared line by line with Witter Bynner’s <i>The Jade Mountain</i> (1929): fourteen are word for word his, one credits Xu Yuan-chong (蝉), and five could not be identified (早发白帝城 is in the book in a different version, the other four are not in it). Both checks were made by annotator B on 2026-12-10.</p>
     </div>
 
     <div class="blk">
       <h3>The data and the queries were checked in four ways</h3>
       <table class="tbl">
         <tbody>
-          <tr><td>CSV validator</td><td>25 deliberately broken variants are all rejected</td></tr>
+          <tr><td>CSV validator</td><td>26 deliberately broken variants are all rejected</td></tr>
           <tr><td>SHACL shapes</td><td>the data conforms; the shapes hold the rules that OWL cannot, such as an omitted image having no target</td></tr>
           <tr><td>HermiT reasoner</td><td>ontology and data are consistent; no class is unsatisfiable</td></tr>
           <tr><td>SPARQL queries</td><td>six of the thirteen research queries were recomputed from the CSV files and agree; the four negative queries return nothing</td></tr>
@@ -530,7 +535,7 @@ ORDER BY DESC(?omitted)</pre>
   <h2 style="grid-column:3/11">What the data cannot yet claim</h2>
   <ol class="lim" style="padding:0">
     <li><b>One translation per poem.</b><span>Translators differ between poems, so a pattern across poems may be a pattern across people.</span></li>
-    <li><b>Five translators not named.</b><span>Fourteen translations are Witter Bynner’s, checked line by line against <i>The Jade Mountain</i> (1929); one page credits Xu Yuan-chong and no longer exists; five pages name no translator and none could be identified from other sources. The basis is recorded per poem.</span></li>
+    <li><b>Five translators not named.</b><span>Fourteen translations are Witter Bynner’s, checked line by line against <i>The Jade Mountain</i> (1929); one page credits Xu Yuan-chong (蝉); five pages name no translator and none could be identified from other sources. The basis is recorded per poem.</span></li>
     <li><b>Few axioms.</b><span>The ontology has domain, range, disjointness and one functional property. The rules that matter, such as an omitted image having no target, are SHACL shapes and a CSV validator, not OWL axioms.</span></li>
     <li><b>English texts are not published.</b><span>The translations are third-party and partly in copyright. The graph holds ids, judgements and the image phrases of the English lines (one to three words each).</span></li>
   </ol>

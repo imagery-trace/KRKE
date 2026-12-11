@@ -1,7 +1,7 @@
 # Codebook v0.3
 
-Status: **v0.3, used for the final annotation of all 20 poems** (the four pilot poems and the sixteen of the main annotation). v0.3 settled the points on which the three pilot annotations (B, C and the Claude draft) disagreed. Rules that were added or made precise during the final annotation and its review are listed under "Changes after v0.3" at the end. The pilot log (`pilot-log.md`), the prompts and the raw LLM output that this text mentions are not part of the published repository.
-Supersedes `codebook-outcome.md` (section 7 below contains it). Changes from v0.2, v0.1 and v0 are listed at the end.
+Status: **v0.3, used for the final annotation of all 20 poems** (the four pilot poems and the sixteen of the main annotation). v0.3 settled the points on which the three pilot annotations (B, C and the Claude draft) disagreed. Rules that were added or made precise during the final annotation and its review are listed under "Changes after v0.3" at the end. The pilot log, the prompts and the raw LLM output that earlier versions of this text mention are not part of the published repository.
+Section 7 contains the outcome rules that earlier stood in a separate file. Changes from v0.2, v0.1 and v0 are listed at the end.
 
 Scope: only the **Core** labels (see `docs/competency-questions.md`) and a few Stretch labels that were cheap to add (`presence`, `contextual_tone`). These columns stay **empty** in the final data: `presentation_mode`, `connecting_device`, `has_parallelism`, `parallelism_lost`, `paradoxical_logic`. `referent_category` was left empty in the pilot round and is filled in the final data.
 
@@ -12,7 +12,7 @@ General rules
 - Leave a cell empty rather than guess. **Empty means "not judged" or "does not apply"; an explicit negative value (`NoSymbolism`, `false`) means "judged, and there is none".** Never write `NoSymbolism` or `false` to say "unsure".
 - When unsure whether something is an image, annotate it and write `BORDERLINE: <reason>` in `note`. Never skip silently: a skipped item cannot show up as a disagreement. The only items you skip are those that a rule excludes (time words, allusion words, dream words; section 1).
 - Whenever you choose between two adjacent values, write one sentence of reasoning in `note`.
-- If an AI assistant helped with any judgment (finding English counterparts, choosing a tone or an outcome), say so in your section of `pilot-log.md`, with the rows it concerns. Agreement figures treat those rows separately.
+- If an AI assistant helped with any judgment (finding English counterparts, choosing a tone or an outcome), say so in the adjudication record of your group (`extraction/adjudication/`), with the rows it concerns. Agreement figures treat those rows separately.
 - Chinese examples come from the 20 poems (public domain). English examples marked *(invented)* are made up to show the rule, not quotations.
 - Order of work for each poem: section 1-6 for the Chinese images, then their English counterparts, then section 7 (one rendering per Chinese image, then the pass for Added images), then section 8.
 
@@ -44,7 +44,7 @@ An excluded item needs **no row and no note**: the rule is what excludes it. Whe
 
 **Allusion words.** Annotate what is on the page, not what it brings to mind. A word is an allusion word when what matters in it is the story or the concept it points to and nothing can be pictured (知音 "one who understands"; 伯牙 and 钟子期 named for the story). Two cases:
 
-- An allusion word with no picture is **not an image**. It gets no row in `images.csv` and no rendering. Write `ALLUSION: <word>, <source story>` for it in the `pilot-log.md` table, with the line id; `lines.csv` has no note column and the ontology has no place for it yet (open decision 8).
+- An allusion word with no picture is **not an image**. It gets no row in `images.csv` and no rendering. Write `ALLUSION: <word>, <source story>` for it in the adjudication record of your group, with the line id; `lines.csv` has no note column and the ontology has no place for it yet (open decision 8).
 - A **perceivable thing** that also carries an allusion (琴, 蓬莱) is still an image: its source goes in `allusion_source` in `images.csv`.
 
 **Dream words.** 梦 and 梦想 name a state of mind and a container, not a thing in the scene: they are not images. What is **pictured inside** the dream is an image, with `presence` = Imagined (section 5.1): the ducks and the pond of 商山早行 L8. Annotate those on the line where they are pictured. If the dream is only mentioned and nothing is pictured (中宵劳梦想), there is no image on that line.
@@ -157,7 +157,7 @@ Whether the image is in front of the speaker. Judge it on **each realization**, 
 - Dream contents are **Imagined** unless the poem says they are a memory.
 - Remembered and Imagined are sometimes hard to tell apart. Follow the word in the line (忆, 思 → Remembered; 梦, 欲 → Imagined) and write `PRESENCE?: <the other value>` in `note`. The final data keeps all three values (Perceived 273, Imagined 48, Remembered 18 realizations), so the two were not merged.
 - English realizations get their own value, judged from the English line; it is usually the same as the source.
-- **Now a column.** `presence` is a column of `realizations.csv` and an object property of the ontology (open decision 9, done). The earlier `PRESENCE: <value>` tag in `note` was moved into the column by `extraction/add_presence.py`; a realization without a tag is Perceived. `PRESENCE?: <other value>` stays in `note` as the annotators' doubt.
+- **Now a column.** `presence` is a column of `realizations.csv` and an object property of the ontology (open decision 9, done). The earlier `PRESENCE: <value>` tag in `note` was moved into the column; a realization without a tag is Perceived. `PRESENCE?: <other value>` stays in `note` as the annotators' doubt.
 
 ## 6. `contextual_tone` (S3) and the tone list
 
@@ -284,7 +284,7 @@ An added word that only modifies the head word of a source image is not Added: s
 5. Whether `symbolism` should be decided on the concept or on each realization (月 is nostalgic in 静夜思, closer to serene in 竹里馆). *Settled: `symbolism` is on the concept (`images.csv`); the tone of the poem is on the realization (`contextual_tone`).*
 6. Whether one image can have two modalities in the data. *Settled: one value per realization; the other reading goes in `note`.*
 7. Whether `conventional_connotation` needs its own value list for associations that are not feelings (integrity, parting, love), instead of the tone list.
-8. Where to record allusions that are not images (知音, 伯牙). Questions C1 and C2 ask about allusions lost in translation, and these words have no rendering. Options: keep the pilot-log notes and count them after the pilot; add an `Allusion` class with its own outcome.
+8. Where to record allusions that are not images (知音, 伯牙). Questions C1 and C2 ask about allusions lost in translation, and these words have no rendering. Options: keep the notes in the adjudication records and count them; add an `Allusion` class with its own outcome.
 9. Adding `presence` (Perceived, Remembered, Imagined) to `realizations.csv`, `data/check_data.py`, `data/csv_to_rdf.py`, the ontology (one property, three values) and the tests, then filling it for the four pilot poems.
 10. Whether Remembered and Imagined can be told apart in practice (section 5.1); if not, merge them into one "not present" value. *Settled: kept as two values.*
 
@@ -303,14 +303,14 @@ For decisions 2, 3 and 8 this repository records no separate ruling: the data fo
 | g | Line of the emotional turn | Where the new feeling is first stated | 8 |
 | h | Tone of English realizations | From the English line and its English neighbours only; empty if unclear | 6 |
 | i | Missing tone for doubt or surprise | Puzzled added (provisional) | 6 |
-| j | AI help with judgments | Report it in the pilot log | General rules |
+| j | AI help with judgments | Report it (in the pilot log at the time, now in the adjudication records) | General rules |
 
 **Decided for v0.3**, after comparing the three pilot annotations (B, C and the Claude draft):
 
 | # | Question | Decision | Section |
 |---|----------|----------|---------|
 | k | Time words (晨, 夜半, 中宵) | Not images; no row | 1 |
-| l | Allusion words (知音, 伯牙) | Not images; recorded as `ALLUSION:` in the pilot log | 1 |
+| l | Allusion words (知音, 伯牙) | Not images; recorded as `ALLUSION:` (in the pilot log at the time, now in the adjudication records) | 1 |
 | m | Dream words (梦, 梦想) and dream contents | The word is not an image; what is pictured is, with `presence` Imagined | 1, 5.1 |
 | n | Presence of an image | Perceived, Remembered or Imagined, per realization | 5.1 |
 | o | Modifier or coordinate structure | Modifier (江枫, 池月): one image. Coordinate (凫雁): one per word | 1, 2 |
@@ -357,7 +357,7 @@ Decided by the group after B annotated 静夜思 (see the table at the end of se
 - Section 4.1: a word that names the object of the feeling (故乡) is NoSymbolism.
 - Section 5: images that are only thought of get no `sensory_modality`.
 - Section 6: images with no feeling get no tone; English tones are judged from the English alone and may be empty; `Puzzled` added to the provisional list (also in the ontology).
-- General rules: AI help with any judgment is reported in the pilot log.
+- General rules: AI help with any judgment is reported (then in the pilot log, now in the adjudication records).
 
 ## Changes from v0 to v0.1
 

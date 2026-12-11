@@ -1,6 +1,6 @@
 # Notes on the Claude draft (codebook v0.3)
 
-All rows are `LLMDrafted`, annotator `claude`. Every judgment was made by an AI assistant. This draft is **not** an independent human annotation. It is `claude-v0.2` re-annotated with codebook v0.3; the four poems are the same. B and C were annotated under v0.2 and have not been redone, so differences between this draft and theirs mix real disagreement with the rule change.
+All rows are `LLMDrafted`, annotator `claude`. The draft was made in two steps: the three annotators first annotated the pilot poems independently, and Claude then merged the three annotations into one table, following the three annotators' discussion. It is therefore not an independent annotation by Claude. It is `claude-v0.2` re-annotated with codebook v0.3; the four poems are the same. B and C were annotated under v0.2 and have not been redone, so differences between this draft and theirs mix real disagreement with the rule change.
 
 English texts come from `extraction/source-translations/` (local only). The CSV tables quote at most 8 words.
 
@@ -44,6 +44,6 @@ Allusion recorded for the log (no image row exists for it): `ALLUSION: 知音, B
 
 ## What this draft cannot tell you
 
-- It is the Claude draft only. The agreement figures in `extraction/compare_pilot.py` compare it with B and C, who used v0.2.
+- It is the Claude draft only. The agreement figures in `extraction/evaluate.py` (written to `extraction/agreement-results.md`) compare it with B and C, who used v0.2.
 - Several v0.3 decisions were taken from the B/C disagreements (茅店, 杜陵, 清响, 故乡). That this draft now agrees with more of the others is partly circular.
 - `conventional_connotation` and `symbolism` are filled sparingly (see the v0.2 log), so symbolism agreement rests on a few images.

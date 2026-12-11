@@ -15,7 +15,7 @@ What is compared
    they gave to the images both marked.
 2. Effect of adjudication. Each annotator's table is compared with the final
    data in data/ on that annotator's poems.
-3. Pilot (4 poems): the LLM draft (claude-v0.3) and the pilot tables of B and C,
+3. Pilot (4 poems): the pilot draft (claude-v0.3) and the pilot tables of B and C,
    with each other and with the final data.
 4. Baseline. A dictionary lookup finds images in the Chinese lines; its result
    is scored against the final data on all 20 poems.
@@ -473,7 +473,7 @@ def main(argv):
     rep.w()
     rep.w("Caveats. (1) The final data was built from one annotator's table per group (group 1 from B, groups 2 "
           "and 3 from C) and then corrected by the adjudication, so in section 2 the base annotator is expected to "
-          "agree more with the final data. (2) In the pilot, the final data was built from the LLM draft "
+          "agree more with the final data. (2) In the pilot, the final data was built from the pilot draft "
           "(claude-v0.3) checked against B and C, and B and C used codebook v0.2, the draft v0.3; differences "
           "there mix disagreement with the change of rules; fields that v0.2 did not have are not compared (section 3). "
           "(3) The annotators' tables record presence in the note (`PRESENCE:` or `PRESENCE?:`, both read as the "
@@ -528,18 +528,18 @@ def main(argv):
               [[name] + [pct(totals[k] - field_rows[k][key], totals[k]) for k in "ABC"] for key, name in FIELDS])
 
     # 3. pilot
-    rep.w("## 3. Pilot (4 poems): LLM draft and annotators")
+    rep.w("## 3. Pilot (4 poems): pilot draft and annotators")
     rep.w()
     # referent_category is not annotated in the pilot (codebook section 3); presence entered the codebook
     # in v0.3 (section 5.1), after B and C had annotated the pilot with v0.2
     P = {k: Annotation(k, ANN / "pilot" / d, set(PILOT), unannotated=u) for k, d, u in
-         (("LLM", "claude-v0.3", {"referent_category"}),
+         (("Draft", "claude-v0.3", {"referent_category"}),
           ("B", "annotator-B", {"referent_category", "presence_zh", "presence_en"}),
           ("C", "annotator-C", {"referent_category", "presence_zh", "presence_en"}))}
     Fp = Annotation("final", FINAL, set(PILOT))
     rows = []
     pf = {}
-    for k in ("LLM", "B", "C"):
+    for k in ("Draft", "B", "C"):
         row, per_field, m = against_final(rep, P[k], Fp, k)
         rows.append(row)
         pf[k] = (per_field, m)
@@ -548,16 +548,16 @@ def main(argv):
     rep.table(["set", "images", "final", "matched", "unchanged", "changed", "removed", "added", "precision", "recall", "F1"], rows)
     rep.w("Share of matched images whose value is the same in the final data:")
     rep.w()
-    rep.table(["field"] + [f"{k} (n = {pf[k][1]})" for k in ("LLM", "B", "C")],
+    rep.table(["field"] + [f"{k} (n = {pf[k][1]})" for k in ("Draft", "B", "C")],
               [[name] + [("not annotated" if key in pf[k][0]["_unfilled"] else pct(pf[k][1] - pf[k][0][key], pf[k][1]))
-                         for k in ("LLM", "B", "C")] for key, name in FIELDS])
+                         for k in ("Draft", "B", "C")] for key, name in FIELDS])
     rep.w("*Not annotated*: the codebook leaves `referent_category` empty in the pilot (codebook section 3), and "
           "`presence` entered the codebook in v0.3 (section 5.1), after B and C had annotated the pilot with v0.2. "
           "These fields are left out of *unchanged* and *changed* above, of the pairwise tables below and of the "
-          "disagreement list. The LLM draft left `symbolism` empty for most images, where the final data writes a "
+          "disagreement list. The draft left `symbolism` empty for most images, where the final data writes a "
           "value; that row counts each of these as a change.")
     rep.w()
-    for a, b in (("LLM", "B"), ("LLM", "C"), ("B", "C")):
+    for a, b in (("Draft", "B"), ("Draft", "C"), ("B", "C")):
         rep.w(f"### {a} and {b}")
         rep.w()
         compare_sets(rep, f"Pilot {a}-{b}", P[a], P[b], final=Fp)

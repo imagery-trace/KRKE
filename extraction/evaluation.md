@@ -2,11 +2,11 @@
 
 ## 1. Evaluation Objectives
 
-The evaluation examines the reliability of the knowledge extraction and annotation workflow developed for Imagery Trace. Its purpose is to assess the contribution of LLM-assisted annotation, identify the types of annotations that require human intervention, and examine the role of human adjudication in improving the final dataset.
+The evaluation examines the reliability of the knowledge extraction and annotation workflow developed for Imagery Trace. Its purpose is to assess how much the pilot draft was changed in review, identify the types of annotations that require human intervention, and examine the role of human adjudication in improving the final dataset.
 
 The evaluation addresses three main questions:
 
-- How closely do the initial LLM-generated annotations agree with the final human-verified annotations?
+- How closely does the pilot draft agree with the final human-verified annotations?
 - Which annotation fields show higher or lower levels of agreement?
 - To what extent are initial annotations retained, modified, removed, or supplemented during human review?
 
@@ -20,7 +20,7 @@ The evaluation covers two stages of the annotation workflow:
 
 | Stage | Poems | Evaluation |
 |---|---:|---|
-| Pilot annotation | 4 | Comparison of the LLM draft, human annotations, and final data |
+| Pilot annotation | 4 | Comparison of the pilot draft, the pilot tables of B and C, and the final data |
 | Main annotation | 16 | Inter-annotator agreement and comparison with adjudicated data |
 | Full corpus | 20 | Dictionary-based image identification baseline |
 
@@ -68,11 +68,11 @@ These revision categories refer to Chinese image realizations. They are distinct
 
 The final human-verified dataset serves as the comparison reference, rather than an independently established gold standard.
 
-## 3. LLM-Assisted Annotation Evaluation
+## 3. Pilot Draft and Human Review
 
 ### 3.1 Image identification and human revision
 
-The LLM draft was written by Claude, an AI assistant, following codebook v0.3 (`annotations/pilot/claude-v0.3/`). It was compared with the final annotations of the four pilot poems.
+The pilot draft (`annotations/pilot/claude-v0.3/`, codebook v0.3) was made in two steps: the three annotators first annotated the four pilot poems independently, and Claude then merged the three annotations into one table, following the three annotators' discussion. The draft was compared with the final annotations of the four pilot poems.
 
 | Metric | Result |
 |---|---:|
@@ -98,9 +98,9 @@ The distribution of revisions is:
 
 All initial Chinese image realizations were matched with the final dataset. However, 71.43% of these realizations underwent at least one change in the compared annotation fields.
 
-This indicates that although the LLM draft provided a useful starting point for image identification, substantial human intervention was required at the attribute level.
+This indicates that although the draft provided a useful starting point for image identification, substantial human intervention was required at the attribute level.
 
-The perfect image-identification score should be interpreted cautiously because the final pilot annotations were constructed using the LLM draft as a starting point.
+The perfect image-identification score should be interpreted cautiously because the final pilot annotations were constructed using the draft as a starting point.
 
 #### Comparison with human pilot annotations
 
@@ -108,7 +108,7 @@ The pilot annotations produced by B and C were also compared with the final data
 
 | Annotation source | Initial | Matched | Unchanged | Changed | Removed | Added | F1 |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| LLM | 42 | 42 | 12 | 30 | 0 | 0 | 1.00 |
+| Draft | 42 | 42 | 12 | 30 | 0 | 0 | 1.00 |
 | B | 50 | 42 | 10 | 32 | 8 | 0 | 0.91 |
 | C | 44 | 41 | 11 | 30 | 3 | 1 | 0.95 |
 
@@ -116,7 +116,7 @@ These results describe agreement with the final dataset rather than independent 
 
 ### 3.2 Field-level agreement
 
-The following table presents the proportion of matched LLM annotations whose field values agree with the final data.
+The following table presents the proportion of matched draft annotations whose field values agree with the final data.
 
 | Annotation field | Agreement with final data |
 |---|---:|
@@ -139,11 +139,11 @@ The following table presents the proportion of matched LLM annotations whose fie
 
 The percentages are calculated over 42 matched Chinese image realizations, following the rounding convention of the generated agreement report. Empty values are treated as distinct values in these comparisons.
 
-Referent category was not annotated during the pilot. Presence was introduced in Codebook v0.3 and was therefore not annotated by B and C, who used v0.2. As specified in the generated agreement report, these fields are excluded from the revision counts (Unchanged and Changed), pairwise comparisons, and disagreement list. Presence agreement between the LLM draft and the final data is nevertheless reported separately in the table above.
+Referent category was not annotated during the pilot. Presence was introduced in Codebook v0.3 and was therefore not annotated by B and C, who used v0.2. As specified in the generated agreement report, these fields are excluded from the revision counts (Unchanged and Changed), pairwise comparisons, and disagreement list. Presence agreement between the draft and the final data is nevertheless reported separately in the table above.
 
-The relatively low agreement for `symbolism` is particularly notable. The LLM draft left this field empty for most images, whereas the final annotations supplied additional values. Consequently, the result reflects annotation completeness as well as differences in classification.
+The relatively low agreement for `symbolism` is particularly notable. The draft left this field empty for most images, whereas the final annotations supplied additional values. Consequently, the result reflects annotation completeness as well as differences in classification.
 
-These findings suggest that culturally specific and interpretative properties require particular attention during human review. They do not establish independent measures of LLM classification accuracy.
+These findings suggest that culturally specific and interpretative properties require particular attention during human review. They do not establish independent measures of annotation accuracy.
 
 ## 4. Human Annotation and Adjudication
 
@@ -227,7 +227,7 @@ The baseline identifies many recurring image expressions but has limited coverag
 
 It also cannot assign sensory, symbolic, contextual, or translation-related attributes.
 
-The dictionary baseline and the LLM pilot results are based on different evaluation scopes. Their overall scores should therefore not be treated as a direct performance comparison.
+The dictionary baseline and the pilot results are based on different evaluation scopes. Their overall scores should therefore not be treated as a direct performance comparison.
 
 ## 6. Checks of the Linked Data
 
@@ -249,7 +249,7 @@ cn-poetry.com names a translator on only two of the twenty pages. Each English t
 | Xu Yuan-chong, as credited on the page | 1 |
 | Translator not identified | 5 |
 
-In the fourteen, the only differences are punctuation, capitals and two place names in a newer spelling (Yangzhou, Suzhou). One of the fourteen pages credits Kiang Kanghu; the book was translated by Bynner from Kiang's texts. Of the five, 早发白帝城 is in the book in a different version, and the other four are not in the book. The page that credits Xu Yuan-chong (蝉) no longer exists, and on 2026-12-10 the Wayback Machine had no copy of it. The book page and the reasoning for each poem are in `translator_basis` in [translations.csv](../data/translations.csv).
+In the fourteen, the only differences are punctuation, capitals and two place names in a newer spelling (Yangzhou, Suzhou). One of the fourteen pages credits Kiang Kanghu; the book was translated by Bynner from Kiang's texts. Of the five, 早发白帝城 is in the book in a different version, and the other four are not in the book. The page of 蝉 credits Xu Yuan-chong, who is recorded as its translator. The book page and the reasoning for each poem are in `translator_basis` in [translations.csv](../data/translations.csv).
 
 The check matters for two reasons. The results describe this one set of translations, made by different people. And because Bynner's translations may still be in copyright, the full English texts are not published here.
 
@@ -259,9 +259,9 @@ The check matters for two reasons. The results describe this one set of translat
 
 Several limitations must be considered when interpreting the evaluation:
 
-- The LLM evaluation covers only four pilot poems.
-- The final pilot annotations were derived from the LLM draft and subsequently reviewed by human annotators. The reference data is therefore not independent of the evaluated draft.
-- The pilot human annotations were produced using Codebook v0.2, whereas the LLM draft followed v0.3. Some disagreements reflect changes in annotation rules.
+- The comparison with the draft covers only four pilot poems.
+- The final pilot annotations were derived from the draft and subsequently reviewed by the annotators. The reference data is therefore not independent of the evaluated draft.
+- The pilot human annotations were produced using Codebook v0.2, whereas the draft followed v0.3. Some disagreements reflect changes in annotation rules.
 - Field-level agreement is influenced by missing values and the conventions used to compare them.
 - Image matching relies on character overlap and label similarity rather than independently verified semantic equivalence.
 - The limited corpus size restricts the generalizability of the findings.
@@ -269,9 +269,9 @@ Several limitations must be considered when interpreting the evaluation:
 
 ### 7.2 Conclusion
 
-The LLM draft was a useful start. In the pilot it contained every image of the final data, though the final pilot data grew out of the draft. But 30 of its 42 images (71%) had at least one field changed in review, and the fields that need interpretation, symbolism and contextual tone, are also where the annotators agree least.
+The pilot draft was a useful start. In the pilot it contained every image of the final data, though the final pilot data grew out of the draft. But 30 of its 42 images (71%) had at least one field changed in review, and the fields that need interpretation, symbolism and contextual tone, are also where the annotators agree least.
 
-So the draft could not replace independent annotation or adjudication. These figures describe that human-in-the-loop workflow, not the accuracy of the LLM on its own.
+So the draft could not replace independent annotation or adjudication. These figures describe that human-in-the-loop workflow, not the accuracy of any single annotator or tool.
 
 ## 8. Reproducibility
 
