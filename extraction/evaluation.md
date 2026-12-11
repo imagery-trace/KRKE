@@ -249,7 +249,7 @@ cn-poetry.com names a translator on only two of the twenty pages. Each English t
 | Xu Yuan-chong, as credited on the page | 1 |
 | Translator not identified | 5 |
 
-In the fourteen, the only differences are punctuation, capitals and two place names in a newer spelling (Yangzhou, Suzhou). One of the fourteen pages credits Kiang Kanghu; the book was translated by Bynner from Kiang's texts. Of the five, 早发白帝城 is in the book in a different version, and the other four are not in the book. The page of 蝉 credits Xu Yuan-chong, who is recorded as its translator. The book page and the reasoning for each poem are in `translator_basis` in [translations.csv](../data/translations.csv).
+In the fourteen, the only differences are punctuation, capitals and two place names in a newer spelling (Yangzhou, Suzhou). One of the fourteen pages credits Kiang Kanghu; the book was translated by Bynner from Kiang's texts. Of the five, 早发白帝城 is in the book in a different version, and the other four are not in the book. On 2026-12-01 the page of 蝉 credited Xu Yuan-chong, who is recorded as its translator. The book page and the reasoning for each poem are in `translator_basis` in [translations.csv](../data/translations.csv).
 
 The check matters for two reasons. The results describe this one set of translations, made by different people. And because Bynner's translations may still be in copyright, the full English texts are not published here.
 
