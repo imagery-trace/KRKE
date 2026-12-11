@@ -1,6 +1,6 @@
 # Codebook v0.3
 
-Status: **v0.3, used for the final annotation of all 20 poems** (the four pilot poems and the sixteen of the main annotation). v0.3 settled the points on which the three pilot annotations (B, C and the Claude draft) disagreed. Rules that were added or made precise during the final annotation and its review are listed under "Changes after v0.3" at the end. The pilot log, the prompts and the raw LLM output that earlier versions of this text mention are not part of the published repository.
+Status: **v0.3, used for the final annotation of all 20 poems** (the four pilot poems and the sixteen of the main annotation). v0.3 settled the points on which the three annotators' independent pilot annotations disagreed (Claude merged them into the pilot draft, following the annotators' discussion). Rules that were added or made precise during the final annotation and its review are listed under "Changes after v0.3" at the end. The pilot log, the prompts and the raw LLM output that earlier versions of this text mention are not part of the published repository.
 Section 7 contains the outcome rules that earlier stood in a separate file. Changes from v0.2, v0.1 and v0 are listed at the end.
 
 Scope: only the **Core** labels (see `docs/competency-questions.md`) and a few Stretch labels that were cheap to add (`presence`, `contextual_tone`). These columns stay **empty** in the final data: `presentation_mode`, `connecting_device`, `has_parallelism`, `parallelism_lost`, `paradoxical_logic`. `referent_category` was left empty in the pilot round and is filled in the final data.
@@ -305,7 +305,7 @@ For decisions 2, 3 and 8 this repository records no separate ruling: the data fo
 | i | Missing tone for doubt or surprise | Puzzled added (provisional) | 6 |
 | j | AI help with judgments | Report it (in the pilot log at the time, now in the adjudication records) | General rules |
 
-**Decided for v0.3**, after comparing the three pilot annotations (B, C and the Claude draft):
+**Decided for v0.3**, after comparing the three annotators' independent pilot annotations:
 
 | # | Question | Decision | Section |
 |---|----------|----------|---------|
@@ -325,7 +325,7 @@ For decisions 2, 3 and 8 this repository records no separate ruling: the data fo
 
 ## Changes from v0.2
 
-Decided from the disagreements between the three pilot annotations (B, C and the Claude draft). **Pilot rows to recheck** are listed after the changes.
+Decided from the disagreements between the three annotators' independent pilot annotations. **Pilot rows to recheck** are listed after the changes.
 
 - Section 1: time words, allusion words and dream words are not images (no row, no note). New rule to tell modifier structures (one image: 江枫, 池月) from coordinate structures (one image per word: 凫雁). The BORDERLINE group loses 知音 and 梦想 and gains 故人 and 客.
 - Section 2: `label_zh` is the head word (枫 for 江枫), with three exceptions that use the whole word: the modifier fixes the sense (征铎), proper names (寒山寺), words without a head word (山光).
