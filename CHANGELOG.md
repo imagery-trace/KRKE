@@ -13,6 +13,7 @@
 - The competency questions lose their "draft v0.1" title; the five translations without a named translator are described as such (not as "unidentified" translators).
 - Triple counts in `index.html` and `analysis/query_validation.md` brought up to date (7,162 for the data, 8,030 with the ontology).
 - References: James J. Y. Liu, *The Art of Chinese Poetry* (1962), and Matsuura Tomohisa, 唐诗语汇意象论 (Chinese translation, 中华书局 1992), added to the README and to the source table of the theory synthesis (S4, S5).
+- Reasoner check: axiom count in the README updated to 7,848 (Protégé's count on the current data; 24 classes and 1,060 individuals unchanged).
 - Reasoner check recorded in the README: HermiT in Protégé finds the ontology plus data consistent, with no unsatisfiable class (2026-12-10).
 - README: removed the sentence on earlier course projects that informed the repository structure.
 - Documentation brought up to date: README (status 1.0, file table with `analysis/`, `ontology/shapes.ttl`, `index.html`, `imagery/`; removed the pointers to files that are not in the repository; outcome list), codebook (status, scope, the pilot-only statements, open decisions with how the data settled them, a "Changes after v0.3" section), a banner on annotator C's case notes, and the documentation page (tone list fixed, quotation rule, Wikidata match levels, reference-page link). `qin` gets its `SYMBOL:` note.

@@ -64,7 +64,7 @@ python3 test/run_shacl.py          # SHACL shapes on the data (optional: needs p
 
 The test data are invented. They exercise the schema and queries; they are not research results.
 
-**Reasoner check (not part of the scripts).** On 2026-12-10 `data/imagery-data.ttl` was opened in Protégé together with the ontology it imports (`ontology/imagery.ttl`; 7,820 axioms by Protégé's count, 24 classes, 1,060 individuals) and checked with the HermiT reasoner. The ontology is consistent and no class is unsatisfiable (`owl:Nothing` has no subclass in the inferred hierarchy). This check has to be repeated by hand after a change to the ontology or the data: it is not run by the test scripts, which check the data rules with SPARQL and SHACL.
+**Reasoner check (not part of the scripts).** On 2026-12-10 `data/imagery-data.ttl` was opened in Protégé together with the ontology it imports (`ontology/imagery.ttl`; 7,848 axioms by Protégé's count, 24 classes, 1,060 individuals) and checked with the HermiT reasoner. The ontology is consistent and no class is unsatisfiable (`owl:Nothing` has no subclass in the inferred hierarchy). This check has to be repeated by hand after a change to the ontology or the data: it is not run by the test scripts, which check the data rules with SPARQL and SHACL.
 
 ## Sources and acknowledgements
 
