@@ -343,7 +343,6 @@ footer div:nth-child(3){grid-column:9/13}
 <text x="20" y="594" class="n">its values from it (presence → Presence);</text>
 <text x="20" y="610" class="n">other cases are shown in brackets.</text>
 </svg><!--/OVERVIEW-->
-    <figcaption>Arrows read from domain to range. Eleven controlled vocabularies supply the values written in lower case under each class.</figcaption>
   </figure>
   <h3 class="sub" id="graph">The knowledge graph: one rendering, followed through the data</h3>
   <p class="model-text2" style="grid-column:3/11;margin-top:calc(var(--u)*2)">The same classes with real instances: 静夜思, line 1. The Chinese 明月 is rendered by <i>gleam</i>, a Generalized rendering that loses the moon's symbolism. Each box is a node of <code>data/imagery-data.ttl</code> with a few of its values.</p>
@@ -378,7 +377,6 @@ footer div:nth-child(3){grid-column:9/13}
 <text x="410" y="502" class="at">Image</text>
 <text x="410" y="520" class="c">img:yue</text>
 <text x="410" y="538" class="at">月 · ConventionalSymbol · Nostalgic</text></svg><!--/INSTANCE-->
-    <figcaption>Generated from the data by <code>ontology/build_instance_diagram.py</code>; the rendering shown can be changed by passing another id.</figcaption>
   </figure>
 </section>
 
@@ -513,7 +511,7 @@ ORDER BY DESC(?omitted)</pre>
 <section id="links" class="g">
   <div class="lab"><b>08</b> Links and sources</div>
   <h2 style="grid-column:3/11">Linked to Wikidata where an item fits</h2>
-  <div class="ls">
+  <div class="ls" style="grid-template-columns:1fr;text-align:center;max-width:44em;margin-left:auto;margin-right:auto">
     <div>
       <h3>Wikidata</h3>
       <p><b>132 of 140</b> images are linked, each with how close the item is: <b>67</b> exact, <b>46</b> close, <b>19</b> broad (the item is a wider concept, such as <i>rain</i> for 夜雨). The ten poets are linked too.</p>
@@ -537,7 +535,6 @@ ORDER BY DESC(?omitted)</pre>
 
 <section id="references" class="g">
   <div class="lab"><b>10</b> References</div>
-  <h2 style="grid-column:3/11">Sources of the theory</h2>
   <div style="grid-column:3/12">
     <ol>
         <li>Zhou Lina, Hong Liang, Gao Ziyang. 唐诗知识图谱的构建及其智能知识服务设计. <i>图书情报工作</i> 2019, 63(2): 24–33.</li>
