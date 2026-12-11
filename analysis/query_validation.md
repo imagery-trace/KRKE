@@ -90,7 +90,7 @@ For each validated query, one or more records were traced back to the source lin
 
 All six queries agree with the CSV reconstruction. No missing or unexpected record was found. The per-query comparison is in `analysis/validation/*_validation.csv`; the overall result is in `validation_summary.csv`.
 
-The B3 query (Connotation vs. Context) returns 25 records in the current dataset. These results were generated successfully but were not independently reconstructed from the CSV files.
+The B3 query (Connotation vs. Context) returns 25 records in which the contextual tone differs from the conventional connotation. These results were generated successfully but were not independently reconstructed from the CSV files. The count represents observed mismatches rather than a mismatch rate.
 
 The D1 consistency check found no violation (`D1_consistency_issues.csv` contains only its header).
 
@@ -209,12 +209,15 @@ From the repository root:
 
 ```bash
 python -m pip install -r requirements.txt
+python -m pip install "matplotlib>=3.7"
 
 python test/run_queries.py              # queries on the invented test data
 python analysis/run_real_queries.py     # 1. queries on the real data
 python analysis/validate_results.py     # 2. comparison with the CSV files
 python analysis/visualize_results.py    # 3. figures
 ```
+
+The query execution script also generates `analysis/results/input_versions.csv`, which records the MD5 fingerprints of the ontology, RDF dataset, and SPARQL query files used in each execution. These fingerprints support input version tracking and help identify changes affecting the reproducibility of the query results.
 
 Run steps 1–3 in this order: each step reads the output of the step before. After `data/imagery-data.ttl` is regenerated, run all three again. Repeated runs using the same data and code reproduce the same numerical results, although figure metadata and internal identifiers may differ.
 
@@ -238,6 +241,7 @@ Generated files:
 - Six of the thirteen research queries were reconstructed independently. A3, A4, B2, B3, B5, C2 and D2 were run but not reconstructed.
 - Where a query filters records out, errors in excluded records may not appear in the comparison. D1 includes additional consistency checks (Section 3.4), while the completeness of applicable symbolism flags for C1 is checked separately by `data/check_data.py`. These checks do not establish the correctness of literary interpretations.
 - Agreement between the CSV files and the queries does not show that the annotations are correct. Manual spot-checks covered selected records, not the whole dataset.
+- B3 identifies mismatches between conventional connotation and contextual tone, but does not calculate their proportion among all comparable realizations. It also does not distinguish between Chinese and English realizations. Consequently, its results cannot establish whether these differences arise from the original poetic context or from translation.
 
 **Annotations**
 

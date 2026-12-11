@@ -12,7 +12,7 @@ Usage:
 import csv
 import hashlib
 from pathlib import Path
-from rdflib import Graph, URIRef
+from rdflib import Graph
 
 # Project paths
 ROOT = Path(__file__).resolve().parent.parent
@@ -21,17 +21,6 @@ ONTOLOGY = ROOT / "ontology" / "imagery.ttl"
 DATA = ROOT / "data" / "imagery-data.ttl"
 QUERIES = ROOT / "queries"
 OUT = ROOT / "analysis" / "results"
-
-# Project vocabulary namespace, shortened in the CSV output
-NS = "https://imagery-trace.github.io/KRKE/imagery#"
-
-def to_cell(value):
-    """Shorten project IRIs (…imagery#Tactile -> Tactile); keep everything else."""
-    if value is None:
-        return ""
-    if isinstance(value, URIRef) and str(value).startswith(NS):
-        return str(value)[len(NS):]
-    return str(value)
 
 def file_md5(path):
     """Fingerprint of the data file, to record which version was queried."""
@@ -63,6 +52,23 @@ def main():
 
     print(f"Total SPARQL queries: {len(query_files)}")
     print("-" * 75)
+    
+    # Record fingerprints of the inputs used for this analysis
+    input_files = [ONTOLOGY, DATA] + query_files
+
+    with (OUT / "input_versions.csv").open(
+        "w", newline="", encoding="utf-8"
+    ) as f:
+        writer = csv.writer(f)
+        writer.writerow(["file", "md5"])
+
+        for path in input_files:
+            writer.writerow([
+                path.relative_to(ROOT).as_posix(),
+                file_md5(path)
+            ])
+
+    print("Input fingerprints saved to input_versions.csv")
 
     summary = []
     failures = 0
