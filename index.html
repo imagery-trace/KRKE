@@ -173,7 +173,7 @@ footer div:nth-child(3){grid-column:9/13}
 <div class="wrap">
 
 <nav class="nav" aria-label="Sections">
-  <span class="brand">Imagery Trace</span>
+  <span class="brand">KRKE · Imagery Trace</span>
   <a href="imagery/index.html">Reference</a>
   <a href="#structure">Ontology</a>
   <a href="#graph">Graph</a>
@@ -182,10 +182,9 @@ footer div:nth-child(3){grid-column:9/13}
 </nav>
 
 <header>
-  <div class="top"><span>KRKE — Knowledge Representation and Extraction</span><span>Ontology v1.0 · 20 poems</span></div>
   <div class="g">
     <h1>Imagery<br><i>Trace</i></h1>
-    <p class="lede">An ontology and knowledge graph that records which images appear in twenty Tang poems, how each is realised in English, and what the translation does to it.</p>
+    <p class="lede">An ontology and knowledge graph that records which images appear in twenty Tang poems, how each is realised in English, and what the translation does to it. What counts as an image follows the theory of Yuan Xingpei and Sun Shaozhen (section 01).</p>
     <div class="nums" style="margin-top:calc(var(--u)*10)">
       <div><strong>20</strong>poems, one translation each</div>
       <div><strong>140</strong>images</div>
@@ -206,6 +205,14 @@ footer div:nth-child(3){grid-column:9/13}
     <div class="row"><span>Omitted</span><span>no target realization</span><span class="mute">The image is in the Chinese and nowhere in the English.</span></div>
     <div class="row"><span>Added</span><span>no source realization</span><span class="mute">The English brings an image the Chinese does not have.</span></div>
   </div>
+  <p class="side" style="grid-column:3/10;margin-top:calc(var(--u)*8);font-size:17px;color:var(--ink)"><b>What is an image?</b> The labels of the ontology come from two essays that disagree with each other, and the ontology keeps both positions as separate properties so that the disagreement can be tested on data.</p>
+  <div class="ex" style="margin-top:calc(var(--u)*2)">
+    <div class="row"><span>Yuan Xingpei</span><span>object + feeling</span><span class="mute">An image (意象) is an object (物象) fused with the poet’s feeling. Repeated use deposits a meaning in it (情韵义), as with 东篱 or 杜鹃. Kept as <code>conventionalConnotation</code> and the symbolism flag of an image.</span></div>
+    <div class="row"><span>Sun Shaozhen</span><span>meaning from context</span><span class="mute">A critique of Yuan. Feeling and object change together; repetition alone does not fix a meaning, so the tone depends on the poem. Images also include persons, the poet himself and non-visual senses. Kept as <code>contextualTone</code>, <code>sensoryModality</code> and the category Person.</span></div>
+    <div class="row"><span>Both essays</span><span>how images combine</span><span class="mute">Images stand side by side without connectives (Yuan); an emotional thread (意脉) runs beneath them (Sun). Kept as the connection mode and the emotional turn of a line.</span></div>
+    <div class="row"><span>This project</span><span>what a translation does</span><span class="mute">The sources say almost nothing about translation. The outcomes (seven in all, four shown above) are the project’s own derivation from this theory, tested on a pilot set. The pattern of the graph (poem, text, line, image) follows Zhou Lina et al.</span></div>
+  </div>
+  <p class="side" style="grid-column:3/13;margin-top:calc(var(--u)*2)">Sources: Yuan Xingpei, <i>中国诗歌艺术研究</i>, essays on imagery, 意境 and ambiguity; Sun Shaozhen, 中国古典诗歌的意象和意脉, <i>文艺争鸣</i> 2015(5); Zhou Lina, Hong Liang, Gao Ziyang, 唐诗知识图谱的构建及其智能知识服务设计, <i>图书情报工作</i> 2019, 63(2). Full references in section 08; which label comes from which source is in <a href="https://github.com/imagery-trace/KRKE/blob/main/docs/imagery-theory-synthesis.md">docs/imagery-theory-synthesis.md</a>.</p>
 </section>
 
 <section id="model" class="g">
