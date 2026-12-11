@@ -21,7 +21,7 @@ AI assistance statement: decisions were discussed with an LLM (Claude) and decid
 ## 2. Adjudication principles
 
 - Each decision follows codebook v0.3 and the meaning of the poem, not the adjudicator's own annotation habits (see section 1).
-- One rule was adopted during this adjudication, for labels of compounds; it is stated at the start of section 4.2 and is to be confirmed at the meeting.
+- One rule was adopted during this adjudication, for labels of compounds; it is stated at the start of section 4.2. It was to be confirmed at the meeting; it was confirmed afterwards and is written into the codebook (section 2, `label_zh`).
 
 ## 3. Agreement and tendencies
 
@@ -268,7 +268,7 @@ Not listed in the original record. The final values are in `data/`.
 
 ## 6. Open questions for the group meeting
 
-- The label rule for compounds with a fixed association (section 4.2), adopted by B for this adjudication, is to be confirmed at the meeting.
+- The label rule for compounds with a fixed association (section 4.2), adopted by B for this adjudication, was confirmed afterwards and is written into the codebook (section 2, `label_zh`).
 
 Points raised for B's own annotation (groups 1 and 2), to check later:
 
